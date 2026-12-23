@@ -57,8 +57,9 @@ export function compute() {
       { id: 'model', name: 'Works on a second AI model', status: m ? pass(m) : 'none', ...(m && line(m)), model: has('second', id)[0]?.model },
       { id: 'unrelated', name: 'An unrelated fact does not work', status: !u ? 'none' : ['above', 'below'].every(k => gain(u.before[k], u.after[k]) < PASS.gain) ? 'pass' : 'fail', ...(u && line(u)) },
     ];
+    const tests = [c, w, m].filter(Boolean), every = { before: sum(tests.map(x => total(x.before))), after: sum(tests.map(x => total(x.after))) }; // same words, every test: main, other wording, second model
     const why = whyItChanged(id, main[0].added_text, run.needs[id].read.conditions, main.flatMap(b => b.after), rival);
-    return [id, { label: need(id).label, rival, why, added_text: main[0].added_text, verdict: verdict(c), counts: c, batches: main.map(b => wins(b.after)), strength,
+    return [id, { label: need(id).label, rival, every, why, added_text: main[0].added_text, verdict: verdict(c), counts: c, batches: main.map(b => wins(b.after)), strength,
       first: { verdict: verdict({ ...first, guardBefore: { won: 0, of: 0 }, guardAfter: { won: 0, of: 0 } }), counts: first, batches: early[id].map(b => wins(b.after)) } }];
   }));
 

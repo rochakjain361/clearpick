@@ -6,6 +6,10 @@ A working prototype for a D2C brand's head of growth. It takes one sale lost to 
 
 All brands, products, proof documents and shopper needs are fictional. The shoppers are AI. Nothing here is a sales forecast, and this is not a Razorpay product.
 
+## What to look at
+
+The app tells two stories. **A fix that worked:** one proven sentence took Dewleaf from 0 to 59 of 60 AI shoppers. **A fix that didn't:** "No added fragrance." reached 33 of 130. Each total adds every balanced test of the same words: the main runs, differently worded shoppers and a second AI model. Each story has five steps: Start, Why, Fix, Test, Decide. Detail sits behind the blue links.
+
 ## Run it
 
 ```bash

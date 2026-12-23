@@ -20,6 +20,16 @@
   "N1": {
    "label": "No white cast",
    "rival": "P2",
+   "every": {
+    "before": {
+     "won": 0,
+     "of": 60
+    },
+    "after": {
+     "won": 59,
+     "of": 60
+    }
+   },
    "why": {
     "rows": [
      {
@@ -267,6 +277,16 @@
   "N2": {
    "label": "No fragrance",
    "rival": "P4",
+   "every": {
+    "before": {
+     "won": 0,
+     "of": 130
+    },
+    "after": {
+     "won": 33,
+     "of": 130
+    }
+   },
    "why": {
     "rows": [
      {

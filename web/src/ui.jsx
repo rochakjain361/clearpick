@@ -4,6 +4,8 @@ import { STATUS } from '../../shared/engine.js';
 export const StatusBadge = ({ status, size = 'medium' }) => <Badge size={size} color={{ fix: 'positive', position: 'notice', unclear: 'notice', hurts: 'negative', nofix: 'neutral', winning: 'information' }[status]}>{STATUS[status]}</Badge>;
 export const Pips = ({ won, of = 10, label }) => <span className="pips" role="img" aria-label={label || `Dewleaf chosen ${won} of ${of} times`}>{Array.from({ length: of }, (_, i) => <i key={i} className={i < won ? 'on' : ''} />)}</span>;
 export const Why = ({ children }) => <p className="matters"><b>Why this matters</b>{children}</p>;
+/** Detail that a first-time viewer can skip. */
+export const More = ({ label, open, children }) => <details className="more" open={open || undefined}><summary>{label}</summary><div>{children}</div></details>;
 /** Who does what on this step. */
 export const Did = ({ ai, code, you }) => <ul className="did" aria-label="Who does what"><li><b>AI</b>{ai}</li><li><b>Fixed code</b>{code}</li>{you && <li><b>You</b>{you}</li>}</ul>;
 const CHECK = { pass: ['positive', 'Pass'], fail: ['negative', 'Fail'], none: ['neutral', 'Not tested'] };

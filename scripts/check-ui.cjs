@@ -15,9 +15,9 @@ async function walk(b, width, height, part) { // part: one need, or 'rest' for t
   const btn = n => p.getByRole('button', { name: n, exact: true }).first();
   await p.goto(URL_); await p.waitForTimeout(3200); if (part === 'rest') await look('1-needs');
   for (const n of NEEDS.filter(x => x === part)) {
-    await btn('ClearPick, go to missed needs').click(); await p.locator('.needs button', { hasText: n }).click(); await look(`2-${n}`);
+    await btn('ClearPick, go to the start').click(); await p.locator('.needs button', { hasText: n }).click(); await look(`2-${n}`);
     if (!await btn('Find a true fact').count()) { if (!await p.getByRole('heading', { name: 'No honest fix' }).count()) errors.push(`${n}: no result`); continue; }
-    await btn('Find a true fact').click(); await btn('An exaggerated claim').click(); await p.waitForTimeout(500); await look(`3-${n}-blocked`);
+    await btn('Find a true fact').click(); await p.locator('.more summary').first().click(); await btn('An exaggerated claim').click(); await p.waitForTimeout(500); await look(`3-${n}-blocked`);
     if (!await btn('Test again').isDisabled()) errors.push(`${n}: an exaggerated claim could be tested`);
     await btn('Go back to the AI draft').click(); await p.waitForTimeout(500); await look(`3-${n}`); await btn('Test again').click();
     await btn('Make the decision').and(p.locator(':enabled')).waitFor({ timeout: 20000 }); await look(`4-${n}`);
@@ -31,7 +31,7 @@ async function walk(b, width, height, part) { // part: one need, or 'rest' for t
     await btn('Make the decision').click(); await look(`5-${n}`); await btn('Publish to sample store').click(); await look(`5-${n}-published`); await btn('Undo').click();
   }
   if (part !== 'rest') { await p.close(); return { width, part, screens: seen.length, errors }; }
-  await btn('ClearPick, go to missed needs').click(); await p.locator('.needs button', { hasText: 'No white cast' }).click(); await btn('Find a true fact').click(); await btn('A true but unrelated fact').click(); await p.waitForTimeout(500); await btn('Test again').click();
+  await btn('ClearPick, go to the start').click(); await p.locator('.needs button', { hasText: 'No white cast' }).click(); await btn('Find a true fact').click(); await p.locator('.more summary').first().click(); await btn('A true but unrelated fact').click(); await p.waitForTimeout(500); await btn('Test again').click();
   await btn('Make the decision').and(p.locator(':enabled')).waitFor({ timeout: 20000 }); await look('4-unrelated');
   await p.getByRole('link', { name: 'How we know' }).click(); await look('6-evals');
   await p.getByRole('tab', { name: 'Evals' }).focus(); await p.keyboard.press('ArrowRight'); await look('6-guardrails');

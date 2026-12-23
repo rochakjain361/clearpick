@@ -79,3 +79,7 @@ test('the reasons a fix worked are counted from saved answers, and its words are
   for (const x of [N1, N2]) for (const r of x.why.rows.filter(r => r.changed)) assert.ok(x.added_text.includes(r.now[1]));
   assert.equal(N1.why.answered, 3); assert.equal(N2.why.answered, 0); assert.ok(N1.why.rows.every(r => r.said.won >= 27 && r.said.of === 30)); assert.equal(N2.why.sawNewWords.of, 81);
 });
+test('the totals on the start page add up every test of the published words', () => {
+  for (const id of ['N1', 'N2']) for (const k of ['before', 'after']) { const s = evals.needs[id].strength.filter(x => x.id !== 'unrelated'); assert.deepEqual(evals.needs[id].every[k], { won: s.reduce((t, x) => t + x[k].won, 0), of: s.reduce((t, x) => t + x[k].of, 0) }); }
+  assert.deepEqual(evals.needs.N1.every.after, { won: 59, of: 60 });
+});
