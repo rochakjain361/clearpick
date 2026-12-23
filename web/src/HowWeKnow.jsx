@@ -1,10 +1,10 @@
 import React, { useRef, useState } from 'react';
 import { Badge, Button } from '@razorpay/blade/components';
-import { GATES, healthTerm, codeCheck, stoppedBy } from '../../shared/engine.js';
+import { GATES, healthTerm, codeCheck, stoppedBy, learn, trackRecord, total } from '../../shared/engine.js';
 import { evals, need, sample, doc } from './data.js';
 import { Check, Why } from './ui.jsx';
 
-const TABS = ['Evals', 'Guardrails', 'Analytics'], of = c => `${c.won} of ${c.of}`;
+const TABS = ['Evals', 'Guardrails', 'Learning', 'Analytics'], of = c => `${c.won} of ${c.of}`;
 
 function Evals() {
   const { rows, choices } = evals, seen = new Set();
@@ -44,6 +44,26 @@ function Guardrails() {
       <p>The rules were written after reading those claims, so we wrote {score.fresh.both.of} new ones. The fixed rules stop only {score.fresh.rules.won} of them. The AI checker stops {score.fresh.ai.won}.</p></section></>);
 }
 
+function Learning({ entries }) {
+  const frag = evals.needs.N2, slip = evals.claims.find(c => c.text === '37 of 40 saw no visible white cast.').ai, memory = learn(entries), track = trackRecord(memory), lessons = Object.entries(memory).filter(([, m]) => m.lesson);
+  const slips = [
+    [`One early test gave ${Math.max(...frag.first.batches)} of 10 and looked like a win.`, `We ran it again with the list order balanced. It was ${of(total(frag.counts.after))}.`, 'Every test now lists Dewleaf above its rival in half the runs and below it in the other half.'],
+    [`The AI checker let “37 of 40 saw no visible white cast” through ${slip.of - slip.blocked} times in ${slip.of}. It drops “after 5 minutes”.`, 'We asked it about each false claim three times.', 'A fixed rule now stops any claim that drops the time.'],
+    ['The AI writer offered “No added fragrance” to a shopper with rosacea.', 'The words are true, but they suggest the product suits rosacea. Nobody tested that.', 'A health rule now blocks every fix for a health need.']];
+  const rules = [['You say the wording isn’t right', 'Keeps the need near the top, warns you if the words come back, and tells the AI writer to avoid them.', 'Works here. The writer part needs live AI and is not tested yet.'], ['You say the proof is too weak', 'Moves the need down until there is better proof.', 'Works here'],
+    ['Orders rise and returns stay steady', 'Keeps the words and marks the need as done.', 'Example only'], ['Orders don’t change', 'Puts the original listing back and counts it as a miss for the AI shoppers.', 'Example only'], ['Returns rise', 'Puts the original listing back and remembers the words.', 'Example only']];
+  return (<>
+    <p className="lede">The AI model isn’t retrained. ClearPick learns by changing its rules, the order of needs and what it tells the AI.</p>
+    <h2>Mistakes the AI made, and what changed</h2>
+    <ul className="slips">{slips.map(([a, b, c]) => <li key={a}><h3>{a}</h3><p><b>How we caught it</b>{b}</p><p><b>What changed</b>{c}</p></li>)}</ul>
+    <h2>What it learns as you use it</h2>
+    <div className="evals rules" role="table" aria-label="What ClearPick learns"><div className="ev head" role="row"><span role="columnheader">When</span><span role="columnheader">ClearPick</span><span role="columnheader">Today</span></div>
+      {rules.map(r => <div className="ev" role="row" key={r[0]}>{r.map((t, i) => <span role="cell" key={t}>{i ? t : <b>{t}</b>}</span>)}</div>)}</div>
+    <section className="plainbox"><h2>What it has learned from you so far</h2>
+      {lessons.length ? <ul>{lessons.map(([need, m]) => <li key={need}><b>{need}: </b>{m.lesson}</li>)}</ul> : <p>Nothing yet. Publish or reject a fix, and the lesson shows here.</p>}
+      <p>{track.of ? `AI shoppers right in ${track.right} of ${track.of} example outcomes. These are examples, not real orders.` : 'AI shoppers against real orders: no data yet.'}</p></section></>);
+}
+
 function Analytics({ entries }) {
   const a = evals.analytics, count = d => entries.filter(e => e.decision === d).length, gates = GATES.filter(g => a.gates[g.id]);
   const here = [['Fixes tested', a.tested, `${a.helped} passed`], ['Published', count('Published'), 'Your decisions'], ['Rejected', count('Rejected'), 'Your decisions'], ['Undone', count('Undone'), 'Your decisions'],
@@ -59,12 +79,12 @@ function Analytics({ entries }) {
 
 export function HowWeKnow({ entries, back }) {
   const [tab, setTab] = useState(0), refs = useRef([]);
-  const keys = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; e.preventDefault(); const t = (tab + d + 3) % 3; setTab(t); refs.current[t].focus(); };
+  const keys = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; e.preventDefault(); const t = (tab + d + TABS.length) % TABS.length; setTab(t); refs.current[t].focus(); };
   return (<div className="wrap page how">
     <h1>How we know</h1>
     <Why>We don’t simulate people. We test the AI that recommends products.</Why>
     <div className="tabs" role="tablist" aria-label="How we know" onKeyDown={keys}>{TABS.map((t, i) => <button key={t} type="button" role="tab" id={`tab${i}`} aria-controls="tabpanel" aria-selected={i === tab} tabIndex={i === tab ? 0 : -1} ref={e => { refs.current[i] = e; }} onClick={() => setTab(i)}>{t}</button>)}</div>
-    <div role="tabpanel" id="tabpanel" aria-labelledby={`tab${tab}`} className="panelbody">{tab === 0 ? <Evals /> : tab === 1 ? <Guardrails /> : <Analytics entries={entries} />}</div>
+    <div role="tabpanel" id="tabpanel" aria-labelledby={`tab${tab}`} className="panelbody">{tab === 0 ? <Evals /> : tab === 1 ? <Guardrails /> : tab === 2 ? <Learning entries={entries} /> : <Analytics entries={entries} />}</div>
     <p className="warn">Test shoppers are AI. None of this is a sales forecast.</p>
     <div className="actions"><Button size="large" onClick={back}>Back to the steps</Button></div>
   </div>);

@@ -79,9 +79,10 @@ All 10 true claims get through. The AI checker answered three times for each cla
 1. **Health rule.** For the rosacea shopper, the AI fix writer drafted "No added fragrance." It is true, but it implies the product suits a skin condition nobody tested. A fixed rule in `shared/engine.js` blocks any fix when the need names a health condition. The word list is short and finds only 3 of 10 test needs, so in a live run an AI health reader checks as well. It found all 10.
 2. **Fixed claim rules run before the AI checker**, even offline. They compare whole phrases such as "37 of 40" and "after 5 minutes", keep time conditions, and stop health words, comparisons and topics the brand's documents list as not tested.
 3. **Decisions reorder the list of missed needs**, **Start over** clears them, and the merchant can size the opportunity with their own numbers.
-4. **Need X-ray** shows what each listing says about every part of the need. Code drops any quote that is not in the listing.
-5. **Strength card, shopper panel and How we know** show the evidence behind a result. Click any shopper on the Test again screen to see the order they saw, their choice and their reason.
-6. The sample products, documents and needs are unchanged.
+4. **It learns, in fixed code.** `learn()` in `shared/engine.js` turns past decisions into what happens next. A rejection reason moves the need, warns if the words come back and, in a live run, tells the AI writer to avoid them. After publishing, the merchant can pick an example order outcome to see the listing stay or come down and the AI shoppers marked right or wrong. After a wrong call, ClearPick suggests publishing only if all four checks pass. The outcomes are examples, not order data, and the AI model is never retrained.
+5. **Need X-ray** shows what each listing says about every part of the need. Code drops any quote that is not in the listing.
+6. **Strength card, shopper panel and How we know** show the evidence behind a result. Click any shopper on the Test again screen to see the order they saw, their choice and their reason.
+7. The sample products, documents and needs are unchanged.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design, the plan for real orders and the hard questions.
 
@@ -101,6 +102,8 @@ The server builds every prompt itself and refuses to test words that have not pa
 - The word lists behind the fixed rules are short and in English. They miss most false claims they were not written for, so the AI checker matters.
 - The labels in `data/claims.json` were written by the same team that built the product. Someone else should label the next set.
 - Publishing one fix does not change the saved starting listing used for the next need.
+- How merchants handle lost AI sales today (guessing with price, ads or rewrites) is our assumption. No merchant has been interviewed.
+- Passing turned-down words to the AI writer is unit tested, but has not been run with a model.
 - Real signals (searches, unmatched filters, orders) would need Razorpay's permission.
 
 ## Checks and scripts

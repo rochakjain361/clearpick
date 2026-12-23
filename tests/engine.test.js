@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
-import { verdict, countBatch, pooled, byPosition, balancedShelf, mainRival, codeCheck, stoppedBy, needStatus, invalidReason, healthTerm, parseReply, wins, shuffle, xray } from '../shared/engine.js';
+import { verdict, countBatch, pooled, byPosition, balancedShelf, mainRival, codeCheck, stoppedBy, needStatus, learn, trackRecord, turnedDown, REASONS, OUTCOMES, JOBS, invalidReason, healthTerm, parseReply, wins, shuffle, xray } from '../shared/engine.js';
 import { compute } from '../scripts/evals.js';
 const read = f => JSON.parse(readFileSync(new URL(`../${f}.json`, import.meta.url))), data = read('data/sample'), run = read('data/run'), labels = read('data/claims'), evals = read('data/evals');
 const panel = data.proof[1], quote = '37 of 40 saw no visible white cast after 5 minutes.';
@@ -55,4 +55,22 @@ test('the need X-ray drops quotes that are not in the listing, and code judges t
   const rows = xray([row, { ...row, a_quote: 'Zero cast on all skin' }, { ...row, shopper_words: 'made up' }], data.needs[0], p2, p1);
   assert.deepEqual(rows.map(r => r.label), ['cast', 'Budget']);
   assert.equal(xray([], data.needs[3], data.products[2], p1)[0].b_status, 'conflicts');
+});
+
+const e = (decision, reason = '', need = 'No white cast', test = '0 → 30 of 30, the fix helped (recorded run)') => ({ decision, reason, need, words: 'some words', source: 'Consumer panel report', test }), state = list => learn(list)['No white cast']?.state;
+test('each rejection reason teaches something different', () => {
+  assert.equal(state([e('Rejected', REASONS.words)]), 'words'); assert.equal(state([e('Rejected', `${REASONS.proof}: only 40 people`)]), 'proof'); assert.equal(state([e('Rejected', REASONS.priority)]), 'priority'); assert.equal(state([e('Rejected')]), 'priority');
+  const place = r => learn([e('Rejected', r)])['No white cast'].place; assert.ok(place(REASONS.words) < place(REASONS.proof) && place(REASONS.proof) < place(REASONS.priority));
+});
+test('the latest decision counts, and undo forgets it', () => { assert.equal(state([e('Rejected', REASONS.words), e('Published')]), 'live'); assert.equal(state([e('Published'), e('Undone')]), undefined); });
+test('orders judge the AI shoppers, and a bad outcome takes the words down', () => {
+  const m = o => learn([e('Published'), e('Outcome', OUTCOMES[o])])['No white cast'];
+  assert.deepEqual(['up', 'flat', 'returns'].map(o => [m(o).right, m(o).down]), [[true, false], [false, true], [false, true]]);
+  const both = learn([e('Outcome', OUTCOMES.up), e('Outcome', OUTCOMES.flat, 'No fragrance', '0 → 19 of 100, no clear change (recorded run)')]); assert.deepEqual(trackRecord(both), { of: 2, right: 2 });
+});
+test('the AI writer is told which words were turned down, and only for that need', () => {
+  const log = [e('Rejected', REASONS.words), e('Rejected', REASONS.priority, 'No fragrance'), e('Rejected', REASONS.words, 'Swimming')];
+  assert.deepEqual(turnedDown(log, 'No white cast'), [{ words: 'some words', why: REASONS.words }]); assert.deepEqual(turnedDown(log, 'No fragrance'), []);
+  const ask = avoid => JOBS.writer.input({ need: 'n', reason: 'r', target: data.products[0], proof: data.proof, avoid });
+  assert.ok(ask(turnedDown(log, 'No white cast')).includes('some words')); assert.equal(ask([]), ask(undefined)); assert.ok(!ask([]).includes('turned down'));
 });

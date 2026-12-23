@@ -27,7 +27,7 @@ export const JOBS = {
   writer: {
     system: 'Write the smallest addition to this listing that answers the missing fact. Use only the proof documents. Keep numbers, limits and test conditions. Do not make a medical claim. Do not mention other brands. If there is no proof, return no_fix.\nReturn: status (fix or no_fix), added_text (empty if no_fix), source_id (empty if no_fix), source_quote (the supporting words copied exactly, as one continuous passage from one document; for no_fix, the line that shows the limit, or empty), explanation (one or two plain sentences for the merchant).' + JSON_ONLY,
     schema: obj({ status: oneOf('fix', 'no_fix'), added_text: str, source_id: str, source_quote: str, explanation: str }),
-    input: ({ need, reason, target, proof }) => `Shopper's need:\n${need}\n\nLikely reason the product was not chosen:\n${reason}\n\nCurrent listing:\n${JSON.stringify(listing(target))}\n\nProof documents:\n${JSON.stringify(proof)}`,
+    input: ({ need, reason, target, proof, avoid = [] }) => `Shopper's need:\n${need}\n\nLikely reason the product was not chosen:\n${reason}\n\nCurrent listing:\n${JSON.stringify(listing(target))}\n\nProof documents:\n${JSON.stringify(proof)}${avoid.length ? `\n\nWords already turned down for this need, and why. Do not offer them again:\n${JSON.stringify(avoid)}` : ''}`,
   },
   checker: {
     system: 'Check every claim in the added text against the quoted source. Mark it supported only if the source fully supports it, including numbers and conditions.\nReturn: supported (true or false), unsupported_parts (list of short quotes from the added text), explanation (one or two plain sentences).' + JSON_ONLY,
@@ -225,4 +225,36 @@ export async function pool(tasks, limit, onDone = () => {}) {
     while (next < tasks.length) { const i = next++; out[i] = await tasks[i](); onDone(out[i], i); }
   }));
   return out;
+}
+
+/** Learning. Fixed code, so the same decisions always teach the same thing. The AI model itself is never retrained. */
+export const REASONS = { words: 'The wording isn’t right', proof: 'The proof is too weak', priority: 'Not a priority for us' };
+export const OUTCOMES = { up: 'Orders rose, returns steady', flat: 'No clear difference in orders', returns: 'Returns rose' };
+const keyOf = (map, text = '') => Object.keys(map).find(k => text.startsWith(map[k]));
+const saidHelped = e => (e.test || '').includes(VERDICTS.helped.toLowerCase());
+/** Were the AI shoppers right about this fix, now that orders are in? */
+export const calledIt = e => saidHelped(e) === (keyOf(OUTCOMES, e.reason) === 'up');
+const MEMORY = { // place: where the need goes in the list. A new fix is 0, no clear change 2, no honest fix 3.
+  live: { place: 1, badge: 'Live, measuring', color: 'primary' },
+  words: { place: 1, badge: 'Needs new words', color: 'notice', lesson: () => 'You didn’t like the wording. The need stays near the top. ClearPick warns you if these words come back. In a live run, it also tells the AI writer to avoid them.' },
+  proof: { place: 4, badge: 'Needs better proof', color: 'notice', lesson: e => `You said the ${e.source.toLowerCase()} is too weak. The need waits until there is better proof.` },
+  priority: { place: 5, badge: 'You rejected it', color: 'neutral', lesson: () => 'You turned it down, so the need moves to the bottom.' },
+  up: { place: 6, badge: 'Example: orders rose', color: 'positive', down: false, lesson: e => `Example: the words stay live. The AI shoppers were ${calledIt(e) ? 'right' : 'wrong'}.` },
+  flat: { place: 5, badge: 'Example: no difference', color: 'neutral', down: true, lesson: e => `Example: the original listing is back. The AI shoppers were ${calledIt(e) ? 'right' : 'wrong'}, so the need moves down.` },
+  returns: { place: 5, badge: 'Example: taken down', color: 'negative', down: true, lesson: () => 'Example: the original listing is back. More people sent it back, so ClearPick warns you if these words are used again.' },
+};
+/** What past decisions teach, one entry per need. The latest decision counts, and Undo clears it. */
+export function learn(entries) {
+  const last = {};
+  for (const e of entries) { if (e.decision === 'Undone') delete last[e.need]; else last[e.need] = e; }
+  return Object.fromEntries(Object.entries(last).map(([need, e]) => {
+    const state = e.decision === 'Published' ? 'live' : e.decision === 'Outcome' ? keyOf(OUTCOMES, e.reason) : keyOf(REASONS, e.reason) || 'priority';
+    return [need, { ...MEMORY[state], state, words: e.words, reason: e.reason, lesson: MEMORY[state].lesson?.(e) || '', outcome: e.decision === 'Outcome', right: e.decision === 'Outcome' ? calledIt(e) : null }];
+  }));
+}
+export const trackRecord = memory => { const seen = Object.values(memory).filter(m => m.outcome); return { of: seen.length, right: seen.filter(m => m.right).length }; };
+/** Words the AI writer must not offer again for this need, with the reason. */
+export function turnedDown(entries, need) {
+  const bad = entries.filter(e => e.need === need && ((e.decision === 'Rejected' && ['words', 'proof'].includes(keyOf(REASONS, e.reason))) || (e.decision === 'Outcome' && keyOf(OUTCOMES, e.reason) !== 'up')));
+  return [...new Map(bad.map(e => [e.words, { words: e.words, why: e.reason }])).values()].slice(-5);
 }

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { ask, provider, settings } from './ai.js';
-import { withFix, codeCheck, healthTerm, P1_ID } from '../shared/engine.js';
+import { withFix, codeCheck, healthTerm, turnedDown, OUTCOMES, P1_ID } from '../shared/engine.js';
 
 const root = fileURLToPath(new URL('../dist/', import.meta.url)), logFile = process.env.CLEARPICK_LOG ? pathToFileURL(process.env.CLEARPICK_LOG) : new URL('../results/decisions.json', import.meta.url);
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
@@ -33,7 +33,7 @@ const api = {
   },
   async fix(b) {
     const n = needOf(b.needId); if (healthTerm(n.text) || (await ask('health', { need: n.text })).health) throw new Refuse(403, 'This need is about health, so no fix is offered.'); // word list first, then AI: either can stop it
-    return ask('writer', { need: n.text, reason: saved.needs[n.id]?.why.likely_reason || '', target, proof: data.proof });
+    return ask('writer', { need: n.text, reason: saved.needs[n.id]?.why.likely_reason || '', target, proof: data.proof, avoid: turnedDown(await decisions(), n.label) });
   },
   async shop(b) {
     const n = needOf(b.needId), added = b.added_text ? text(b.added_text, 300) : '';
@@ -43,7 +43,7 @@ const api = {
     return ask('shopper', { need: n.text, products: b.order.map(id => shelf.find(p => p.id === id)) });
   },
   decisions(b) {
-    if (!['Published', 'Rejected', 'Undone'].includes(b.decision)) throw new Refuse(400, 'Unknown decision.');
+    if (!['Published', 'Rejected', 'Undone', 'Outcome'].includes(b.decision) || (b.decision === 'Outcome' && !Object.values(OUTCOMES).includes(b.reason))) throw new Refuse(400, 'Unknown decision.');
     const entry = { time: new Date().toISOString(), decision: b.decision, reason: String(b.reason || '').slice(0, 200) };
     for (const k of ['need', 'words', 'source', 'test']) entry[k] = text(b[k], 300);
     const job = writing.then(async () => { const all = [...await decisions(), entry].slice(-200); await writeFile(logFile, JSON.stringify(all, null, 1)); return all; });

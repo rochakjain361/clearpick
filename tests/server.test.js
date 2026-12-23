@@ -13,6 +13,10 @@ test('start over clears the decision record', async () => {
   const kept = await (await post('/api/decisions', { decision: 'Rejected', need: 'No white cast', words: 'x', source: 'y', test: 'not tested' })).json(); assert.equal(kept.length, 1);
   assert.equal((await post('/api/reset', {})).status, 200); assert.deepEqual(await (await fetch(url + '/api/decisions')).json(), []);
 });
+test('only known order outcomes are recorded', async () => {
+  const b = { decision: 'Outcome', need: 'No white cast', words: 'x', source: 'y', test: 'z' };
+  assert.equal((await post('/api/decisions', { ...b, reason: 'Sales tripled' })).status, 400); assert.equal((await post('/api/decisions', { ...b, reason: 'Returns rose' })).status, 200); await post('/api/reset', {});
+});
 test('bad input is refused', async () => {
   assert.equal((await post('/api/shop', 'nope')).status, 400); assert.equal((await post('/api/shop', '{}', { 'content-type': 'text/plain' })).status, 415);
   assert.equal((await post('/api/constructor', {})).status, 404); assert.equal((await fetch(url + '/..%2fsettings.json')).status, 404); assert.equal((await fetch(url + '/%')).status, 400);

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Alert, Button, Badge, TextArea, TextInput, Spinner } from '@razorpay/blade/components';
-import { wins, verdict, countBatch, total, PASS, TESTABLE, VERDICTS, healthTerm, pool, xray } from '../../shared/engine.js';
+import { learn, trackRecord, REASONS, OUTCOMES, wins, verdict, countBatch, total, PASS, TESTABLE, VERDICTS, healthTerm, pool, xray } from '../../shared/engine.js';
 import { sample, run, evals, P1, product, doc, needs, mask, namedGap, topChoice, checkClaim, draftFix, savedRematch, liveShopper } from './data.js';
 import { Shelf, Opening } from './Shelf.jsx';
 import { ShopperPanel } from './ShopperPanel.jsx';
@@ -9,12 +9,11 @@ import { StatusBadge, Pips, Mark, Listing, Actions, Back, Why, Check } from './u
 
 /** The list reacts to what the merchant already decided: live fixes are being measured, rejected ones drop down. */
 export function rank(entries) {
-  const last = Object.fromEntries(entries.map(e => [e.need, e.decision]));
-  const place = n => ({ Published: 1, Rejected: 4 }[last[n.label]] ?? (n.status === 'fix' ? 0 : TESTABLE.includes(n.status) ? 2 : 3));
-  return needs.map(n => ({ ...n, last: last[n.label] })).sort((a, b) => place(a) - place(b));
+  const memory = learn(entries), place = n => n.past?.place ?? (n.status === 'fix' ? 0 : TESTABLE.includes(n.status) ? 2 : 3);
+  return needs.map(n => ({ ...n, past: memory[n.label] })).sort((a, b) => place(a) - place(b));
 }
 export function MissedNeeds({ open, entries, startOver }) {
-  const list = rank(entries), top = list.find(n => n.status === 'fix' && !['Published', 'Rejected'].includes(n.last)) || list[0], changed = list.some(n => ['Published', 'Rejected'].includes(n.last));
+  const list = rank(entries), top = list.find(n => n.status === 'fix' && (!n.past || n.past.state === 'words')) || list[0], changed = list.some(n => n.past), lessons = list.filter(n => n.past?.lesson);
   return (<>
     <div className="stage hero"><Opening key={top.id} runs={top.before} /><div className="wrap">
       <div className="say">
@@ -27,14 +26,16 @@ export function MissedNeeds({ open, entries, startOver }) {
     </div></div>
     <div className="wrap page">
       <dl className="basics">
+        <div><dt>Today</dt><dd>Asha has to guess: cut the price, buy more ads or rewrite the listing. She can’t tell what worked. This is our assumption, still to check with merchants.</dd></div>
         <div><dt>The signal</dt><dd>Needs that AI assistants matched to another brand. These five are samples. In a real version, they come from ACE searches.</dd></div>
         <div><dt>Why AI</dt><dd>A fixed rule can spot an empty field. It can’t tell you which one lost the sale.</dd></div>
         <div><dt>What it’s worth</dt><dd>Each extra order is worth <b>₹{P1.price}</b>. ClearPick doesn’t guess how many you’ll win.</dd></div>
       </dl>
       <div className="listhead"><h2>Five shopper needs, most fixable first</h2>{changed && <p>Reordered using your decisions.</p>}{entries.length > 0 && <Button size="small" variant="tertiary" onClick={startOver}>Start over</Button>}</div>
+      {lessons.length > 0 && <section className="learned" aria-live="polite"><h3>What ClearPick learned from you</h3><ul>{lessons.map(n => <li key={n.id}><b>{n.label}</b>{n.past.lesson}</li>)}</ul></section>}
       <ul className="needs">{list.map(n => <li key={n.id}><button type="button" onClick={() => open(n.id)}>
         <strong>{n.label}</strong><span className="quote">{n.text}</span>
-        <span className="score"><Pips won={n.won} /><b>{n.won} of 10</b></span>{n.last === 'Published' ? <Badge size="medium" color="primary">Live, measuring</Badge> : n.last === 'Rejected' ? <Badge size="medium" color="neutral">You rejected it</Badge> : <StatusBadge status={n.status} />}<span className="go" aria-hidden="true">›</span></button></li>)}</ul>
+        <span className="score"><Pips won={n.won} /><b>{n.won} of 10</b></span>{n.past ? <Badge size="medium" color={n.past.color}>{n.past.badge}</Badge> : <StatusBadge status={n.status} />}<span className="go" aria-hidden="true">›</span></button></li>)}</ul>
     </div></>);
 }
 
@@ -95,7 +96,7 @@ export function NoFix({ n, back }) {
   </div>);
 }
 
-export function OneFactFix({ n, live, fix, setFix, next, reject, back }) {
+export function OneFactFix({ n, live, past, fix, setFix, next, reject, back }) {
   const [busy, setBusy] = useState(''), [err, setErr] = useState('');
   const src = doc(fix.source_id), dirty = fix.added_text !== fix.checkedText, ok = !dirty && fix.check?.supported;
   const over = n.id === 'N1' ? 'Leaves zero white cast for everyone.' : '100% fragrance-free and safe for everyone.';
@@ -107,6 +108,7 @@ export function OneFactFix({ n, live, fix, setFix, next, reject, back }) {
     <h1>One true fact to add</h1>
     <Why>We don’t write better marketing. We add one fact the brand can prove.</Why>
     <p className="lede">{n.fix.explanation}</p>
+    {past?.words === fix.added_text && ['words', 'proof', 'flat', 'returns'].includes(past.state) && <Alert isFullWidth isDismissible={false} color="notice" title="ClearPick remembers these words" description={`${past.outcome ? 'Example outcome' : 'You rejected them'}: ${past.reason}. Change the words, or go on if you’ve changed your mind.`} />}
     <div className="fixgrid">
       <Listing p={P1} name="Original listing" tone="plain">{P1.description}</Listing>
       <Listing p={P1} name="Proposed listing" tone="new">{P1.description} <mark className={ok ? 'add' : dirty ? 'pend' : 'stop'}>{fix.added_text}</mark></Listing>
@@ -214,30 +216,41 @@ function Size() {
     <p className="sum" aria-live="polite">{ok ? <><b>₹{Math.round(a / 1000 * b * P1.price).toLocaleString('en-IN')}</b> a month in extra orders at ₹{P1.price} each, if you hit that target</> : <>Every extra order is worth <b>₹{P1.price}</b></>}</p></section>);
 }
 
-export function Decide({ n, fix, result, entries, act, state, edit, home }) {
-  const [reason, setReason] = useState(''), good = result?.verdict === 'helped', src = doc(fix.source_id);
-  const go = decision => { act(decision, reason.trim()); setReason(''); };
+export function Decide({ n, fix, result, entries, memory, act, state, setState, edit, home }) {
+  const [reason, setReason] = useState(''), past = memory[n.label], track = trackRecord(memory), missed = track.of > track.right && state !== 'outcome', src = doc(fix.source_id);
+  const good = result?.verdict === 'helped' && (!missed || Boolean(result.strength?.every(s => s.status === 'pass'))); // after a wrong call, a fix needs all four checks before Publish is suggested
+  const go = (decision, why = reason.trim()) => { act(decision, why); setReason(''); };
+  const deciding = !state || state === 'why', outcome = state === 'outcome' ? past : null, up = state === 'published' || (outcome && !outcome.down);
   return (<div className="wrap page">
-    <h1>{state === 'published' ? 'Live in the sample store' : state === 'rejected' ? 'Fix rejected. Nothing changed.' : 'Your decision'}</h1>
+    <h1>{outcome ? (up ? 'Example: orders say keep it' : outcome.state === 'returns' ? 'Example: returns say take it down' : 'Example: orders say take it down') : state === 'published' ? 'Live in the sample store' : state === 'rejected' ? 'Fix rejected. Nothing changed.' : state === 'why' ? 'Why are you rejecting it?' : 'Your decision'}</h1>
     <Why>The merchant decides. In a real pilot, paid orders decide what stays.</Why>
     <div className="decide">
-      <section className={`store${state === 'published' ? ' live' : ''}`}>
+      <section className={`store${up ? ' live' : ''}`}>
         <div className="bar"><i /><i /><i /><span>Dewleaf sample store</span></div>
-        <div className="in"><img src="packs/P1.webp" alt="Dewleaf sunscreen tube" width="480" height="955" /><div><h2>{P1.title}</h2><p className="price">₹{P1.price}<span>{P1.size}</span></p><p>{P1.description}{state === 'published' ? <motion.mark className="add" initial={{ opacity: 0 }} animate={{ opacity: 1 }}> {fix.added_text}</motion.mark> : ''}</p>
-          <p className="state">{state === 'published' ? 'New words are live' : 'Original listing is live'}</p></div></div>
+        <div className="in"><img src="packs/P1.webp" alt="Dewleaf sunscreen tube" width="480" height="955" /><div><h2>{P1.title}</h2><p className="price">₹{P1.price}<span>{P1.size}</span></p><p>{P1.description}{up ? <motion.mark className="add" initial={{ opacity: 0 }} animate={{ opacity: 1 }}> {fix.added_text}</motion.mark> : ''}</p>
+          <p className="state">{up ? 'New words are live' : outcome ? 'Original listing is back' : 'Original listing is live'}</p></div></div>
       </section>
-      <section className="receipt"><h2>{state === 'published' ? 'What you published' : state === 'rejected' ? 'What you rejected' : 'What you’re deciding on'}</h2><dl>
+      <section className="receipt"><h2>{state === 'published' || outcome ? 'What you published' : state === 'rejected' ? 'What you rejected' : 'What you’re deciding on'}</h2><dl>
         <dt>Need</dt><dd>{n.label}</dd><dt>Words</dt><dd>{fix.added_text}</dd><dt>Source</dt><dd>{src.name}</dd>
         <dt>Test</dt><dd>{result ? <>{result.all ? <b>{of(total(result.all.counts.before))} → {of(total(result.all.counts.after))}</b> : <b>{result.count.before} → {result.count.after} of 10</b>}<br />{VERDICTS[result.verdict]}</> : 'Not tested'}</dd></dl>
+        {!state && missed && <p className="care">The AI shoppers got an earlier fix wrong, so ClearPick now suggests publishing only if all four checks pass.</p>}
         {!state && <><TextInput label="Reason (optional)" placeholder="Why did you decide this?" value={reason} onChange={({ value }) => setReason(value)} maxCharacters={200} />
-          <div className="btns"><Button isFullWidth size="large" isDisabled={!result} variant={good ? 'primary' : 'secondary'} onClick={() => go('Published')}>Publish to sample store</Button><Button isFullWidth size="large" variant={good ? 'secondary' : 'primary'} onClick={edit}>Edit again</Button><Button isFullWidth size="large" variant="tertiary" onClick={() => go('Rejected')}>Reject</Button></div></>}
-        {state === 'published' && <div className="btns"><Button isFullWidth size="large" onClick={home}>Next missed need</Button><Button isFullWidth size="large" variant="secondary" onClick={() => go('Undone')}>Undo</Button></div>}
+          <div className="btns"><Button isFullWidth size="large" isDisabled={!result} variant={good ? 'primary' : 'secondary'} onClick={() => go('Published')}>Publish to sample store</Button><Button isFullWidth size="large" variant={good ? 'secondary' : 'primary'} onClick={edit}>Edit again</Button><Button isFullWidth size="large" variant="tertiary" onClick={() => setState('why')}>Reject</Button></div></>}
+        {state === 'why' && <div className="btns"><p>Pick a reason. It changes what ClearPick does next.</p>{Object.entries(REASONS).map(([k, r]) => <Button key={k} isFullWidth size="large" variant="secondary" onClick={() => go('Rejected', reason.trim() ? `${r}: ${reason.trim()}` : r)}>{r}</Button>)}<Button isFullWidth variant="tertiary" onClick={() => setState(null)}>Don’t reject</Button></div>}
+        {state === 'rejected' && past?.lesson && <p className="care"><b>ClearPick learned</b>{past.lesson}</p>}
+        {(state === 'published' || outcome) && <div className="btns"><Button isFullWidth size="large" onClick={home}>Next missed need</Button><Button isFullWidth size="large" variant="secondary" onClick={() => go('Undone')}>Undo</Button></div>}
         {state === 'rejected' && <div className="btns"><Button isFullWidth size="large" onClick={home}>Next missed need</Button><Button isFullWidth size="large" variant="secondary" onClick={edit}>Edit again</Button></div>}
       </section>
     </div>
-    <section className="after"><h2>What happens next</h2><p>In a real version, paid orders decide if this worked, not AI shoppers.</p>
-      <ol><li><b>Publish on one product</b>Similar products stay unchanged as the comparison.</li><li><b>Compare paid orders</b>Orders per 1,000 relevant searches, changed against unchanged.</li><li><b>Watch returns</b>If more people send it back, the line comes down.</li><li><b>Learn</b>Your decisions already reorder the list of needs. Real orders would too.</li></ol></section>
+    {(state === 'published' || outcome) && <section className="after tryit"><h2>Then the orders come in. What does ClearPick do?</h2><p>Pick an example. These are not real results. In a pilot, paid orders and returns would decide.</p>
+      <div className="outs" role="group" aria-label="Example outcomes">{Object.entries(OUTCOMES).map(([k, o]) => <button key={k} type="button" aria-pressed={outcome?.state === k} onClick={() => go('Outcome', o)}>{o}</button>)}</div>
+      <div aria-live="polite">{outcome && <ul className="does">
+        <li><b>The listing</b>{up ? 'The new words stay.' : 'The new words come off. The original is back.'}</li>
+        <li><b>The AI shoppers</b>{outcome.right ? 'They called it right.' : 'They got this wrong.'}</li>
+        <li><b>Next time</b>{{ up: 'This need is done. ClearPick moves on to the next one.', flat: 'This need moves down. ClearPick asks for stronger tests before it suggests publishing again.', returns: 'ClearPick warns you if these words come back, and asks for stronger tests before it suggests publishing.' }[outcome.state]}</li></ul>}</div></section>}
+    {deciding && <section className="after"><h2>What happens next</h2><p>In a real version, paid orders decide if this worked, not AI shoppers.</p>
+      <ol><li><b>Publish on one product</b>Similar products stay unchanged as the comparison.</li><li><b>Compare paid orders</b>Orders per 1,000 relevant searches, changed against unchanged.</li><li><b>Watch returns</b>If more people send it back, the line comes down.</li><li><b>Learn</b>Your reasons and the orders change what ClearPick suggests next.</li></ol></section>}
     <Size />
-    {entries.length > 0 && <section className="log"><h2>Decision record</h2><ul>{[...entries].reverse().map((e, i) => <li key={i}><Badge color={{ Published: 'positive', Rejected: 'negative', Undone: 'notice' }[e.decision]}>{e.decision}</Badge><div><b>{e.words}</b><span>{e.need} · Source: {e.source} · Test: {e.test}</span><span>Reason: {e.reason || 'none given'}</span></div><time>{new Date(e.time).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</time></li>)}</ul></section>}
+    {entries.length > 0 && <section className="log"><h2>Decision record</h2><ul>{[...entries].reverse().map((e, i) => <li key={i}><Badge color={{ Published: 'positive', Rejected: 'negative', Undone: 'notice', Outcome: 'information' }[e.decision]}>{e.decision === 'Outcome' ? 'Example' : e.decision}</Badge><div><b>{e.words}</b><span>{e.need} · Source: {e.source} · Test: {e.test}</span><span>{e.decision === 'Outcome' ? 'Example outcome' : 'Reason'}: {e.reason || 'none given'}</span></div><time>{new Date(e.time).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</time></li>)}</ul></section>}
   </div>);
 }
