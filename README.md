@@ -78,9 +78,9 @@ All 10 true claims get through. The AI checker answered three times for each cla
 
 1. **Health rule.** For the rosacea shopper, the AI fix writer drafted "No added fragrance." It is true, but it implies the product suits a skin condition nobody tested. A fixed rule in `shared/engine.js` blocks any fix when the need names a health condition. The word list is short and finds only 3 of 10 test needs, so in a live run an AI health reader checks as well. It found all 10.
 2. **Fixed claim rules run before the AI checker**, even offline. They compare whole phrases such as "37 of 40" and "after 5 minutes", keep time conditions, and stop health words, comparisons and topics the brand's documents list as not tested.
-3. **Decisions reorder the list of missed needs**, and the merchant can size the opportunity with their own numbers.
+3. **Decisions reorder the list of missed needs**, **Start over** clears them, and the merchant can size the opportunity with their own numbers.
 4. **Need X-ray** shows what each listing says about every part of the need. Code drops any quote that is not in the listing.
-5. **Strength card, shopper panel and How we know** show the evidence behind a result. Click any shopper in the Rematch to see the order they saw, their choice and their reason.
+5. **Strength card, shopper panel and How we know** show the evidence behind a result. Click any shopper on the Test again screen to see the order they saw, their choice and their reason.
 6. The sample products, documents and needs are unchanged.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design, the plan for real orders and the hard questions.

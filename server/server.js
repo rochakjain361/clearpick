@@ -3,11 +3,11 @@ import { createServer } from 'node:http';
 import { readFile, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import { extname, join, normalize, sep } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { ask, provider, settings } from './ai.js';
 import { withFix, codeCheck, healthTerm, P1_ID } from '../shared/engine.js';
 
-const root = fileURLToPath(new URL('../dist/', import.meta.url)), logFile = new URL('../results/decisions.json', import.meta.url);
+const root = fileURLToPath(new URL('../dist/', import.meta.url)), logFile = process.env.CLEARPICK_LOG ? pathToFileURL(process.env.CLEARPICK_LOG) : new URL('../results/decisions.json', import.meta.url);
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
 const data = read('sample'), saved = read('run'), target = data.products.find(p => p.id === P1_ID);
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2', '.json': 'application/json' };
@@ -47,6 +47,10 @@ const api = {
     const entry = { time: new Date().toISOString(), decision: b.decision, reason: String(b.reason || '').slice(0, 200) };
     for (const k of ['need', 'words', 'source', 'test']) entry[k] = text(b[k], 300);
     const job = writing.then(async () => { const all = [...await decisions(), entry].slice(-200); await writeFile(logFile, JSON.stringify(all, null, 1)); return all; });
+    writing = job.catch(() => {}); return job;
+  },
+  reset() { // Start over: clears the merchant's own decisions, never the saved test results
+    const job = writing.then(async () => { await writeFile(logFile, '[]'); return []; });
     writing = job.catch(() => {}); return job;
   },
 };

@@ -65,5 +65,6 @@ const KEY = 'clearpick-log';
 export const log = {
   async read(server) { if (server) return fetch('api/decisions').then(r => r.json()).catch(() => []); try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } },
   async add(server, entry) { if (server) return post('decisions', entry); const all = [...await log.read(false), { ...entry, time: new Date().toISOString() }]; try { localStorage.setItem(KEY, JSON.stringify(all)); } catch { /* private window: kept on screen only */ } return all; },
+  async clear(server) { if (server) await post('reset', {}); try { localStorage.removeItem(KEY); } catch { /* private window */ } },
 };
 export const day = iso => new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });

@@ -9,7 +9,7 @@ import { needs, run, doc, health, log, day } from './data.js';
 import { HowWeKnow } from './HowWeKnow.jsx';
 import { MissedNeeds, LossReplay, NoFix, OneFactFix, Rematch, Decide } from './screens.jsx';
 
-const STEPS = ['Missed needs', 'Loss replay', 'One-fact fix', 'Rematch', 'Decide'];
+const STEPS = ['Missed needs', 'Why we lost', 'One-fact fix', 'Test again', 'Decide'];
 const fresh = n => ({ ...n.fix, checkedText: n.fix.added_text, check: run.checks.find(c => c.added_text === n.fix.added_text && c.source_id === n.fix.source_id) });
 
 function App() {
@@ -27,6 +27,7 @@ function App() {
     const entry = { decision, reason, need: n.label, words: fix.added_text, source: doc(fix.source_id).name, test: result ? `${result.all ? `${total(result.all.counts.before).won} → ${total(result.all.counts.after).won} of ${total(result.all.counts.after).of}` : `${result.count.before} → ${result.count.after} of 10`}, ${VERDICTS[result.verdict].toLowerCase()} (${result.live ? 'live run' : 'recorded run'})` : 'not tested' };
     try { setEntries(await log.add(Boolean(server), entry)); } catch { setEntries(e => [...e, { ...entry, time: new Date().toISOString() }]); }
   };
+  const startOver = async () => { try { await log.clear(Boolean(server)); } catch { /* the screen still resets */ } setEntries([]); setId(null); setFixRaw(null); setResult(null); setState(null); setReached(0); home(); };
   const home = () => { leave(); setStep(0); window.scrollTo(0, 0); };
   const nofix = n && !TESTABLE.includes(n.status);
   return (<>
@@ -39,7 +40,7 @@ function App() {
         <span className="rec"><i className={live ? 'on' : ''} />{live ? 'Live run' : `Recorded run, ${day(run.recorded)}`}<small>{live || run.model}</small></span></div>
     </div></header>
     {how ? <main key="how"><HowWeKnow entries={entries} back={leave} /></main> : <main key={`${step}${id}`}>
-      {step === 0 && <MissedNeeds open={open} entries={entries} />}
+      {step === 0 && <MissedNeeds open={open} entries={entries} startOver={startOver} />}
       {step === 1 && (nofix ? <NoFix n={n} back={home} /> : <LossReplay n={n} next={() => go(2)} back={home} />)}
       {step === 2 && <OneFactFix n={n} live={live} fix={fix} setFix={setFix} next={() => go(3)} back={() => go(1)} reject={() => { act('Rejected', 'Rejected before testing'); go(4); }} />}
       {step === 3 && <Rematch n={n} live={live} fix={fix} result={result} setResult={r => { setResult(r); setState(null); }} next={() => go(4)} back={() => go(2)} />}

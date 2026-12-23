@@ -18,7 +18,7 @@ flowchart LR
   D[Proof documents] --> W
   W --> G{Claim gate}
   G -- blocked --> H[No honest fix]
-  G -- passed --> R[Rematch<br/>10 before, 10 after, 10 + 10 everyday]
+  G -- passed --> R[Test again<br/>10 before, 10 after, 10 + 10 everyday]
   R --> M[Merchant decides]
   M --> S[Sample store + undo]
   M --> Q[Decision record]

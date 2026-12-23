@@ -13,20 +13,25 @@ export function rank(entries) {
   const place = n => ({ Published: 1, Rejected: 4 }[last[n.label]] ?? (n.status === 'fix' ? 0 : TESTABLE.includes(n.status) ? 2 : 3));
   return needs.map(n => ({ ...n, last: last[n.label] })).sort((a, b) => place(a) - place(b));
 }
-export function MissedNeeds({ open, entries }) {
+export function MissedNeeds({ open, entries, startOver }) {
   const list = rank(entries), top = list.find(n => n.status === 'fix' && !['Published', 'Rejected'].includes(n.last)) || list[0], changed = list.some(n => ['Published', 'Rejected'].includes(n.last));
   return (<>
     <div className="stage hero"><Opening key={top.id} runs={top.before} /><div className="wrap">
       <div className="say">
         <h1>Sales Dewleaf could win</h1>
-        <Why>Shoppers now ask AI what to buy. When it picks another brand, the merchant never finds out why.</Why>
+        <p className="intro">Asha runs growth at Dewleaf, a skincare brand selling through Razorpay ACE. When an AI assistant picks another brand, she never finds out why.</p>
         <blockquote>“{top.text}”</blockquote>
         <p>Ten AI shoppers with this need read all five listings. <b>{top.won === 0 ? 'None' : top.won} of them chose Dewleaf.</b></p>
         <Button size="large" onClick={() => open(top.id)}>See why we lost</Button>
       </div>
     </div></div>
     <div className="wrap page">
-      <div className="listhead"><h2>Five shopper needs, most fixable first</h2>{changed && <p>Reordered using your decisions.</p>}</div>
+      <dl className="basics">
+        <div><dt>The signal</dt><dd>Needs that AI assistants matched to another brand. These five are samples. In a real version, they come from ACE searches.</dd></div>
+        <div><dt>Why AI</dt><dd>A fixed rule can spot an empty field. It can’t tell you which one lost the sale.</dd></div>
+        <div><dt>What it’s worth</dt><dd>Each extra order is worth <b>₹{P1.price}</b>. ClearPick doesn’t guess how many you’ll win.</dd></div>
+      </dl>
+      <div className="listhead"><h2>Five shopper needs, most fixable first</h2>{changed && <p>Reordered using your decisions.</p>}{entries.length > 0 && <Button size="small" variant="tertiary" onClick={startOver}>Start over</Button>}</div>
       <ul className="needs">{list.map(n => <li key={n.id}><button type="button" onClick={() => open(n.id)}>
         <strong>{n.label}</strong><span className="quote">{n.text}</span>
         <span className="score"><Pips won={n.won} /><b>{n.won} of 10</b></span>{n.last === 'Published' ? <Badge size="medium" color="primary">Live, measuring</Badge> : n.last === 'Rejected' ? <Badge size="medium" color="neutral">You rejected it</Badge> : <StatusBadge status={n.status} />}<span className="go" aria-hidden="true">›</span></button></li>)}</ul>
@@ -123,7 +128,7 @@ export function OneFactFix({ n, live, fix, setFix, next, reject, back }) {
       </div>
     </div>
     <Actions>
-      {dirty ? <Button size="large" isDisabled={!!busy} onClick={() => check(fix)}>Check these words</Button> : <Button size="large" isDisabled={!ok || !!busy} onClick={next}>Run the rematch</Button>}
+      {dirty ? <Button size="large" isDisabled={!!busy} onClick={() => check(fix)}>Check these words</Button> : <Button size="large" isDisabled={!ok || !!busy} onClick={next}>Test again</Button>}
       <Button size="large" variant="secondary" onClick={reject}>Reject this fix</Button><Back onClick={back} />
     </Actions>
   </div>);
