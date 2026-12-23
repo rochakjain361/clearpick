@@ -74,3 +74,8 @@ test('the AI writer is told which words were turned down, and only for that need
   const ask = avoid => JOBS.writer.input({ need: 'n', reason: 'r', target: data.products[0], proof: data.proof, avoid });
   assert.ok(ask(turnedDown(log, 'No white cast')).includes('some words')); assert.equal(ask([]), ask(undefined)); assert.ok(!ask([]).includes('turned down'));
 });
+test('the reasons a fix worked are counted from saved answers, and its words are really in the fix', () => {
+  const { N1, N2 } = evals.needs;
+  for (const x of [N1, N2]) for (const r of x.why.rows.filter(r => r.changed)) assert.ok(x.added_text.includes(r.now[1]));
+  assert.equal(N1.why.answered, 3); assert.equal(N2.why.answered, 0); assert.ok(N1.why.rows.every(r => r.said.won >= 27 && r.said.of === 30)); assert.equal(N2.why.sawNewWords.of, 81);
+});

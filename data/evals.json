@@ -20,6 +20,87 @@
   "N1": {
    "label": "No white cast",
    "rival": "P2",
+   "why": {
+    "rows": [
+     {
+      "asked": "Sunscreens always leave me looking grey",
+      "rival": [
+       "states",
+       "No visible white cast"
+      ],
+      "before": [
+       "silent",
+       ""
+      ],
+      "now": [
+       "states",
+       "37 of 40 saw no visible white cast"
+      ],
+      "changed": true,
+      "said": {
+       "won": 30,
+       "of": 30
+      }
+     },
+     {
+      "asked": "deep brown",
+      "rival": [
+       "partly",
+       "No visible white cast"
+      ],
+      "before": [
+       "silent",
+       ""
+      ],
+      "now": [
+       "states",
+       "medium to deep skin tones"
+      ],
+      "changed": true,
+      "said": {
+       "won": 29,
+       "of": 30
+      }
+     },
+     {
+      "asked": "oily skin",
+      "rival": [
+       "states",
+       "Matte sunscreen for oily skin"
+      ],
+      "before": [
+       "partly",
+       "Suits all skin types"
+      ],
+      "now": [
+       "states",
+       "all with oily skin"
+      ],
+      "changed": true,
+      "said": {
+       "won": 29,
+       "of": 30
+      }
+     }
+    ],
+    "answered": 3,
+    "panel": {
+     "won": 30,
+     "of": 30
+    },
+    "vague": {
+     "won": 16,
+     "of": 30
+    },
+    "sawNewWords": {
+     "won": 0,
+     "of": 0
+    },
+    "sensitive": {
+     "won": 0,
+     "of": 0
+    }
+   },
    "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
    "verdict": "helped",
    "counts": {
@@ -186,6 +267,61 @@
   "N2": {
    "label": "No fragrance",
    "rival": "P4",
+   "why": {
+    "rows": [
+     {
+      "asked": "sunscreen without fragrance",
+      "rival": [
+       "states",
+       "Fragrance-free mineral sunscreen"
+      ],
+      "before": [
+       "silent",
+       ""
+      ],
+      "now": [
+       "partly",
+       "No added fragrance"
+      ],
+      "changed": true,
+      "said": null
+     },
+     {
+      "asked": "Perfumed skincare irritates me",
+      "rival": [
+       "partly",
+       "for sensitive skin"
+      ],
+      "before": [
+       "partly",
+       "Suits all skin types"
+      ],
+      "now": [
+       "partly",
+       "Suits all skin types"
+      ],
+      "changed": false,
+      "said": null
+     }
+    ],
+    "answered": 0,
+    "panel": {
+     "won": 0,
+     "of": 19
+    },
+    "vague": {
+     "won": 0,
+     "of": 19
+    },
+    "sawNewWords": {
+     "won": 61,
+     "of": 81
+    },
+    "sensitive": {
+     "won": 45,
+     "of": 81
+    }
+   },
    "added_text": "No added fragrance.",
    "verdict": "unclear",
    "counts": {

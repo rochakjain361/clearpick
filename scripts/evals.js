@@ -7,6 +7,21 @@ import { wins, byPosition, countBatch, pooled, total, tally, gain, verdict, code
 const url = f => new URL(`../${f}`, import.meta.url), read = f => JSON.parse(readFileSync(url(f)));
 const plus = (a, b) => ({ won: a.won + b.won, of: a.of + b.of }), sum = l => l.reduce(plus, { won: 0, of: 0 });
 
+// Which words in the fix answer which part of the need. We matched these; the code checks the words are really there and counts the shoppers' reasons.
+const ANSWERS = {
+  N1: { 'no grey cast': ['37 of 40 saw no visible white cast', 'states', /cast|grey/i], 'suits deep skin': ['medium to deep skin tones', 'states', /deep|dark/i], 'suits oily skin': ['all with oily skin', 'states', /oily/i] },
+  N2: { 'fragrance free': ['No added fragrance', 'partly'], 'non-irritating skin': null },
+};
+function whyItChanged(id, added, conditions, after, rival) {
+  const rows = Object.entries(ANSWERS[id]).map(([label, answer]) => {
+    const c = conditions.find(x => x.label === label), [quote, status, said] = answer || [];
+    if (!c || (quote && !added.includes(quote))) throw new Error(`The answer for "${label}" is not in the added words`);
+    return { asked: c.shopper_words, rival: [c.a_status, c.a_quote], before: [c.b_status, c.b_quote], now: quote ? [status, quote] : [c.b_status, c.b_quote], changed: Boolean(quote), said: said ? { won: after.filter(r => said.test(r.reason)).length, of: after.length } : null };
+  });
+  const stayed = after.filter(r => r.choice === rival), won = after.filter(r => r.choice === 'P1'), n = (l, re) => ({ won: l.filter(r => re.test(r.reason)).length, of: l.length });
+  return { rows, answered: rows.filter(r => r.now[0] === 'states' && r.before[0] !== 'states').length, panel: n(won, /panel|evidence|test/i), vague: n(won, /(P2|Sunna).*(skin tones|unqualified|untested)/), sawNewWords: n(stayed, /added fragrance/i), sensitive: n(stayed, /sensitive/i) };
+}
+
 export function compute() {
   const sample = read('data/sample.json'), run = read('data/run.json'), labels = read('data/claims.json');
   const s5 = read('results/step0-claude-sonnet-5-6.json'), h5 = read('results/step0-claude-haiku-5-5.json'), wording = read('results/robust-wording.json');
@@ -42,7 +57,8 @@ export function compute() {
       { id: 'model', name: 'Works on a second AI model', status: m ? pass(m) : 'none', ...(m && line(m)), model: has('second', id)[0]?.model },
       { id: 'unrelated', name: 'An unrelated fact does not work', status: !u ? 'none' : ['above', 'below'].every(k => gain(u.before[k], u.after[k]) < PASS.gain) ? 'pass' : 'fail', ...(u && line(u)) },
     ];
-    return [id, { label: need(id).label, rival, added_text: main[0].added_text, verdict: verdict(c), counts: c, batches: main.map(b => wins(b.after)), strength,
+    const why = whyItChanged(id, main[0].added_text, run.needs[id].read.conditions, main.flatMap(b => b.after), rival);
+    return [id, { label: need(id).label, rival, why, added_text: main[0].added_text, verdict: verdict(c), counts: c, batches: main.map(b => wins(b.after)), strength,
       first: { verdict: verdict({ ...first, guardBefore: { won: 0, of: 0 }, guardAfter: { won: 0, of: 0 } }), counts: first, batches: early[id].map(b => wins(b.after)) } }];
   }));
 

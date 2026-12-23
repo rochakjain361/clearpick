@@ -62,6 +62,7 @@ export function LossReplay({ n, next, back }) {
     <h1>Why the shopper chose another brand</h1>
     <Why>{n.id === 'N1' ? 'Dewleaf had the right product. Its listing left out one fact.' : 'You can’t fix a loss you can’t see. This shows the one fact the listing left out.'}</Why>
     <Shopper n={n} />
+    <section className="picks"><h2>How the AI picks</h2><ol><li><b>Reads</b>what the shopper asked for</li><li><b>Drops</b>anything over budget or out of stock</li><li><b>Compares</b>what each listing says about every ask</li><li><b>Picks</b>the listing that answers best</li></ol></section>
     <div className="versus">
       <Listing p={winner} name="Another brand" tag={`Chosen ${n.before.filter(r => r.choice === winner.id).length} of 10 times`} tone="won"
         footer={<p className="note good">This line seemed to decide it.</p>}><Mark text={winner.description} part={fact} className="key" /></Listing>
@@ -146,7 +147,7 @@ const of = c => `${c.won} of ${c.of}`;
 /** A new wording, or a live run, has only its own batch to go on. The other three checks were not run on it. */
 const strengthOf = c => [{ id: 'position', name: 'Works above and below the main rival', status: verdict(c) === 'helped' ? 'pass' : 'fail', after: total(c.after), above: c.after.above, below: c.after.below },
   ...['Works when shoppers use different words', 'Works on a second AI model', 'An unrelated fact does not work'].map((name, i) => ({ id: `x${i}`, name, status: 'none' }))];
-const Strength = ({ list }) => <div className="strength"><h3>How strong is this result?</h3><ul>{list.map(s => <li key={s.id} className={s.status}><Check status={s.status} /><b>{s.name}</b>
+const Strength = ({ list }) => <div className="strength"><h2>We tried to break this result</h2><ul>{list.map(s => <li key={s.id} className={s.status}><Check status={s.status} /><b>{s.name}</b>
   <span>{s.status === 'none' ? 'No run with these words yet' : s.id === 'unrelated' ? `${of(s.after)} chose Dewleaf` : <><i>{of(s.above)} above</i><i>{of(s.below)} below</i></>}</span></li>)}</ul>
   <small>Pass means a gain of {PASS.gain} points or more in both list positions. For the last check, it means no such gain.</small></div>;
 /** The first round against the balanced round: how the finding changed once list order was controlled. */
@@ -154,6 +155,22 @@ const Rounds = ({ all }) => <div className="rounds"><h3>What looked like a win, 
   {[['First round, order left to chance', all.first.counts.after], ['Balanced round, half above and half below', all.counts.after]].map(([name, a]) => <div key={name} className="round"><b>{name}</b>
     {['above', 'below'].map(k => <p key={k}><span>{k === 'above' ? 'Above the rival' : 'Below the rival'}</span><i><em style={{ width: `${100 * a[k].won / a[k].of}%` }} /><u style={{ left: `${PASS.gain}%` }} /></i><strong>{of(a[k])}</strong></p>)}</div>)}
   <small>The line marks the {PASS.gain}-point pass mark. Before the fix, every one of these was 0.</small></div>;
+/** Marks every phrase in `parts` inside `text`. */
+const Marks = ({ text, parts }) => { const at = parts.map(p => [text.indexOf(p), p]).filter(([i]) => i >= 0).sort((a, b) => a[0] - b[0]); let from = 0; const out = []; for (const [i, p] of at) { out.push(text.slice(from, i), <mark key={i}>{p}</mark>); from = i + p.length; } return <>{out}{text.slice(from)}</>; };
+/** Why the same small change did, or didn't, move the choice. Every count comes from the shoppers' saved reasons. */
+function WhyItChanged({ n, all }) {
+  const w = all.why, helped = all.verdict === 'helped', plain = all.strength.find(s => s.id === 'unrelated').after;
+  const facts = helped ? [[of(w.panel), 'pointed to the panel test as their reason.'], [of(w.vague), 'said the other brand doesn’t say, or hasn’t shown, which skin tones its claim covers.'], [of(plain), 'chose Dewleaf when we added a different true fact. So it isn’t just about adding words.']]
+    : [[of(w.sawNewWords), 'who stayed with the other brand mentioned Dewleaf’s new words, and still chose “fragrance-free”.'], [of(w.sensitive), 'who stayed also liked “for sensitive skin”. Dewleaf has no proof for that, so it can’t say it.']];
+  return (<section className="xray whyx"><header><h2>{helped ? 'Why did one sentence change the choice?' : 'Why wasn’t this sentence enough?'}</h2>
+      <p className="big">{helped ? `Because it answers ${['no', 'one', 'two', 'three'][w.answered]} things the shopper asked about, with a test on people like her. The other brand promises no white cast, but doesn’t say for which skin tones.` : 'It answers one thing the shopper asked about, and the other brand already says it more firmly.'}</p>
+      <p className="line">“<Marks text={all.added_text} parts={w.rows.filter(r => r.changed).map(r => r.now[1])} />”</p></header>
+    <div className="xr head" aria-hidden="true"><span>The shopper asked for</span><span>Another brand</span><span>Dewleaf before</span><span>Dewleaf with the fix</span></div>
+    {w.rows.map(r => <div className="xr" key={r.asked}><p>“{r.asked}”</p><Cell who="Another brand" status={r.rival[0]} quote={r.rival[1]} /><Cell who="Dewleaf before" status={r.before[0]} quote={r.before[1]} />
+      <div className={`cell now ${r.now[0]}`}><span className="who">Dewleaf with the fix</span><b>{r.changed ? SAY[r.now[0]] : 'No change'}</b><q>{r.now[1]}</q>{r.said && <small>{of(r.said)} AI shoppers mentioned this in their reason</small>}</div></div>)}
+    <ul className="facts">{facts.map(([a, b]) => <li key={b}><b>{a}</b>{b}</li>)}</ul>
+    <p className="how">The AI gives reasons, not a score. We matched the fix to the need, and code counted the reasons by keyword.</p></section>);
+}
 export function Rematch({ n, live, fix, result, setResult, next, back }) {
   const [r, setR] = useState(result?.runs || { before: [], after: [], guardBefore: [], guardAfter: [] });
   const [again, setAgain] = useState(0), [pick, setPick] = useState(null), skip = useRef(Boolean(result));
@@ -199,10 +216,11 @@ export function Rematch({ n, live, fix, result, setResult, next, back }) {
             <p>{result.all && v !== 'helped' ? <>One early run gave {Math.max(...result.all.first.batches)} of 10 and looked like a win. With list order balanced, {of(total(result.all.counts.after))} shoppers chose Dewleaf. {v === 'position' ? EXPLAIN.position : 'That is not enough to act on.'}</>
               : <>{EXPLAIN[v]}{result.all && ` This batch gave ${result.count.after} of 10. All ${result.all.batches.length} batches together gave ${of(total(result.all.counts.after))}.`}</>}</p>
             {result.all && v !== 'helped' && <Rounds all={result.all} />}
-            <Strength list={result.strength} />
           </motion.div>}
       </section>
     </div>
+    {result?.all && <WhyItChanged n={n} all={result.all} />}
+    {result && <section className="strongbox"><Strength list={result.strength} /></section>}
     <p className="warn">Test shoppers are AI. This is not a sales forecast.</p>
     <Actions><Button size="large" isDisabled={!result} onClick={next}>Make the decision</Button><Button size="large" variant="secondary" isDisabled={!result} onClick={() => setAgain(a => a + 1)}>{live ? 'Run it again' : 'Replay'}</Button><Back onClick={back} /></Actions>
   </div>);
