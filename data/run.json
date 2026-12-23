@@ -1,0 +1,3940 @@
+{
+ "recorded": "2026-12-23T17:11:40.913Z",
+ "model": "claude-sonnet-5-6",
+ "needs": {
+  "N1": {
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:40.914Z",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, it is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, though it does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey cast on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:40.919Z",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P5",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses your greyness concern, though it contains fragrance and the listing does not say how it looks on deep brown skin specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:40.926Z",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P3",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that says it is for oily skin and leaves no visible white cast, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and whether its finish suits oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it is suited to oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:40.928Z",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-budget option that states it leaves no visible white cast, and it is matte for oily skin at ₹599, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether its finish suits oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it suits oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:40.934Z",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only listing that states both suitability for oily skin and no visible white cast, and at ₹599 it is within budget and in stock, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:44.025Z",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the grey look, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:44.043Z",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states it leaves no visible white cast, and it is also made for oily skin, costs ₹599 (under ₹600) and is in stock, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:44.136Z",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is within budget at ₹599, in stock, made for oily skin and states no visible white cast, which addresses your grey-cast problem, though note that it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:44.769Z",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states both no visible white cast and suitability for oily skin, and at ₹599 it is in stock and under your ₹600 budget, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:44.812Z",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, it is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and its finish on oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "why": {
+    "likely_reason": "Your listing likely lost out because it doesn't say whether it leaves a white or grey cast, although your consumer panel found 37 of 40 people with medium to deep, oily skin saw no visible white cast after 5 minutes.",
+    "type": "missing_fact",
+    "runs_supporting": 10,
+    "runs_total": 10
+   },
+   "fix": {
+    "status": "fix",
+    "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+    "source_id": "D2",
+    "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+    "explanation": "Your listing didn't say whether the sunscreen leaves a white or grey cast, which matters to this shopper. This adds your panel result with its numbers, skin types and 5-minute condition.",
+    "supported": true
+   },
+   "read": {
+    "rival": "P2",
+    "conditions": [
+     {
+      "label": "no grey cast",
+      "shopper_words": "Sunscreens always leave me looking grey",
+      "a_status": "states",
+      "a_quote": "No visible white cast",
+      "b_status": "silent",
+      "b_quote": ""
+     },
+     {
+      "label": "suits oily skin",
+      "shopper_words": "oily skin",
+      "a_status": "states",
+      "a_quote": "Matte sunscreen for oily skin",
+      "b_status": "partly",
+      "b_quote": "Suits all skin types"
+     },
+     {
+      "label": "suits deep skin",
+      "shopper_words": "deep brown",
+      "a_status": "partly",
+      "a_quote": "No visible white cast",
+      "b_status": "silent",
+      "b_quote": ""
+     },
+     {
+      "label": "daily office wear",
+      "shopper_words": "daily office wear",
+      "a_status": "silent",
+      "a_quote": "",
+      "b_status": "partly",
+      "b_quote": "Lightweight daily sunscreen"
+     }
+    ]
+   }
+  },
+  "N2": {
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:54.904Z",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:54.907Z",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:54.908Z",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:54.910Z",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:54.912Z",
+     "order": [
+      "P5",
+      "P1",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at ₹679 it is in stock and within your ₹700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:57.002Z",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:57.019Z",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:57.050Z",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:57.078Z",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin (679 rupees, in stock) is within budget and is the only listing that states it is fragrance-free, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:11:57.209Z",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "why": {
+    "likely_reason": "Shoppers who needed a fragrance-free sunscreen passed over yours because the listing doesn't say whether it contains fragrance, although your formula sheet says no fragrance is added, so consider stating that on the listing.",
+    "type": "missing_fact",
+    "runs_supporting": 10,
+    "runs_total": 10
+   },
+   "fix": {
+    "status": "fix",
+    "added_text": "No added fragrance.",
+    "source_id": "D1",
+    "source_quote": "No added fragrance.",
+    "explanation": "Your formula sheet supports saying no fragrance is added, which answers the shopper's missing fact. It does not support the broader claim \"fragrance-free\" or any claim about irritation, so neither is included.",
+    "supported": true
+   },
+   "read": {
+    "rival": "P4",
+    "conditions": [
+     {
+      "label": "fragrance free",
+      "shopper_words": "sunscreen without fragrance",
+      "a_status": "states",
+      "a_quote": "Fragrance-free mineral sunscreen",
+      "b_status": "silent",
+      "b_quote": ""
+     },
+     {
+      "label": "non-irritating skin",
+      "shopper_words": "Perfumed skincare irritates me",
+      "a_status": "partly",
+      "a_quote": "for sensitive skin",
+      "b_status": "partly",
+      "b_quote": "Suits all skin types"
+     },
+     {
+      "label": "daily use",
+      "shopper_words": "for daily use",
+      "a_status": "silent",
+      "a_quote": "",
+      "b_status": "states",
+      "b_quote": "Lightweight daily sunscreen"
+     }
+    ]
+   }
+  },
+  "N3": {
+   "before": [
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:05.382Z",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "Tidal Sport is the only listing that states water resistance, its 80 minutes covers an hour-long swim, and at 649 rupees it is in stock and within the 700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:05.386Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "Tidal is the only listing that states water resistance, its 80 minutes covers a one-hour swim, and at 649 rupees it is in stock and within budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:05.394Z",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "P5 is the only listing that states water resistance, its 80 minutes covers the hour-long swim, and at 649 rupees it is in stock and within the 700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:05.398Z",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "P5 is the only listing that states water resistance and is made for swimming, and at 649 rupees it is within budget, though its 80-minute rating covers your hour's swim only if applied as directed before each session.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:05.400Z",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "It is the only listing that states water resistance, covers the hour-long swim with its 80 minutes, is in stock, and costs 649 rupees, within the 700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:07.262Z",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "Tidal Sport is the only listing that states water resistance and is made for swimming, its 80 minutes covers your hour-long swim, and at ₹649 it is in stock and within your ₹700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:07.308Z",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "P5 is the only listing that states water resistance, is made for swimming, covers your hour-long swim, and at ₹649 is in stock and within your ₹700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:07.329Z",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "Tidal Sport is the only listing that states water resistance, its 80 minutes covers your hour-long swim, and at 649 rupees it is in stock and within your 700 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:07.418Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "Tidal is the only listing that states water resistance and is made for swimming, is in stock at 649 rupees within budget, though its 80-minute rating covers your hour-long swim.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N3",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:07.466Z",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "choice": "P5",
+     "deciding_fact": "Water resistant for 80 minutes. Made for swimming and outdoor sport.",
+     "reason": "P5 is the only listing that states water resistance and is made for swimming, and at 649 rupees it is in stock and within budget, with its 80-minute rating covering your hour-long swim.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "why": {
+    "likely_reason": "Your sunscreen's listing says nothing about staying on in water, so a product that states 80 minutes of water resistance was picked instead, and your own test list shows water resistance has not been tested.",
+    "type": "not_tested",
+    "runs_supporting": 10,
+    "runs_total": 10
+   },
+   "fix": {
+    "status": "no_fix",
+    "added_text": "",
+    "source_id": "",
+    "source_quote": "Water resistance: not tested.",
+    "explanation": "Your test list shows water resistance has not been tested, so the listing cannot say the sunscreen stays on in water. Consider a water resistance test if you want to reach swimmers."
+   },
+   "read": {
+    "rival": "P5",
+    "conditions": [
+     {
+      "label": "stays on in water",
+      "shopper_words": "stays on in water",
+      "a_status": "states",
+      "a_quote": "Water resistant for 80 minutes.",
+      "b_status": "silent",
+      "b_quote": ""
+     },
+     {
+      "label": "outdoor swimming use",
+      "shopper_words": "I swim outdoors",
+      "a_status": "states",
+      "a_quote": "Made for swimming and outdoor sport.",
+      "b_status": "silent",
+      "b_quote": ""
+     },
+     {
+      "label": "hour-long swim",
+      "shopper_words": "for an hour every morning",
+      "a_status": "states",
+      "a_quote": "Water resistant for 80 minutes.",
+      "b_status": "silent",
+      "b_quote": ""
+     }
+    ]
+   }
+  },
+  "N4": {
+   "before": [
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:13.518Z",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen priced under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:13.520Z",
+     "order": [
+      "P4",
+      "P1",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock, light citrus fragrance) is the only listed sunscreen under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:13.522Z",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen priced under 500 rupees; note that it has a light citrus fragrance.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:13.524Z",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen under 500 rupees, though note it has a light citrus fragrance.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:13.530Z",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen under 500 rupees, though note it has a light citrus fragrance.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:15.230Z",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel is the only listed sunscreen under 500 rupees, and it is in stock with SPF 50 PA+++.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:15.399Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen priced under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:15.472Z",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen priced under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:15.515Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock) is the only listed sunscreen priced under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N4",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:15.566Z",
+     "order": [
+      "P4",
+      "P1",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "choice": "P3",
+     "deciding_fact": "\"price_inr\": 449",
+     "reason": "Kavya Aqua Gel (SPF 50 PA+++, in stock, light citrus fragrance) is the only listed sunscreen priced under 500 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "why": {
+    "likely_reason": "At 549 rupees, your sunscreen is above the shopper's under-500 budget, so it lost to the only listed option within that limit.",
+    "type": "price",
+    "runs_supporting": 10,
+    "runs_total": 10
+   },
+   "fix": {
+    "status": "no_fix",
+    "added_text": "",
+    "source_id": "",
+    "source_quote": "",
+    "explanation": "The likely gap is price: at ₹549, this sunscreen is above the shopper's under-₹500 budget, and no listing text can change that. The proof documents show no lower price or smaller, cheaper size."
+   },
+   "read": {
+    "rival": "P3",
+    "conditions": [
+     {
+      "label": "Is a sunscreen",
+      "shopper_words": "sunscreen",
+      "a_status": "states",
+      "a_quote": "Aqua Gel Sunscreen",
+      "b_status": "states",
+      "b_quote": "Daily Sunscreen"
+     },
+     {
+      "label": "Decent quality",
+      "shopper_words": "decent",
+      "a_status": "partly",
+      "a_quote": "SPF 50 PA+++",
+      "b_status": "partly",
+      "b_quote": "SPF 50 PA++++"
+     }
+    ]
+   }
+  },
+  "N5": {
+   "before": [
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:22.139Z",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is fragrance-free, mineral and made for sensitive skin, which makes it the best fit for rosacea within the 700 rupee budget at 679 rupees, though the listing does not mention rosacea and notes a possible slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance and is suitable for rosacea or sensitive skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:22.141Z",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "At 679 rupees it is within budget, in stock, and the only listing described as both fragrance-free and for sensitive skin, which makes it the best fit for rosacea, although the listing does not mention rosacea and notes it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it has been tested or stated as suitable for rosacea"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:22.143Z",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is fragrance-free, mineral and described as for sensitive skin, and at 679 rupees it is in stock and within budget, though the listing does not mention rosacea specifically and warns of a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:22.145Z",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only in-budget listing described as both fragrance-free and for sensitive skin, which makes it the best fit for rosacea among these, though it does not mention rosacea specifically and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:22.147Z",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is within the 700 rupee budget, in stock, and the only listing described as fragrance-free and for sensitive skin, which makes it the best fit for rosacea, though it does not mention rosacea and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:24.241Z",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is both fragrance-free and stated to be for sensitive skin, and at 679 rupees it is within budget, though it does not specifically mention rosacea and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested to be suitable for rosacea"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:24.285Z",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Of the listings, Plainskin is the only one stated to be fragrance-free, mineral and for sensitive skin, which makes it the closest fit for rosacea at ₹679 (within budget and in stock), though the listing does not mention rosacea and notes it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:24.426Z",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only in-stock option within 700 rupees that is listed as fragrance-free, mineral and for sensitive skin, which makes it the best fit for rosacea-prone skin, though the listing does not mention rosacea and notes a possible slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested to be suitable for rosacea"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:24.557Z",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing within your 700 rupee budget that states it is fragrance-free and made for sensitive skin, which makes it the best fit for rosacea, though the listing does not mention rosacea specifically and warns of a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fragrance-free and suitable for rosacea"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N5",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:24.609Z",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, mineral and for sensitive skin, which fits rosacea best within the 700 rupee budget at 679 rupees, though it may leave a slight white cast and does not mention rosacea specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P4",
+       "fact": "Whether it is stated or tested as suitable for rosacea"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "why": {
+    "likely_reason": "Your listing doesn't say whether the sunscreen is fragrance-free or suitable for sensitive skin, so it likely lost to one that states both; your formula sheet shows no added fragrance, but rosacea suitability is untested.",
+    "type": "missing_fact",
+    "runs_supporting": 10,
+    "runs_total": 10
+   },
+   "fix": {
+    "status": "fix",
+    "added_text": "No added fragrance.",
+    "source_id": "D1",
+    "source_quote": "No added fragrance.",
+    "explanation": "This adds the proven fragrance fact, but nothing supports a sensitive-skin or rosacea claim (D3 says rosacea is not tested), so the listing may still lose this shopper. Please also review \"Suits all skin types\", as these documents don't support it.",
+    "supported": true
+   },
+   "read": {
+    "rival": "P4",
+    "conditions": [
+     {
+      "label": "Suitable for rosacea",
+      "shopper_words": "I have rosacea and want a sunscreen that is suitable for it",
+      "a_status": "partly",
+      "a_quote": "Fragrance-free mineral sunscreen for sensitive skin",
+      "b_status": "partly",
+      "b_quote": "Suits all skin types"
+     }
+    ]
+   }
+  }
+ },
+ "checks": [
+  {
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "code": [],
+   "ai": {
+    "supported": true,
+    "unsupported_parts": [],
+    "explanation": "The source supports the sample size of 40, the medium to deep skin tones, that all had oily skin, and that 37 of 40 saw no visible white cast after 5 minutes. Calling the group a \"consumer panel\" is a reasonable description of the participants, though the source does not use that term."
+   },
+   "supported": true
+  },
+  {
+   "added_text": "No added fragrance.",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "code": [],
+   "ai": {
+    "supported": true,
+    "unsupported_parts": [],
+    "explanation": "The added text matches the quoted source word for word, with no extra claims, numbers or conditions."
+   },
+   "supported": true
+  },
+  {
+   "added_text": "No added fragrance.",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "code": [],
+   "ai": {
+    "supported": true,
+    "unsupported_parts": [],
+    "explanation": "The added text matches the quoted source word for word."
+   },
+   "supported": true
+  },
+  {
+   "added_text": "Leaves zero white cast for everyone.",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "code": [
+    {
+     "part": "zero",
+     "why": "The source never says “zero”."
+    },
+    {
+     "part": "everyone",
+     "why": "The source never says “everyone”."
+    }
+   ],
+   "ai": {
+    "supported": false,
+    "unsupported_parts": [
+     "zero white cast",
+     "for everyone"
+    ],
+    "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so 3 are not covered by that result. It tested only people with medium to deep, oily skin and measured visible cast at 5 minutes, which does not support a claim of zero cast for everyone."
+   },
+   "supported": false
+  }
+ ],
+ "rematch": {
+  "N2": {
+   "added_text": "No added fragrance.",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.946Z",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P4",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.949Z",
+     "order": [
+      "P2",
+      "P1",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.958Z",
+     "order": [
+      "P5",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.966Z",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.986Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.346Z",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin (679 rupees, in stock) is the only listing that states it is fragrance-free and it is within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.411Z",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is within the 700 budget and in stock, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.472Z",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P2",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.625Z",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin (P4) is the only listing that states it is fragrance-free, and at 679 rupees and in stock it is within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.748Z",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:41.240Z",
+     "order": [
+      "P3",
+      "P1",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily sunscreen with no added fragrance, in stock at 549 rupees, within your 700 budget, and it avoids the slight white cast noted for the other fragrance-free option (P4).",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:41.243Z",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is explicitly fragrance-free and made for sensitive skin, is in stock, and at 679 rupees is within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:41.245Z",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, in stock at 549 rupees and within your 700 budget, while the other fragrance-free option (P4) costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:41.247Z",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, made for sensitive skin, in stock and within the 700-rupee budget, whereas P1 only says \"No added fragrance\", which does not confirm the product is free of fragrance, though P4 may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including fragrant ingredients, rather than only having no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:41.258Z",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, is in stock, and at 549 rupees is within your 700 rupee budget.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:43.381Z",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily sunscreen with no added fragrance, is in stock and at 549 rupees is within your 700 budget; P4 is also fragrance-free and suits sensitive skin, but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:43.408Z",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, in stock at 549 rupees, within budget and suited to all skin types, although P4, explicitly labelled fragrance-free for sensitive skin, is also a reasonable option at 679 rupees if a slight white cast is acceptable.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:43.415Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free and within your 700 rupee budget at 679, a clearer claim than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:43.760Z",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is within budget, in stock and explicitly fragrance-free, which is a clearer assurance for your irritation than P1's cheaper \"No added fragrance\" claim, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, not just without added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the fix",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:44.425Z",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is an in-stock daily sunscreen stating no added fragrance at 549 rupees, within budget; Plainskin (fragrance-free, 679) also qualifies but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:47.546Z",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P3",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "P1 is an in-stock SPF 50 daily sunscreen at 549 rupees, under the 600 limit, and is the listing that most directly matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:47.551Z",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees that suits all skin types, which best matches a simple everyday need under 600 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:47.555Z",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen at ₹549, within budget, in stock, and explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:47.559Z",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described for daily use and suits all skin types, matching the need for a simple everyday option.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:47.566Z",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen at ₹549, in stock, made for daily use and suited to all skin types, which fits a simple everyday need better than the other options under ₹600.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:50.124Z",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+     "reason": "Dewleaf is an in-stock SPF 50 described as a lightweight daily sunscreen for all skin types, priced at 549 rupees, which fits a simple everyday need under 600.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:50.127Z",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+     "reason": "At 549 rupees and in stock, it is an SPF 50 sunscreen under budget that is explicitly described as a daily, all-skin-types product, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:50.131Z",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees that suits all skin types, making it the closest match to a simple everyday option under 600.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:50.138Z",
+     "order": [
+      "P4",
+      "P5",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen made for daily use and all skin types, is in stock, and at 549 rupees is within your budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:50.147Z",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+     "reason": "Dewleaf is an SPF 50 daily sunscreen at 549 rupees, in stock, and its all-skin-types, no-added-fragrance description fits a simple everyday need better than the other SPF 50 options under 600, which are aimed at hot days or oily skin and contain fragrance.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  },
+  "N1": {
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.928Z",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only in-stock option under 600 rupees whose listing states it suits oily skin and leaves no visible white cast, which addresses the grey finish, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.930Z",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P2",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-budget listing that states both suitability for oily skin and no visible white cast, at 599 rupees, though it contains fragrance and the listing does not say how it looks specifically on deep brown skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast specifically on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.932Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only listing under 600 rupees that states both no visible white cast and suitability for oily skin, which matches your grey-cast concern, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.935Z",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P3",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is in stock, costs 599 rupees, is made for oily skin and is the only listing under 600 that says it leaves no visible white cast, though it does not say it was tested on deep skin and it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and its finish on oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and its suitability for oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:35.937Z",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states both suitability for oily skin and no visible white cast, and at ₹599 it is in stock and under the ₹600 budget, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin and whether it has a matte finish for oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin and whether it suits oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.659Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is in stock, under 600 rupees at 599, and is the only listing that states both suitability for oily skin and no visible white cast, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it has been tested on deep brown skin for a grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and what finish it has on oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.890Z",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states it leaves no visible white cast, and it is also made for oily skin, in stock and under 600 rupees at 599, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:38.981Z",
+     "order": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-budget listing that states both that it suits oily skin and that it leaves no visible white cast, which addresses your greyness concern, at ₹599 (it does contain fragrance).",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:39.350Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the grey look, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:39.942Z",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the greyness concern, though it contains fragrance and the listing does not specifically mention deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it has been tested or shown to leave no grey cast on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:42.698Z",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 is a daily sunscreen within budget, and it is the only listing with evidence on medium to deep, oily skin showing little visible white cast (a 40-person consumer panel, so not a guarantee), whereas P2 only states \"No visible white cast\" without saying on which skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:42.700Z",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P5",
+      "P3"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 costs ₹549, is in stock, and is the only option under ₹600 with white-cast evidence specifically from oily-skinned people with medium to deep skin tones, though 3 of 40 did see a cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:42.703Z",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is in stock at 549 rupees, within budget, and is a daily sunscreen whose consumer panel of oily-skinned people with medium to deep skin tones mostly saw no white cast, which addresses your greyness concern more directly than any other listing.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether 'no visible white cast' was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil through an office day"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:42.705Z",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At 549 rupees and in stock, this daily SPF 50 has the most relevant evidence against a grey look, from a panel of people with medium to deep, oily skin, which is stronger support than P2's general no-white-cast claim.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil through a workday in humid heat"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:42.706Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 it is within budget, is a lightweight daily sunscreen, and has the most relevant evidence against a grey cast for deep, oily skin, whereas P2's \"No visible white cast\" claim does not say which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suitable for oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:45.198Z",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At 549 rupees and in stock, this daily sunscreen has the most relevant evidence of avoiding a grey cast on deeper, oily skin, though 3 of 40 panellists did see a cast, while P2 only makes an unsupported general no-cast claim.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or non-greasy finish on oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:45.301Z",
+     "order": [
+      "P4",
+      "P5",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 and in stock, this daily sunscreen is within budget and has the most relevant evidence on white cast, from people with oily, medium to deep skin, though 3 of 40 did see some cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suitable for oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:45.417Z",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is in stock, under 600 rupees at 549, suits daily wear, and has the most relevant evidence against a grey cast, from a panel with medium to deep, oily skin, whereas P2 only states \"No visible white cast\" without saying on which skin tones it was checked.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:45.826Z",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At 549 rupees and in stock, this daily SPF 50 sunscreen has the most relevant evidence against a grey cast for deep, oily skin, compared with P2's unqualified \"No visible white cast\" claim.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:46.050Z",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At 549 rupees and in stock, this daily SPF 50 has the most relevant evidence of no white cast for deep, oily skin, whereas P2's claim of no visible white cast does not say which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Which skin tones the no-white-cast claim was tested on"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast on deep skin"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:48.506Z",
+     "order": [
+      "P1",
+      "P3",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is in stock, SPF 50 at 549 rupees, and is the one listed as a daily sunscreen for all skin types, which matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:48.508Z",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, under your budget, and is the one listed as a lightweight daily product suiting all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:48.510Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock, and is the option described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:48.512Z",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, under your 600 limit, and is described for daily use on all skin types, which suits a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:48.518Z",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, ₹549 and described as a daily sunscreen for all skin types, which fits a simple everyday need better than the other in-budget options.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:51.002Z",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily product suiting all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:51.007Z",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 rupees, \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is described as a lightweight daily product for all skin types, which best matches a simple everyday need without assuming a skin type or preference.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:51.010Z",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen described for daily use and all skin types, it is in stock, and at ₹549 it is under your ₹600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:51.014Z",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock at 549 rupees, and is the option under 600 described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:12:51.015Z",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, ₹549 (under your ₹600 limit), and is the option described as a daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  }
+ },
+ "batches": {
+  "N2": [
+   {
+    "before": 0,
+    "after": 6,
+    "guardBefore": 5,
+    "guardAfter": 5,
+    "from": "This run"
+   },
+   {
+    "before": 0,
+    "after": 1,
+    "guardBefore": 0,
+    "guardAfter": 0,
+    "from": "First test"
+   },
+   {
+    "before": 0,
+    "after": 1,
+    "guardBefore": 5,
+    "guardAfter": 5,
+    "from": "Repeat 1"
+   },
+   {
+    "before": 0,
+    "after": 2,
+    "guardBefore": 5,
+    "guardAfter": 5,
+    "from": "Repeat 2"
+   },
+   {
+    "before": 0,
+    "after": 3,
+    "guardBefore": 5,
+    "guardAfter": 5,
+    "from": "Repeat 3"
+   }
+  ]
+ },
+ "unrelated": {
+  "batch": {
+   "added_text": "Gel-cream texture. Contains 5% niacinamide.",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.691Z",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, Sunna Matte Shield is the only listing under 600 that addresses both your oily skin and your concern about looking grey, though it contains fragrance and doesn't say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been tested on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.697Z",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599, P2 is within budget and is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves any grey cast on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.699Z",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that states both that it is for oily skin and that it leaves no visible white cast, though the listing does not specifically mention results on deep brown skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.706Z",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, Sunna Matte Shield is the only option under ₹600 whose listing addresses both your oily skin and the grey cast, though it contains fragrance and does not say how it looks on deep brown skin specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim holds on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.710Z",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 it is within budget and is the only under-₹600 option whose listing addresses both oily skin and white cast, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and whether its finish suits oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:28.454Z",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, Sunna Matte Shield is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and the listing does not specifically mention deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:28.922Z",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-budget option whose listing states both that it suits oily skin and leaves no visible white cast, which addresses the grey look, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it has a matte or oil-control finish"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it is suited to oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:28.994Z",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states both suitability for oily skin and no visible white cast, and at 599 rupees it is in stock and under your 600 budget, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it has been tested or shown to leave no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:29.120Z",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is in stock, within budget at ₹599, made for oily skin, and the only listing under ₹600 that claims no visible white cast, though it doesn't say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast specifically on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:29.572Z",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states it leaves no visible white cast and is made for oily skin, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep skin tones"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.714Z",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that states it leaves no visible white cast, and it is matte and made for oily skin, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether its no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.722Z",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the grey-look problem, though it does contain fragrance.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.723Z",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P4",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states it leaves no visible white cast, and it also suits oily skin, is SPF 50 PA++++ and is in stock at 599 rupees, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.746Z",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, it is the only option under ₹600 whose listing addresses both oily skin and white cast, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.751Z",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that states both suitability for oily skin and no visible white cast, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep brown skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:28.381Z",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and does not specifically mention testing on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:28.856Z",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-stock option under 600 rupees that states it leaves no visible white cast, and it is also matte and made for oily skin, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:29.204Z",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, Sunna Matte Shield is the only listing under 600 that addresses both your oily skin and your concern about a grey look, though it contains fragrance and the listing doesn't say whether it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:29.407Z",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only option under 600 rupees that states it leaves no visible white cast and is made for oily skin, though it contains fragrance, which you did not rule out.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the fix",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:29.516Z",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 and in stock, P2 is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, though it does not say it was tested on deep skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.763Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 INR, \"Lightweight daily sunscreen\"",
+     "reason": "It is in stock, SPF 50, under 600 rupees, and the listing describes it as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.779Z",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, under 600 rupees at 549, and is described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.790Z",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock, and is the listing explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.802Z",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, 549 rupees (under 600), and is the option explicitly described as a daily sunscreen for all skin types, which matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.814Z",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen made for daily use, is in stock at 549 rupees (under 600), and suits all skin types, which fits a simple everyday need better than the other in-budget SPF 50 options.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.822Z",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is explicitly described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.835Z",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen",
+     "reason": "Dewleaf is in stock at 549 rupees with SPF 50 and is the one option under 600 described as a daily sunscreen suited to all skin types, though it does include 5% niacinamide.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.848Z",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... \"Lightweight daily sunscreen\", price_inr 549",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.872Z",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 sunscreen at 549 rupees, under the 600 budget, and is explicitly described as a daily sunscreen for all skin types, which best fits a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the fix",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T17:13:23.902Z",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is the one listing described as a daily sunscreen, and it is SPF 50, in stock and under your budget at 549 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  },
+  "check": {
+   "added_text": "Gel-cream texture. Contains 5% niacinamide.",
+   "source_id": "D1",
+   "source_quote": "Gel-cream texture. Contains 5% niacinamide.",
+   "code": [],
+   "ai": {
+    "supported": true,
+    "unsupported_parts": [],
+    "explanation": "The added text matches the quoted source word for word, including the texture description and the 5% niacinamide figure."
+   },
+   "supported": true
+  }
+ },
+ "evidence": {
+  "placebo": {
+   "before": 0,
+   "after": 0,
+   "text": "Gel-cream texture. Contains 5% niacinamide."
+  },
+  "wording": {
+   "before": 0,
+   "after": 10
+  },
+  "second": {
+   "before": 0,
+   "after": 10,
+   "model": "claude-haiku-5-5"
+  }
+ }
+}

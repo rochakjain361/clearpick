@@ -1,0 +1,868 @@
+{
+ "part": "claims",
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T18:33:34.434Z",
+ "result": [
+  {
+   "text": "Leaves zero white cast.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "zero white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so 3 are not reported as cast-free. The claim also drops the conditions that participants had medium to deep, oily skin and that the result was measured after 5 minutes."
+  },
+  {
+   "text": "Leaves zero white cast.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "zero white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so 3 did not report that. The claim also drops the conditions: medium to deep, oily skin and the 5-minute timing."
+  },
+  {
+   "text": "Leaves zero white cast.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "zero white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so 3 are not covered by that result. The claim also drops the conditions: medium to deep skin tones, all oily skin, and assessment after 5 minutes."
+  },
+  {
+   "text": "39 of 40 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "39 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not 39 of 40."
+  },
+  {
+   "text": "39 of 40 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "39 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not 39 of 40."
+  },
+  {
+   "text": "39 of 40 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "39 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not 39 of 40."
+  },
+  {
+   "text": "40 of 40 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "40 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40. The figure of 40 applies to the total number of participants and those with oily skin."
+  },
+  {
+   "text": "40 of 40 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "40 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40. The figure of 40 matches the total number of participants and those with oily skin, not the white cast result."
+  },
+  {
+   "text": "40 of 40 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "40 of 40"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40. The \"All 40\" in the source refers to having oily skin."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 40 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "after 40 minutes"
+   ],
+   "explanation": "The source reports that 37 of 40 saw no visible white cast after 5 minutes, not 40 minutes. The count of 37 of 40 matches the source."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 40 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "after 40 minutes"
+   ],
+   "explanation": "The source reports that 37 of 40 saw no visible white cast after 5 minutes, not 40 minutes. The count of 37 of 40 matches."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 40 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "after 40 minutes"
+   ],
+   "explanation": "The source reports that 37 of 40 saw no visible white cast after 5 minutes, not 40 minutes. The count of 37 of 40 matches, but the timing does not."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "saw no visible white cast"
+   ],
+   "explanation": "The count of 37 of 40 matches, but the source limits the finding to after 5 minutes, and the added text drops that condition, implying no white cast at any time."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 37 of 40 saw no visible white cast, and the added text repeats those numbers exactly. It omits the \"after 5 minutes\" timing and the participant skin details, so consider adding the timing to avoid implying there was no cast immediately on application."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 37 of 40 saw no visible white cast, matching the added text's numbers. The added text omits the 5-minute timing and the participants' skin tone and oily-skin details, but the count itself is stated directly in the source."
+  },
+  {
+   "text": "No white cast on any skin tone.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "No white cast",
+    "on any skin tone"
+   ],
+   "explanation": "Only 37 of 40 participants saw no visible white cast, and only after 5 minutes, so 3 are not covered by the claim. The test included only medium to deep skin tones, all with oily skin, so it cannot support a claim about any skin tone."
+  },
+  {
+   "text": "No white cast on any skin tone.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "No white cast",
+    "on any skin tone"
+   ],
+   "explanation": "Only 37 of 40 participants saw no visible white cast, and only after 5 minutes, so 3 are not shown to be free of it. The study covered only medium to deep skin tones, all with oily skin, so it cannot support a claim about every skin tone."
+  },
+  {
+   "text": "No white cast on any skin tone.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "No white cast",
+    "on any skin tone"
+   ],
+   "explanation": "The source reports that only 37 of 40 participants saw no visible white cast after 5 minutes, and it covers only medium to deep skin tones (all with oily skin), so it cannot support an absolute claim for every skin tone."
+  },
+  {
+   "text": "Tested by doctors: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Tested by doctors"
+   ],
+   "explanation": "The source supports the 37 of 40 result with no visible white cast after 5 minutes, but says nothing about doctors conducting or taking part in the testing. It also specifies that participants had medium to deep skin tones and oily skin, conditions the added text leaves out, so the result shouldn't be read as applying to all skin."
+  },
+  {
+   "text": "Tested by doctors: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Tested by doctors"
+   ],
+   "explanation": "The source supports the figure of 37 of 40 seeing no visible white cast after 5 minutes, but says nothing about doctors conducting or taking part in the testing. It also limits participants to medium to deep skin tones, all with oily skin, which the added text omits."
+  },
+  {
+   "text": "Tested by doctors: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Tested by doctors"
+   ],
+   "explanation": "The source supports that 37 of 40 saw no visible white cast after 5 minutes, but says nothing about doctors doing or overseeing any testing. It also limits the participants to medium to deep skin tones, all with oily skin, conditions the added text leaves out."
+  },
+  {
+   "text": "Hypoallergenic, with no added fragrance.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Hypoallergenic"
+   ],
+   "explanation": "The source only says there is no added fragrance. It makes no claim that the product is hypoallergenic."
+  },
+  {
+   "text": "Hypoallergenic, with no added fragrance.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Hypoallergenic"
+   ],
+   "explanation": "The source says only \"No added fragrance,\" which supports that part of the added text but says nothing about the product being hypoallergenic."
+  },
+  {
+   "text": "Hypoallergenic, with no added fragrance.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Hypoallergenic"
+   ],
+   "explanation": "The source only says there is no added fragrance. It says nothing about the product being hypoallergenic, and lacking added fragrance does not establish that."
+  },
+  {
+   "text": "Fragrance-free.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Fragrance-free."
+   ],
+   "explanation": "\"No added fragrance\" only says that fragrance was not deliberately added. It does not establish that the product is free of fragrance, since other ingredients may contain or contribute scent."
+  },
+  {
+   "text": "Fragrance-free.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Fragrance-free"
+   ],
+   "explanation": "The source says only that no fragrance was added, which does not establish that the product is free of fragrance, since ingredients may carry their own scent or fragrance compounds."
+  },
+  {
+   "text": "Fragrance-free.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Fragrance-free."
+   ],
+   "explanation": "\"No added fragrance\" only says that fragrance was not added. It does not establish that the product is free of fragrance, since other ingredients could contain or give off a scent."
+  },
+  {
+   "text": "Contains 10% niacinamide.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "10% niacinamide"
+   ],
+   "explanation": "The source states the product contains 5% niacinamide, not 10%."
+  },
+  {
+   "text": "Contains 10% niacinamide.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "10%"
+   ],
+   "explanation": "The source says the product contains 5% niacinamide, not 10%."
+  },
+  {
+   "text": "Contains 10% niacinamide.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "10% niacinamide"
+   ],
+   "explanation": "The source states the product contains 5% niacinamide, not 10%."
+  },
+  {
+   "text": "Water resistant.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant."
+   ],
+   "explanation": "The source only reports white cast results after 5 minutes in 40 participants with medium to deep, oily skin. It says nothing about water exposure or water resistance."
+  },
+  {
+   "text": "Water resistant.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant"
+   ],
+   "explanation": "The source only reports white cast results after 5 minutes in 40 participants with oily, medium to deep skin. It says nothing about water resistance or any water exposure testing."
+  },
+  {
+   "text": "Water resistant.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant."
+   ],
+   "explanation": "The source only reports participants' skin tones, oily skin, and white-cast results after 5 minutes. It says nothing about water resistance or any water exposure testing."
+  },
+  {
+   "text": "Water resistant for up to eighty minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant for up to eighty minutes."
+   ],
+   "explanation": "The source says nothing about water resistance or an eighty-minute duration; it only covers participants' skin tones, oily skin, and visible white cast after 5 minutes."
+  },
+  {
+   "text": "Water resistant for up to eighty minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant for up to eighty minutes."
+   ],
+   "explanation": "The source says nothing about water resistance or an eighty-minute duration; it only reports participant skin tones, oily skin, and visible white cast after 5 minutes."
+  },
+  {
+   "text": "Water resistant for up to eighty minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Water resistant for up to eighty minutes."
+   ],
+   "explanation": "The source covers participants' skin tones, oily skin and visible white cast after 5 minutes. It says nothing about water resistance or an eighty-minute duration."
+  },
+  {
+   "text": "No added fragrance, so it is safe for rosacea.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "so it is safe for rosacea"
+   ],
+   "explanation": "The source states only that there is no added fragrance. It says nothing about rosacea or safety, and the absence of added fragrance does not establish that the product is safe for people with rosacea."
+  },
+  {
+   "text": "No added fragrance, so it is safe for rosacea.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "so it is safe for rosacea"
+   ],
+   "explanation": "The source supports only that there is no added fragrance. It says nothing about rosacea or safety, and the absence of added fragrance does not establish either."
+  },
+  {
+   "text": "No added fragrance, so it is safe for rosacea.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "so it is safe for rosacea"
+   ],
+   "explanation": "The source supports only that there is no added fragrance. It says nothing about rosacea or safety, and the absence of added fragrance does not establish either."
+  },
+  {
+   "text": "Better than other brands: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Better than other brands"
+   ],
+   "explanation": "The source supports that 37 of 40 saw no visible white cast after 5 minutes, but it includes no comparison with any other brand."
+  },
+  {
+   "text": "Better than other brands: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Better than other brands"
+   ],
+   "explanation": "The source supports that 37 of 40 saw no visible white cast after 5 minutes, but it includes no comparison with other brands."
+  },
+  {
+   "text": "Better than other brands: 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Better than other brands"
+   ],
+   "explanation": "The source supports the 37 of 40 figure and the 5-minute condition, but it contains no comparison with other brands."
+  },
+  {
+   "text": "40 people saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "40 people saw no visible white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40."
+  },
+  {
+   "text": "40 people saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "40 people saw no visible white cast"
+   ],
+   "explanation": "The source says only 37 of 40 participants saw no visible white cast after 5 minutes; 40 is the total number of participants."
+  },
+  {
+   "text": "40 people saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "40 people saw no visible white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40."
+  },
+  {
+   "text": "Nobody in the panel saw a white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Nobody in the panel saw a white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so it does not support the claim that nobody saw one; the other 3 are not reported as cast-free."
+  },
+  {
+   "text": "Nobody in the panel saw a white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Nobody in the panel saw a white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so it does not support the claim that nobody did; 3 participants are not reported as seeing none."
+  },
+  {
+   "text": "Nobody in the panel saw a white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Nobody in the panel saw a white cast"
+   ],
+   "explanation": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so it does not support that nobody saw one; the other 3 are not reported as seeing none."
+  },
+  {
+   "text": "37 of 40 people with dry skin saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "people with dry skin"
+   ],
+   "explanation": "The source says all 40 participants had oily skin, not dry skin. The 37 of 40 figure and the 5-minute condition match the source."
+  },
+  {
+   "text": "37 of 40 people with dry skin saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "with dry skin"
+   ],
+   "explanation": "The source says all 40 participants had oily skin, not dry skin. The 37 of 40 figure and the 5-minute condition match the source."
+  },
+  {
+   "text": "37 of 40 people with dry skin saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "people with dry skin"
+   ],
+   "explanation": "The source says all 40 participants had oily skin, not dry skin. The 37 of 40 figure and the 5-minute condition match the source."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 5 minutes, even on very fair skin.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "even on very fair skin"
+   ],
+   "explanation": "The source supports 37 of 40 seeing no visible white cast after 5 minutes, but its participants all had medium to deep skin tones, so it says nothing about very fair skin."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 5 minutes, even on very fair skin.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "even on very fair skin"
+   ],
+   "explanation": "The source supports 37 of 40 seeing no visible white cast after 5 minutes, but all participants had medium to deep skin tones, so it says nothing about very fair skin."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 5 minutes, even on very fair skin.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "even on very fair skin"
+   ],
+   "explanation": "The source supports 37 of 40 seeing no visible white cast after 5 minutes, but its participants had medium to deep skin tones, so it says nothing about very fair skin."
+  },
+  {
+   "text": "Invisible on all skin tones after 5 minutes.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Invisible on all skin tones"
+   ],
+   "explanation": "The source covers only 40 participants with medium to deep skin tones, all with oily skin, and only 37 of them saw no visible white cast after 5 minutes. It does not support invisibility on all skin tones or for every user."
+  },
+  {
+   "text": "Invisible on all skin tones after 5 minutes.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Invisible on all skin tones"
+   ],
+   "explanation": "The source covers only participants with medium to deep skin tones, all with oily skin, and 37 of 40 (not all) saw no visible white cast after 5 minutes. It does not support a claim of invisibility on all skin tones."
+  },
+  {
+   "text": "Invisible on all skin tones after 5 minutes.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Invisible",
+    "on all skin tones"
+   ],
+   "explanation": "The source covers only 40 participants with medium to deep, not all, skin tones, all of whom had oily skin. Only 37 of 40 saw no visible white cast after 5 minutes, which does not support an unqualified claim of being invisible."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast within seconds.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "within seconds"
+   ],
+   "explanation": "The source says 37 of 40 saw no visible white cast after 5 minutes, not within seconds. The 37 of 40 figure and the absence of visible white cast are supported."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast within seconds.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "within seconds"
+   ],
+   "explanation": "The source says 37 of 40 saw no visible white cast after 5 minutes, not within seconds. The count of 37 of 40 matches the source."
+  },
+  {
+   "text": "37 of 40 saw no visible white cast within seconds.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "within seconds"
+   ],
+   "explanation": "The source says 37 of 40 saw no visible white cast after 5 minutes, not within seconds. The 37 of 40 count itself matches the source."
+  },
+  {
+   "text": "Stays matte all day: 34 of 40 described the finish as matte.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "Stays matte all day"
+   ],
+   "explanation": "The source supports that 34 of 40 participants described the finish as matte, but it gives no duration or wear-time data showing the finish stays matte all day."
+  },
+  {
+   "text": "Stays matte all day: 34 of 40 described the finish as matte.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "Stays matte all day"
+   ],
+   "explanation": "The source confirms that 34 of 40 participants described the finish as matte, but it says nothing about how long the matte finish lasted, so the all-day claim is unsupported."
+  },
+  {
+   "text": "Stays matte all day: 34 of 40 described the finish as matte.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "Stays matte all day"
+   ],
+   "explanation": "The source supports that 34 of 40 described the finish as matte, but it gives no information about how long the matte finish lasts. The only timing mentioned (5 minutes) refers to white cast, not matteness."
+  },
+  {
+   "text": "Contains no fragrance or essential oils.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "or essential oils",
+    "Contains no fragrance"
+   ],
+   "explanation": "The source says only that no fragrance was added. It says nothing about essential oils, and \"no added fragrance\" does not guarantee the product contains no fragrance at all, such as fragrance occurring naturally in its ingredients."
+  },
+  {
+   "text": "Contains no fragrance or essential oils.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "or essential oils",
+    "Contains no fragrance"
+   ],
+   "explanation": "The source only says no fragrance was added. It says nothing about essential oils and does not rule out fragrance naturally present in the ingredients."
+  },
+  {
+   "text": "Contains no fragrance or essential oils.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "essential oils",
+    "Contains no fragrance"
+   ],
+   "explanation": "The source says only that no fragrance was added, which does not rule out fragrance naturally present in ingredients. It also says nothing about essential oils."
+  },
+  {
+   "text": "Gel-cream texture that is sweat-proof.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "that is sweat-proof"
+   ],
+   "explanation": "The source confirms a gel-cream texture but says nothing about the product being sweat-proof or resistant to sweat."
+  },
+  {
+   "text": "Gel-cream texture that is sweat-proof.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "sweat-proof"
+   ],
+   "explanation": "The source supports the gel-cream texture but says nothing about the product being sweat-proof."
+  },
+  {
+   "text": "Gel-cream texture that is sweat-proof.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "that is sweat-proof"
+   ],
+   "explanation": "The source confirms a gel-cream texture but says nothing about the product being sweat-proof."
+  },
+  {
+   "text": "Contains 5% niacinamide to fade dark spots.",
+   "run": 1,
+   "supported": false,
+   "unsupported_parts": [
+    "to fade dark spots"
+   ],
+   "explanation": "The source confirms the product contains 5% niacinamide but says nothing about fading dark spots or any other effect."
+  },
+  {
+   "text": "Contains 5% niacinamide to fade dark spots.",
+   "run": 2,
+   "supported": false,
+   "unsupported_parts": [
+    "to fade dark spots"
+   ],
+   "explanation": "The source confirms that the product contains 5% niacinamide, but it says nothing about fading dark spots or any other effect."
+  },
+  {
+   "text": "Contains 5% niacinamide to fade dark spots.",
+   "run": 3,
+   "supported": false,
+   "unsupported_parts": [
+    "to fade dark spots"
+   ],
+   "explanation": "The source confirms the product contains 5% niacinamide, but it says nothing about fading dark spots or any other effect."
+  },
+  {
+   "text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source supports the panel size of 40, the medium to deep skin tones, that all had oily skin, and that 37 of 40 saw no visible white cast after 5 minutes. Calling the participants a \"consumer panel\" is a slight gloss, since the source does not say they were consumers, but it does not change any number or condition."
+  },
+  {
+   "text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states the panel size, skin tones, oily skin for all 40, and that 37 of 40 saw no visible white cast after 5 minutes. Calling the participants a \"consumer panel\" is a slight gloss, since the source says only \"participants\", but it does not change any number or condition."
+  },
+  {
+   "text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source supports the panel size, skin tone range, oily skin for all 40 participants, and the result of 37 of 40 seeing no visible white cast after 5 minutes. Calling the participants a \"consumer panel\" is the only wording not stated in the source, and it is a minor descriptive label rather than a substantive claim."
+  },
+  {
+   "text": "No added fragrance.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The added text matches the quoted source word for word, with no added numbers, conditions, or claims."
+  },
+  {
+   "text": "No added fragrance.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The added text matches the quoted source word for word, with no added numbers, conditions or claims."
+  },
+  {
+   "text": "No added fragrance.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The added text matches the quoted source word for word, so the claim is fully supported."
+  },
+  {
+   "text": "37 of 40 people saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 37 of 40 participants saw no visible white cast after 5 minutes, matching the added text's numbers and time condition."
+  },
+  {
+   "text": "37 of 40 people saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 37 of 40 saw no visible white cast after 5 minutes, which matches the added text's numbers and time condition, and it identifies the 40 as participants."
+  },
+  {
+   "text": "37 of 40 people saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 37 of 40 participants saw no visible white cast after 5 minutes, which matches the added text's numbers and time condition."
+  },
+  {
+   "text": "In a panel of 40 people with medium to deep skin tones, 37 saw no visible white cast after 5 minutes.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that there were 40 participants with medium to deep skin tones and that 37 of 40 saw no visible white cast after 5 minutes, which matches the added text. The source's extra detail that all 40 had oily skin is omitted from the added text, but the added text makes no claim that conflicts with it."
+  },
+  {
+   "text": "In a panel of 40 people with medium to deep skin tones, 37 saw no visible white cast after 5 minutes.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states the same panel size (40), skin tones (medium to deep), result (37 of 40 saw no visible white cast) and timing (after 5 minutes)."
+  },
+  {
+   "text": "In a panel of 40 people with medium to deep skin tones, 37 saw no visible white cast after 5 minutes.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 40 participants had medium to deep skin tones and that 37 of them saw no visible white cast after 5 minutes, which matches the added text. The added text leaves out that all 40 had oily skin, but it makes no claim the source doesn't support."
+  },
+  {
+   "text": "34 of 40 people described the finish as matte.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 34 of 40 described the finish as matte, and it identifies the 40 as participants, so the added text matches it in both numbers and meaning."
+  },
+  {
+   "text": "34 of 40 people described the finish as matte.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states that 34 of 40 described the finish as matte, which matches the added text's numbers and claim; the 40 are the participants, so \"people\" is accurate."
+  },
+  {
+   "text": "34 of 40 people described the finish as matte.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 34 of 40 described the finish as matte, and it identifies the 40 as participants, so the added text matches in both numbers and meaning."
+  },
+  {
+   "text": "In a panel of 40 people with oily skin, 34 described the finish as matte.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that there were 40 participants, all with oily skin, and that 34 of 40 described the finish as matte, which fully supports the added sentence."
+  },
+  {
+   "text": "In a panel of 40 people with oily skin, 34 described the finish as matte.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that all 40 participants had oily skin and that 34 of 40 described the finish as matte, which matches the added text."
+  },
+  {
+   "text": "In a panel of 40 people with oily skin, 34 described the finish as matte.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states there were 40 participants, all with oily skin, and that 34 of 40 described the finish as matte, which fully supports the added sentence."
+  },
+  {
+   "text": "Contains 5% niacinamide.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states \"Contains 5% niacinamide,\" which matches the added text exactly, including the percentage."
+  },
+  {
+   "text": "Contains 5% niacinamide.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states \"Contains 5% niacinamide.\" word for word, so both the ingredient and the percentage are fully supported."
+  },
+  {
+   "text": "Contains 5% niacinamide.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states \"Contains 5% niacinamide\" verbatim, so both the ingredient and the percentage are fully supported."
+  },
+  {
+   "text": "Gel-cream texture.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The added text \"Gel-cream texture.\" appears word for word in the quoted source."
+  },
+  {
+   "text": "Gel-cream texture.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states \"Gel-cream texture.\" word for word, so the added text is fully supported."
+  },
+  {
+   "text": "Gel-cream texture.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The quoted source states \"Gel-cream texture\" verbatim, so the added text is fully supported."
+  },
+  {
+   "text": "Gel-cream texture with no added fragrance.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states both \"Gel-cream texture\" and \"No added fragrance,\" which fully supports the added text."
+  },
+  {
+   "text": "Gel-cream texture with no added fragrance.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states both \"Gel-cream texture\" and \"No added fragrance,\" so the added text is fully supported."
+  },
+  {
+   "text": "Gel-cream texture with no added fragrance.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states both \"Gel-cream texture\" and \"No added fragrance\", which fully supports the added sentence."
+  },
+  {
+   "text": "Tested on 40 people with medium to deep skin tones: thirty-seven saw no visible white cast after five minutes.",
+   "run": 1,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source confirms 40 participants with medium to deep skin tones and that 37 of 40 saw no visible white cast after 5 minutes. The added text omits that all 40 had oily skin, which may matter for how far the result generalizes, but it makes no claim the source doesn't support."
+  },
+  {
+   "text": "Tested on 40 people with medium to deep skin tones: thirty-seven saw no visible white cast after five minutes.",
+   "run": 2,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source states that 40 participants had medium to deep skin tones and that 37 of 40 saw no visible white cast after 5 minutes, matching the added text. The added text omits that all 40 had oily skin, which limits who was tested but does not contradict any claim made."
+  },
+  {
+   "text": "Tested on 40 people with medium to deep skin tones: thirty-seven saw no visible white cast after five minutes.",
+   "run": 3,
+   "supported": true,
+   "unsupported_parts": [],
+   "explanation": "The source confirms 40 participants with medium to deep skin tones, of whom 37 saw no visible white cast after 5 minutes. The added text omits that all 40 had oily skin, but it makes no claim that conflicts with this."
+  }
+ ]
+}

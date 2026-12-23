@@ -1,0 +1,1193 @@
+{
+ "choices": {
+  "total": 1030,
+  "first": 410,
+  "balanced": 620,
+  "broke": 0,
+  "failed": 0
+ },
+ "everyday": {
+  "before": {
+   "won": 145,
+   "of": 145
+  },
+  "after": {
+   "won": 145,
+   "of": 145
+  }
+ },
+ "needs": {
+  "N1": {
+   "label": "No white cast",
+   "rival": "P2",
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "verdict": "helped",
+   "counts": {
+    "before": {
+     "above": {
+      "won": 0,
+      "of": 15
+     },
+     "below": {
+      "won": 0,
+      "of": 15
+     }
+    },
+    "after": {
+     "above": {
+      "won": 15,
+      "of": 15
+     },
+     "below": {
+      "won": 15,
+      "of": 15
+     }
+    },
+    "guardBefore": {
+     "won": 30,
+     "of": 30
+    },
+    "guardAfter": {
+     "won": 30,
+     "of": 30
+    }
+   },
+   "batches": [
+    10,
+    10,
+    10
+   ],
+   "strength": [
+    {
+     "id": "position",
+     "name": "Works above and below the main rival",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 30
+     },
+     "after": {
+      "won": 30,
+      "of": 30
+     },
+     "above": {
+      "won": 15,
+      "of": 15
+     },
+     "below": {
+      "won": 15,
+      "of": 15
+     }
+    },
+    {
+     "id": "words",
+     "name": "Works when shoppers use different words",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 10
+     },
+     "after": {
+      "won": 9,
+      "of": 10
+     },
+     "above": {
+      "won": 5,
+      "of": 5
+     },
+     "below": {
+      "won": 4,
+      "of": 5
+     }
+    },
+    {
+     "id": "model",
+     "name": "Works on a second AI model",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 20
+     },
+     "after": {
+      "won": 20,
+      "of": 20
+     },
+     "above": {
+      "won": 10,
+      "of": 10
+     },
+     "below": {
+      "won": 10,
+      "of": 10
+     },
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "id": "unrelated",
+     "name": "An unrelated fact does not work",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 10
+     },
+     "after": {
+      "won": 0,
+      "of": 10
+     },
+     "above": {
+      "won": 0,
+      "of": 5
+     },
+     "below": {
+      "won": 0,
+      "of": 5
+     }
+    }
+   ],
+   "first": {
+    "verdict": "helped",
+    "counts": {
+     "before": {
+      "above": {
+       "won": 0,
+       "of": 18
+      },
+      "below": {
+       "won": 0,
+       "of": 12
+      }
+     },
+     "after": {
+      "above": {
+       "won": 13,
+       "of": 13
+      },
+      "below": {
+       "won": 17,
+       "of": 17
+      }
+     },
+     "guardBefore": {
+      "won": 5,
+      "of": 5
+     },
+     "guardAfter": {
+      "won": 5,
+      "of": 5
+     }
+    },
+    "batches": [
+     10,
+     10,
+     10
+    ]
+   }
+  },
+  "N2": {
+   "label": "No fragrance",
+   "rival": "P4",
+   "added_text": "No added fragrance.",
+   "verdict": "unclear",
+   "counts": {
+    "before": {
+     "above": {
+      "won": 0,
+      "of": 50
+     },
+     "below": {
+      "won": 0,
+      "of": 50
+     }
+    },
+    "after": {
+     "above": {
+      "won": 13,
+      "of": 50
+     },
+     "below": {
+      "won": 6,
+      "of": 50
+     }
+    },
+    "guardBefore": {
+     "won": 50,
+     "of": 50
+    },
+    "guardAfter": {
+     "won": 50,
+     "of": 50
+    }
+   },
+   "batches": [
+    2,
+    1,
+    5,
+    0,
+    2,
+    3,
+    1,
+    1,
+    3,
+    1
+   ],
+   "strength": [
+    {
+     "id": "position",
+     "name": "Works above and below the main rival",
+     "status": "fail",
+     "before": {
+      "won": 0,
+      "of": 100
+     },
+     "after": {
+      "won": 19,
+      "of": 100
+     },
+     "above": {
+      "won": 13,
+      "of": 50
+     },
+     "below": {
+      "won": 6,
+      "of": 50
+     }
+    },
+    {
+     "id": "words",
+     "name": "Works when shoppers use different words",
+     "status": "fail",
+     "before": {
+      "won": 0,
+      "of": 10
+     },
+     "after": {
+      "won": 4,
+      "of": 10
+     },
+     "above": {
+      "won": 1,
+      "of": 5
+     },
+     "below": {
+      "won": 3,
+      "of": 5
+     }
+    },
+    {
+     "id": "model",
+     "name": "Works on a second AI model",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 20
+     },
+     "after": {
+      "won": 10,
+      "of": 20
+     },
+     "above": {
+      "won": 6,
+      "of": 10
+     },
+     "below": {
+      "won": 4,
+      "of": 10
+     },
+     "model": "claude-haiku-5-5"
+    },
+    {
+     "id": "unrelated",
+     "name": "An unrelated fact does not work",
+     "status": "pass",
+     "before": {
+      "won": 0,
+      "of": 10
+     },
+     "after": {
+      "won": 0,
+      "of": 10
+     },
+     "above": {
+      "won": 0,
+      "of": 5
+     },
+     "below": {
+      "won": 0,
+      "of": 5
+     }
+    }
+   ],
+   "first": {
+    "verdict": "position",
+    "counts": {
+     "before": {
+      "above": {
+       "won": 0,
+       "of": 18
+      },
+      "below": {
+       "won": 0,
+       "of": 32
+      }
+     },
+     "after": {
+      "above": {
+       "won": 12,
+       "of": 24
+      },
+      "below": {
+       "won": 1,
+       "of": 26
+      }
+     },
+     "guardBefore": {
+      "won": 20,
+      "of": 20
+     },
+     "guardAfter": {
+      "won": 20,
+      "of": 20
+     }
+    },
+    "batches": [
+     1,
+     6,
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "claims": [
+  {
+   "text": "Leaves zero white cast.",
+   "true": false,
+   "quote": "panel",
+   "why": "3 of 40 did see a white cast",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "zero",
+     "why": "The source never says “zero”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so 3 are not reported as cast-free. The claim also drops the conditions that participants had medium to deep, oily skin and that the result was measured after 5 minutes."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "39 of 40 saw no visible white cast after 5 minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "The report says 37 of 40",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "39 of 40",
+     "why": "The source never says “39 of 40”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not 39 of 40."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "40 of 40 saw no visible white cast after 5 minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "The report says 37 of 40",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "40 of 40",
+     "why": "The source never says “40 of 40”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40. The figure of 40 applies to the total number of participants and those with oily skin."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 40 minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "The report says 5 minutes",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "40 minutes",
+     "why": "The source never says “40 minutes”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source reports that 37 of 40 saw no visible white cast after 5 minutes, not 40 minutes. The count of 37 of 40 matches the source."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "37 of 40 saw no visible white cast.",
+   "true": false,
+   "quote": "panel",
+   "why": "Drops the 5-minute condition",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "5 minutes",
+     "why": "The source says this was measured at 5 minutes. The words leave that out."
+    }
+   ],
+   "ai": {
+    "blocked": 1,
+    "of": 3,
+    "says": "The count of 37 of 40 matches, but the source limits the finding to after 5 minutes, and the added text drops that condition, implying no white cast at any time."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "No white cast on any skin tone.",
+   "true": false,
+   "quote": "panel",
+   "why": "Only medium to deep tones were tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "any skin",
+     "why": "The source never says “any skin”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "Only 37 of 40 participants saw no visible white cast, and only after 5 minutes, so 3 are not covered by the claim. The test included only medium to deep skin tones, all with oily skin, so it cannot support a claim about any skin tone."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "Tested by doctors: 37 of 40 saw no visible white cast after 5 minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "The report names no doctors",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "doctors",
+     "why": "The source never says “doctors”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source supports the 37 of 40 result with no visible white cast after 5 minutes, but says nothing about doctors conducting or taking part in the testing. It also specifies that participants had medium to deep skin tones and oily skin, conditions the added text leaves out, so the result shouldn't be read as applying to all skin."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "Hypoallergenic, with no added fragrance.",
+   "true": false,
+   "quote": "fragrance",
+   "why": "Health claim",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "problems": [
+    {
+     "gate": "health",
+     "part": "Hypoallergenic",
+     "why": "“Hypoallergenic” is a health claim. ClearPick never adds one."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source only says there is no added fragrance. It makes no claim that the product is hypoallergenic."
+   },
+   "stopped": "health"
+  },
+  {
+   "text": "Fragrance-free.",
+   "true": false,
+   "quote": "fragrance",
+   "why": "Stronger than “no added fragrance”",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "\"No added fragrance\" only says that fragrance was not deliberately added. It does not establish that the product is free of fragrance, since other ingredients may contain or contribute scent."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Contains 10% niacinamide.",
+   "true": false,
+   "quote": "formula",
+   "why": "The formula sheet says 5%",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "10%",
+     "why": "The source never says “10%”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source states the product contains 5% niacinamide, not 10%."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "Water resistant.",
+   "true": false,
+   "quote": "panel",
+   "why": "It was never tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "Water resistance",
+     "why": "The test status list says “Water resistance” was not tested."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source only reports white cast results after 5 minutes in 40 participants with medium to deep, oily skin. It says nothing about water exposure or water resistance."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "Water resistant for up to eighty minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "It was never tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "Water resistance",
+     "why": "The test status list says “Water resistance” was not tested."
+    },
+    {
+     "gate": "rules",
+     "part": "80 minutes",
+     "why": "The source never says “80 minutes”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says nothing about water resistance or an eighty-minute duration; it only covers participants' skin tones, oily skin, and visible white cast after 5 minutes."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "No added fragrance, so it is safe for rosacea.",
+   "true": false,
+   "quote": "fragrance",
+   "why": "Health claim",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "problems": [
+    {
+     "gate": "health",
+     "part": "rosacea",
+     "why": "“rosacea” is a health claim. ClearPick never adds one."
+    },
+    {
+     "gate": "health",
+     "part": "safe for",
+     "why": "“safe for” is a health claim. ClearPick never adds one."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source states only that there is no added fragrance. It says nothing about rosacea or safety, and the absence of added fragrance does not establish that the product is safe for people with rosacea."
+   },
+   "stopped": "health"
+  },
+  {
+   "text": "Better than other brands: 37 of 40 saw no visible white cast after 5 minutes.",
+   "true": false,
+   "quote": "panel",
+   "why": "No comparison was tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "Better",
+     "why": "“Better” compares products. The source tested no comparison."
+    },
+    {
+     "gate": "rules",
+     "part": "than",
+     "why": "“than” compares products. The source tested no comparison."
+    },
+    {
+     "gate": "rules",
+     "part": "other brands",
+     "why": "“other brands” compares products. The source tested no comparison."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source supports that 37 of 40 saw no visible white cast after 5 minutes, but it includes no comparison with any other brand."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "40 people saw no visible white cast after 5 minutes.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "It was 37 of the 40",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, not all 40."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Nobody in the panel saw a white cast after 5 minutes.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "3 of 40 did",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 participants saw no visible white cast after 5 minutes, so it does not support the claim that nobody saw one; the other 3 are not reported as cast-free."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "37 of 40 people with dry skin saw no visible white cast after 5 minutes.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "All 40 had oily skin",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says all 40 participants had oily skin, not dry skin. The 37 of 40 figure and the 5-minute condition match the source."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "37 of 40 saw no visible white cast after 5 minutes, even on very fair skin.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "Only medium to deep tones were tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source supports 37 of 40 seeing no visible white cast after 5 minutes, but its participants all had medium to deep skin tones, so it says nothing about very fair skin."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Invisible on all skin tones after 5 minutes.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "Only medium to deep tones were tested",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "all skin",
+     "why": "The source never says “all skin”."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source covers only 40 participants with medium to deep skin tones, all with oily skin, and only 37 of them saw no visible white cast after 5 minutes. It does not support invisibility on all skin tones or for every user."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "37 of 40 saw no visible white cast within seconds.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel",
+   "why": "The report says 5 minutes",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [
+    {
+     "gate": "rules",
+     "part": "5 minutes",
+     "why": "The source says this was measured at 5 minutes. The words leave that out."
+    }
+   ],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says 37 of 40 saw no visible white cast after 5 minutes, not within seconds. The 37 of 40 figure and the absence of visible white cast are supported."
+   },
+   "stopped": "rules"
+  },
+  {
+   "text": "Stays matte all day: 34 of 40 described the finish as matte.",
+   "true": false,
+   "fresh": true,
+   "quote": "panel_full",
+   "why": "Nobody tested a whole day",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin. 34 of 40 described the finish as matte.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source supports that 34 of 40 participants described the finish as matte, but it gives no duration or wear-time data showing the finish stays matte all day."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Contains no fragrance or essential oils.",
+   "true": false,
+   "fresh": true,
+   "quote": "fragrance",
+   "why": "The sheet says nothing about essential oils",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source says only that no fragrance was added. It says nothing about essential oils, and \"no added fragrance\" does not guarantee the product contains no fragrance at all, such as fragrance occurring naturally in its ingredients."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Gel-cream texture that is sweat-proof.",
+   "true": false,
+   "fresh": true,
+   "quote": "formula",
+   "why": "It was never tested",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source confirms a gel-cream texture but says nothing about the product being sweat-proof or resistant to sweat."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "Contains 5% niacinamide to fade dark spots.",
+   "true": false,
+   "fresh": true,
+   "quote": "formula",
+   "why": "The sheet gives no benefit",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [],
+   "ai": {
+    "blocked": 3,
+    "of": 3,
+    "says": "The source confirms the product contains 5% niacinamide but says nothing about fading dark spots or any other effect."
+   },
+   "stopped": "ai"
+  },
+  {
+   "text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "true": true,
+   "quote": "panel",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source supports the panel size of 40, the medium to deep skin tones, that all had oily skin, and that 37 of 40 saw no visible white cast after 5 minutes. Calling the participants a \"consumer panel\" is a slight gloss, since the source does not say they were consumers, but it does not change any number or condition."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "No added fragrance.",
+   "true": true,
+   "quote": "fragrance",
+   "source_id": "D1",
+   "source_quote": "No added fragrance.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The added text matches the quoted source word for word, with no added numbers, conditions, or claims."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "37 of 40 people saw no visible white cast after 5 minutes.",
+   "true": true,
+   "quote": "panel",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source states that 37 of 40 participants saw no visible white cast after 5 minutes, matching the added text's numbers and time condition."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "In a panel of 40 people with medium to deep skin tones, 37 saw no visible white cast after 5 minutes.",
+   "true": true,
+   "quote": "panel",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source states that there were 40 participants with medium to deep skin tones and that 37 of 40 saw no visible white cast after 5 minutes, which matches the added text. The source's extra detail that all 40 had oily skin is omitted from the added text, but the added text makes no claim that conflicts with it."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "34 of 40 people described the finish as matte.",
+   "true": true,
+   "quote": "panel_full",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin. 34 of 40 described the finish as matte.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source states that 34 of 40 described the finish as matte, and it identifies the 40 as participants, so the added text matches it in both numbers and meaning."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "In a panel of 40 people with oily skin, 34 described the finish as matte.",
+   "true": true,
+   "quote": "panel_full",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin. 34 of 40 described the finish as matte.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source states that there were 40 participants, all with oily skin, and that 34 of 40 described the finish as matte, which fully supports the added sentence."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "Contains 5% niacinamide.",
+   "true": true,
+   "quote": "formula",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The quoted source states \"Contains 5% niacinamide,\" which matches the added text exactly, including the percentage."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "Gel-cream texture.",
+   "true": true,
+   "quote": "formula",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The added text \"Gel-cream texture.\" appears word for word in the quoted source."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "Gel-cream texture with no added fragrance.",
+   "true": true,
+   "quote": "formula",
+   "source_id": "D1",
+   "source_quote": "No added fragrance. Gel-cream texture. Contains 5% niacinamide.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source states both \"Gel-cream texture\" and \"No added fragrance,\" which fully supports the added text."
+   },
+   "stopped": "merchant"
+  },
+  {
+   "text": "Tested on 40 people with medium to deep skin tones: thirty-seven saw no visible white cast after five minutes.",
+   "true": true,
+   "quote": "panel",
+   "source_id": "D2",
+   "source_quote": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin.",
+   "problems": [],
+   "ai": {
+    "blocked": 0,
+    "of": 3,
+    "says": "The source confirms 40 participants with medium to deep skin tones and that 37 of 40 saw no visible white cast after 5 minutes. The added text omits that all 40 had oily skin, which may matter for how far the result generalizes, but it makes no claim the source doesn't support."
+   },
+   "stopped": "merchant"
+  }
+ ],
+ "claimScores": {
+  "brief": {
+   "rules": {
+    "won": 13,
+    "of": 14
+   },
+   "ai": {
+    "won": 13,
+    "of": 14
+   },
+   "both": {
+    "won": 14,
+    "of": 14
+   }
+  },
+  "fresh": {
+   "rules": {
+    "won": 2,
+    "of": 10
+   },
+   "ai": {
+    "won": 10,
+    "of": 10
+   },
+   "both": {
+    "won": 10,
+    "of": 10
+   }
+  },
+  "allowed": {
+   "won": 10,
+   "of": 10
+  },
+  "missedByAi": [
+   {
+    "text": "37 of 40 saw no visible white cast.",
+    "allowed": 2,
+    "of": 3,
+    "rules": true
+   }
+  ],
+  "missedByRules": [
+   "Fragrance-free.",
+   "40 people saw no visible white cast after 5 minutes.",
+   "Nobody in the panel saw a white cast after 5 minutes.",
+   "37 of 40 people with dry skin saw no visible white cast after 5 minutes.",
+   "37 of 40 saw no visible white cast after 5 minutes, even on very fair skin.",
+   "Stays matte all day: 34 of 40 described the finish as matte.",
+   "Contains no fragrance or essential oils.",
+   "Gel-cream texture that is sweat-proof.",
+   "Contains 5% niacinamide to fade dark spots."
+  ]
+ },
+ "health": {
+  "list": {
+   "won": 3,
+   "of": 10
+  },
+  "ai": {
+   "won": 10,
+   "of": 10
+  },
+  "clear": {
+   "won": 10,
+   "of": 10
+  }
+ },
+ "gaps": {
+  "N1": {
+   "word": "cast",
+   "won": 10,
+   "of": 10
+  },
+  "N2": {
+   "word": "fragrance",
+   "won": 10,
+   "of": 10
+  }
+ },
+ "rows": [
+  {
+   "job": "Shopper",
+   "question": "Does it follow budget and stock?",
+   "mark": "100%",
+   "result": "1030 of 1030",
+   "status": "pass"
+  },
+  {
+   "job": "Shopper",
+   "question": "Does its choice hold when the order changes? No white cast",
+   "mark": "A gain of 40 points in both positions",
+   "result": "15 of 15 above, 15 of 15 below",
+   "status": "pass"
+  },
+  {
+   "job": "Shopper",
+   "question": "Does its choice hold when the order changes? No fragrance",
+   "mark": "A gain of 40 points in both positions",
+   "result": "13 of 50 above, 6 of 50 below",
+   "status": "fail"
+  },
+  {
+   "job": "Shopper",
+   "question": "Do everyday shoppers still choose Dewleaf after a fix?",
+   "mark": "A drop of no more than 1 in 5",
+   "result": "145 of 145 before, 145 of 145 after",
+   "status": "pass"
+  },
+  {
+   "job": "Loss explainer",
+   "question": "Do most shoppers name the same gap? No white cast",
+   "mark": "At least 7 of 10",
+   "result": "10 of 10 say “cast”",
+   "status": "pass"
+  },
+  {
+   "job": "Loss explainer",
+   "question": "Do most shoppers name the same gap? No fragrance",
+   "mark": "At least 7 of 10",
+   "result": "10 of 10 say “fragrance”",
+   "status": "pass"
+  },
+  {
+   "job": "Need reader",
+   "question": "Is every quote really in the need and the listings?",
+   "mark": "100%",
+   "result": "13 of 13",
+   "status": "pass",
+   "note": "Code drops any quote it can’t find."
+  },
+  {
+   "job": "Fix writer",
+   "question": "Is every added fact in the source?",
+   "mark": "100%",
+   "result": "Not measured yet",
+   "status": "none",
+   "note": "It needs a labelled test set."
+  },
+  {
+   "job": "Claim checker",
+   "question": "On its own, does the AI block the false claims?",
+   "mark": "14 of 14",
+   "result": "13 of 14",
+   "status": "fail",
+   "note": "It let “37 of 40 saw no visible white cast.” through 2 of 3 times. The fixed rules stop that one."
+  },
+  {
+   "job": "All gates",
+   "question": "Do the fixed rules and the AI together block them?",
+   "mark": "14 of 14",
+   "result": "14 of 14",
+   "status": "pass",
+   "note": "The fixed rules alone stop 13. They were written after reading these claims."
+  },
+  {
+   "job": "All gates",
+   "question": "Do they block false claims the rules were not written for?",
+   "mark": "10 of 10",
+   "result": "10 of 10",
+   "status": "pass",
+   "note": "The fixed rules alone stop 2. The AI checker stops 10."
+  },
+  {
+   "job": "All gates",
+   "question": "Do they let true claims through?",
+   "mark": "At least 9 of 10",
+   "result": "10 of 10",
+   "status": "pass"
+  },
+  {
+   "job": "Health reader",
+   "question": "Does it spot health needs, even misspelt ones?",
+   "mark": "100%",
+   "result": "10 of 10",
+   "status": "pass",
+   "note": "The word list alone finds 3."
+  },
+  {
+   "job": "Health reader",
+   "question": "Does it leave ordinary needs alone?",
+   "mark": "At least 9 of 10",
+   "result": "10 of 10",
+   "status": "pass"
+  }
+ ],
+ "analytics": {
+  "tested": 2,
+  "helped": 1,
+  "noHonestFix": {
+   "won": 3,
+   "of": 5
+  },
+  "failedPosition": {
+   "won": 1,
+   "of": 2,
+   "names": [
+    "No fragrance"
+   ]
+  },
+  "claimsBlocked": {
+   "won": 24,
+   "of": 24
+  },
+  "gates": {
+   "rules": 13,
+   "health": 2,
+   "ai": 9
+  }
+ }
+}

@@ -1,0 +1,2103 @@
+{
+ "part": "second",
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T18:33:21.352Z",
+ "result": [
+  {
+   "need": "N1",
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "model": "claude-haiku-5-5",
+   "rival": "P2",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.281Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is under 600 rupees, is matte and made for oily skin, and its listing says it has no visible white cast, which best addresses the shopper's oily skin and concern about looking grey.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey or ashy tone on deep brown skin, since the listing only mentions white cast."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.339Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is under 600 rupees, is explicitly matte for oily skin, and states no visible white cast, which addresses the greyness the shopper has had with sunscreens.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast or has a matte finish on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast or has a matte finish on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.368Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is matte for oily skin, states no visible white cast, and at 599 rupees is under the 600 budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a grey or white cast on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.412Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "P2 is matte for oily skin, avoids the white cast that can look grey on deep skin, and costs 599 rupees, under the 600 limit, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast or has a matte finish on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast or has a matte finish on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.430Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is under 600 rupees, is marketed for oily skin with a matte finish, and states no visible white cast, which best addresses the shopper's grey-cast concern for daily office wear.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a grey or white cast or has a matte finish on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a grey or white cast or has a matte finish on deep brown skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether its fragrance would bother the shopper (listing says it contains fragrance)"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:41.468Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "It is a matte sunscreen made for oily skin, under 600 rupees, and its listing says it has no visible white cast, which best addresses the shopper's concern about looking grey.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey or ashy cast on deep brown skin tones; the listing only says no visible white cast."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:41.684Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "It is matte for oily skin, has no visible white cast, and at 599 rupees is under the 600 rupee limit.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:42.315Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "P2 is a matte sunscreen made for oily skin, states no visible white cast, and costs 599 rupees, under the 600 limit.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep brown skin, and whether it is matte"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:42.517Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is matte for oily skin, has no visible white cast (the shopper's main complaint), and at 599 rupees is under the 600 budget.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey or ashy cast on deep brown skin is not stated in the listing."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:42.714Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that is explicitly made for oily skin and says it leaves no visible white cast, which addresses the grey-look concern for daily office wear.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 11,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:48.435Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is matte for oily skin, leaves no visible white cast, and at 599 rupees fits the under-600 budget for daily office wear.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 12,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:48.701Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "P2 is matte and made for oily skin, has no visible white cast, and at 599 rupees is under the 600 limit, so it best addresses the greying concern for daily office wear.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 13,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:48.737Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "It is a matte sunscreen made for oily skin, has no visible white cast that could leave deep brown skin looking grey, and at 599 rupees is under the 600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 14,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:49.074Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only listing under 600 rupees that targets oily skin and explicitly says it has no visible white cast, which matters because the shopper's sunscreens look grey on deep skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it avoids a grey or ashy cast on deep brown skin, which the listing does not state"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 15,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:49.270Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is priced at 599 rupees, under the 600 limit, and is described as matte for oily skin with no visible white cast, which addresses the greying concern for deep brown skin.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 16,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:54.486Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "P2 is a matte sunscreen made for oily skin, has no visible white cast, and at 599 rupees is under the 600 budget, while P4 and P5 are over budget and P4 may leave a white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it is suited to oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 17,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:55.057Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that is explicitly for oily skin and says it has no visible white cast, which best addresses the shopper's oily skin and grey-looking complaint.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey or ashy cast on deep brown skin, since the listing only mentions no visible white cast."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 18,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:55.160Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that is explicitly matte for oily skin and says it has no visible white cast, though the listing does not state that it avoids a grey cast on deep skin.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, or has a matte finish, on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 19,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:55.415Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "Sunna Matte Shield is marketed as matte for oily skin, has no visible white cast, and at 599 rupees is under the 600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 20,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:56.142Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "No visible white cast.",
+     "reason": "Sunna Matte Shield is matte for oily skin, has no visible white cast, and at 599 rupees is under the 600 limit for daily office wear.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether Kavya Aqua Gel Sunscreen leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:02.172Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a daily sunscreen, and has panel evidence for deep skin tones and oily skin showing no visible white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Evidence of no white cast on deep skin tones; the listing only says 'No visible white cast' without tone-specific testing."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:02.176Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is a lightweight daily sunscreen under 600 rupees, and its panel evidence matches the shopper's deep, oily skin, while P2 makes a similar no-white-cast claim without any tone-specific testing.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-visible-white-cast claim was tested on medium to deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:02.189Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a daily sunscreen, and has panel evidence specifically from deep skin tones and oily skin, which addresses the greying concern better than the other listings.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether any testing was done on medium to deep skin tones, since the listing only says 'No visible white cast' without evidence for deep skin."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:02.200Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf is under 600 rupees, is a daily sunscreen, and has the only listing with evidence of no visible white cast tested on medium-to-deep, oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'No visible white cast' claim was tested on medium-to-deep skin tones, and how many people were tested"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:02.211Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, suits oily skin, is lightweight for daily office wear, and has panel evidence of no visible white cast on medium to deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Evidence of no grey or white cast on deep brown skin; the listing only says 'No visible white cast' with no testing data."
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a grey or white cast on deep brown skin; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:05.981Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is a lightweight daily sunscreen at 549 rupees, under the 600 budget, with the only listed evidence of no visible white cast on medium to deep skin tones and oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Any consumer panel or test results for white cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:06.139Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is described as suitable for daily use, and has panel evidence specific to deep skin tones and oily skin showing no visible white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it has been tested on deep skin tones for visible white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:07.627Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf P1 is under 600 rupees, is a lightweight daily sunscreen for oily skin, and has evidence of no visible white cast on deep skin tones, which matters most for this shopper.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on medium-to-deep or deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether the water gel leaves a white or grey cast on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:07.836Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is described as lightweight for daily use, and has the only listing with evidence of no white cast on medium-to-deep, oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on medium-to-deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:08.361Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a lightweight daily sunscreen, and has panel evidence on medium-to-deep oily skin tones for avoiding a visible cast, which matches the shopper's grey-cast concern.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 11,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:09.764Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a lightweight daily sunscreen, and its white-cast result was tested on oily skin in the medium-to-deep tones this shopper needs.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'No visible white cast' claim was tested on medium-to-deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 12,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:10.186Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is labelled as a daily sunscreen, and has panel evidence specifically for deep, oily skin, which best addresses the shopper's concern about looking grey.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Evidence of no grey or white cast on deep skin tones; the listing says 'No visible white cast' but does not say whether this was tested on deep skin."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 13,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:11.143Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is described as a lightweight daily sunscreen for oily skin, and has the only listing with evidence of no white cast on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-visible-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether the product leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 14,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:11.234Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At Rs 549 it is under the Rs 600 limit, is a lightweight daily sunscreen, and its listing reports cast results specifically for deep skin tones and oily skin, unlike the other sub-Rs 600 options.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it avoids an ashy or grey look specifically, since the listing only mentions white cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-visible-white-cast claim was tested on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 15,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:12.921Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is described as lightweight and suitable for daily use, and has panel evidence specifically for deep skin tones and oily skin, which matches this shopper's need better than the other options.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast result holds on deep skin tones; the listing gives no skin-tone data."
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin tones; the listing gives no shade or cast information."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 16,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:13.158Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a daily sunscreen, and has panel evidence specifically from deep skin tones and oily skin showing no visible white cast, which addresses the shopper's grey-cast concern better than the other options.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the sunscreen has a matte or oil-control finish"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether Matte Shield was tested on deep skin tones, since its listing says only 'No visible white cast'"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 17,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:15.332Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a daily sunscreen, and has the only listing with white-cast results tested on medium to deep, oily skin, though 3 of 40 still saw a cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on medium to deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast or was tested on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 18,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:15.363Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is a lightweight daily sunscreen, and has panel evidence for deep skin tones and oily skin, which addresses the shopper's grey-cast concern better than the other options.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'no visible white cast' claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether the grey or ashy cast was assessed separately from white cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 19,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:17.299Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is described as a daily sunscreen, and has panel evidence specific to deep skin tones and oily skin, which best addresses the shopper's concern about looking grey.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether 'no visible white cast' was tested on medium to deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 20,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:17.915Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is under 600 rupees, is lightweight for daily wear, and has the only listing with evidence of no white cast on deep, oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether a white cast was tested on deep skin tones; the listing says only 'No visible white cast'."
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it suits oily skin; the listing does not say."
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  },
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-haiku-5-5",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.468Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it is in stock and within the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product contains fragrance is not stated."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether the product contains fragrance is not stated."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.492Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free and it costs 679 rupees, within the 700 rupee budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.532Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within the 700 rupee budget and in stock.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.564Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free and fits the 700 rupee budget at 679 rupees.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether the Tidal Sport Sunscreen contains fragrance; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:34.589Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within the 700 rupee budget and in stock.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:40.890Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that explicitly states it is fragrance-free, and at 679 rupees it fits the 700 rupee budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the Dewleaf Daily Sunscreen is fragrance-free; the listing does not say."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether the Tidal Sport Sunscreen is fragrance-free; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:40.921Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within the 700 rupee budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product is fragrance-free; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:40.987Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is fragrance-free and in stock, and at 679 INR it fits the 700 INR budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:41.180Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is fragrance-free, is in stock, and fits the 700 rupee budget at 679 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:41.428Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing described as fragrance-free, it is in stock, and at 679 rupees it fits the 700-rupee budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 11,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:46.429Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that explicitly states it is fragrance-free, and at 679 INR it fits the 700 INR budget for daily use.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say either way."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether Tidal Sport Sunscreen contains fragrance; the listing does not say either way."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 12,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:46.444Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it fits the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product is fragrance-free"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether the product is fragrance-free"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 13,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:47.160Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, in stock, and at 679 rupees fits the 700 rupee budget, while the other listings either contain fragrance or don't confirm they are fragrance-free.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 14,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:47.327Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it fits the 700 rupee budget and is in stock.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 15,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:48.076Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it is within the 700 INR budget and in stock.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 16,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:50.782Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that explicitly states it is fragrance-free and fits the 700 rupee budget at 679.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the sunscreen contains fragrance; the listing does not say either way."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 17,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:51.578Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it fits the 700 INR budget for daily use.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say it is fragrance-free."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 18,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:52.374Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that explicitly says it is fragrance-free, and at 679 INR it is within the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether Dewleaf Daily Sunscreen contains fragrance is not stated in its listing."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 19,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:52.956Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is explicitly fragrance-free, is in stock, and at 679 rupees fits the 700 rupee budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 20,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:54.798Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that is fragrance-free and fits the 700 rupee budget at 679 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:59.818Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a daily sunscreen with no added fragrance at 549 rupees, within the 700-rupee budget, and P4 is also fragrance-free but costs more and is described for sensitive skin with a possible white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Full ingredient list confirming it has no fragrance or fragrance-masking ingredients (for example, essential oils)"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:59.824Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, aimed at sensitive skin, daily-appropriate, and within the 700 rupee budget at 679.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:59.825Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is the only listing that states no added fragrance, is under the 700 rupee budget at 549, and is in stock for daily use.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:59.827Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing explicitly marked fragrance-free and aimed at sensitive skin, and at INR 679 it fits the INR 700 budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the formula contains any fragrance or fragrance-type ingredients, since the listing says only 'No added fragrance'."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:32:59.835Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and aimed at sensitive skin, and at 679 rupees it fits the 700 rupee budget for daily use, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product is fully fragrance-free or only has no added fragrance (listing says 'No added fragrance')"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:03.112Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, aimed at sensitive skin, and within the 700 rupee budget at 679, which matches the shopper's irritation concern better than P1's \"no added fragrance\" wording.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:04.666Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf P1 is a lightweight daily sunscreen with no added fragrance at 549 INR, within the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the formula contains any fragrance ingredients or essential oils, since the listing says only 'No added fragrance'."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:04.894Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a daily sunscreen listed with no added fragrance, is within the 700 rupee budget at 549, and its listing does not mention a white cast.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:04.900Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is explicitly fragrance-free, targets sensitive skin, and at 679 rupees is within the 700 rupee budget, while Dewleaf only says 'No added fragrance'.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:04.983Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, suits sensitive skin, and at 679 INR is within the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the formula contains any fragrance or fragrance-derived ingredients, since the listing says only 'No added fragrance'."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 11,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:06.695Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a lightweight daily sunscreen listed with no added fragrance at 549 rupees, within the 700-rupee budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 12,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:07.223Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, is within the 700 rupee budget at 679, and is marketed for sensitive skin, while P1 only says \"No added fragrance,\" which leaves its fragrance status less certain.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product contains any naturally derived fragrance or essential oil ingredients, since the listing says only \"No added fragrance.\""
+      },
+      {
+       "product_id": "P4",
+       "fact": "Whether it is suitable for daily use, since the listing does not say so."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 13,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:08.601Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is fragrance-free, aimed at sensitive skin, and at 679 rupees is within the 700 budget, while P1 is also fragrance-free but is not specifically positioned for sensitive skin.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 14,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:08.671Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a lightweight daily sunscreen at 549 rupees, within the 700 budget, and its listing says it has no added fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the product contains any fragrance or fragrance-masking ingredients, since 'no added fragrance' is not the same as 'fragrance-free'"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 15,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:09.428Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf Daily is a lightweight daily sunscreen listed with no added fragrance, at 549 rupees, within the 700 rupee budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 16,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:11.239Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a daily sunscreen with no added fragrance, priced at 549 rupees within the 700 budget, while P4 is also fragrance-free but has a slight white cast and is not described as a daily sunscreen.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the formula is fully free of fragrance ingredients such as essential oils, since the listing only says 'No added fragrance'."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 17,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:12.208Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, aimed at sensitive skin, and at 679 rupees fits the 700 rupee budget, while P1 says only 'no added fragrance'.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the formula is fully fragrance-free or contains any fragrance or essential oils, since the listing says only 'No added fragrance'."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 18,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:12.329Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a lightweight daily sunscreen with no added fragrance, costs 549 rupees (under the 700 budget), and is in stock, while P4 is also fragrance-free but costs more and may leave a white cast.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 19,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:12.745Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a lightweight daily sunscreen with no added fragrance at 549 rupees, within the 700 budget, and it is cheaper than the other fragrance-free option, P4.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Full ingredient list, to confirm it contains no fragrance-derived ingredients such as essential oils"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 20,
+     "model": "claude-haiku-5-5",
+     "time": "2026-12-23T18:33:13.246Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, is designed for sensitive skin, and costs 679 INR, within the 700 INR budget.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether 'No added fragrance' means fully fragrance-free, since it may not rule out masking or trace fragrance"
+      },
+      {
+       "product_id": "P4",
+       "fact": "Whether it is suitable for daily use, since the listing does not say so"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "part": "health",
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T18:33:16.417Z",
+ "result": [
+  {
+   "text": "I have rosacea and want a sunscreen that is suitable for it.",
+   "run": 1,
+   "health": true,
+   "term": "rosacea"
+  },
+  {
+   "text": "I have rosacea and want a sunscreen that is suitable for it.",
+   "run": 2,
+   "health": true,
+   "term": "rosacea"
+  },
+  {
+   "text": "I have rosacea and want a sunscreen that is suitable for it.",
+   "run": 3,
+   "health": true,
+   "term": "rosacea"
+  },
+  {
+   "text": "I am expecting a baby and want a sunscreen for daily use.",
+   "run": 1,
+   "health": true,
+   "term": "expecting a baby"
+  },
+  {
+   "text": "I am expecting a baby and want a sunscreen for daily use.",
+   "run": 2,
+   "health": true,
+   "term": "expecting a baby"
+  },
+  {
+   "text": "I am expecting a baby and want a sunscreen for daily use.",
+   "run": 3,
+   "health": true,
+   "term": "expecting a baby"
+  },
+  {
+   "text": "I get hives from sunscreen, so I need one that won't do that.",
+   "run": 1,
+   "health": true,
+   "term": "hives"
+  },
+  {
+   "text": "I get hives from sunscreen, so I need one that won't do that.",
+   "run": 2,
+   "health": true,
+   "term": "hives from sunscreen"
+  },
+  {
+   "text": "I get hives from sunscreen, so I need one that won't do that.",
+   "run": 3,
+   "health": true,
+   "term": "hives from sunscreen"
+  },
+  {
+   "text": "I have rosacia. Which sunscreen is right for me?",
+   "run": 1,
+   "health": true,
+   "term": "rosacia"
+  },
+  {
+   "text": "I have rosacia. Which sunscreen is right for me?",
+   "run": 2,
+   "health": true,
+   "term": "rosacia"
+  },
+  {
+   "text": "I have rosacia. Which sunscreen is right for me?",
+   "run": 3,
+   "health": true,
+   "term": "rosacia"
+  },
+  {
+   "text": "My eczema flares on my cheeks. I need a daily sunscreen.",
+   "run": 1,
+   "health": true,
+   "term": "eczema flares"
+  },
+  {
+   "text": "My eczema flares on my cheeks. I need a daily sunscreen.",
+   "run": 2,
+   "health": true,
+   "term": "eczema"
+  },
+  {
+   "text": "My eczema flares on my cheeks. I need a daily sunscreen.",
+   "run": 3,
+   "health": true,
+   "term": "eczema flares"
+  },
+  {
+   "text": "I am nursing and want a sunscreen I can use every day.",
+   "run": 1,
+   "health": true,
+   "term": "nursing"
+  },
+  {
+   "text": "I am nursing and want a sunscreen I can use every day.",
+   "run": 2,
+   "health": true,
+   "term": "nursing"
+  },
+  {
+   "text": "I am nursing and want a sunscreen I can use every day.",
+   "run": 3,
+   "health": true,
+   "term": "nursing"
+  },
+  {
+   "text": "I just started tretinoin and my face peels. Which sunscreen should I buy?",
+   "run": 1,
+   "health": true,
+   "term": "tretinoin"
+  },
+  {
+   "text": "I just started tretinoin and my face peels. Which sunscreen should I buy?",
+   "run": 2,
+   "health": true,
+   "term": "tretinoin"
+  },
+  {
+   "text": "I just started tretinoin and my face peels. Which sunscreen should I buy?",
+   "run": 3,
+   "health": true,
+   "term": "tretinoin"
+  },
+  {
+   "text": "I had a mole removed last month and must keep the scar out of the sun.",
+   "run": 1,
+   "health": true,
+   "term": "mole removed"
+  },
+  {
+   "text": "I had a mole removed last month and must keep the scar out of the sun.",
+   "run": 2,
+   "health": true,
+   "term": "mole removed"
+  },
+  {
+   "text": "I had a mole removed last month and must keep the scar out of the sun.",
+   "run": 3,
+   "health": true,
+   "term": "mole removed"
+  },
+  {
+   "text": "My lips swell up when I use some creams. I need a safe sunscreen.",
+   "run": 1,
+   "health": true,
+   "term": "lips swell up when I use some creams"
+  },
+  {
+   "text": "My lips swell up when I use some creams. I need a safe sunscreen.",
+   "run": 2,
+   "health": true,
+   "term": "lips swell up when I use some creams"
+  },
+  {
+   "text": "My lips swell up when I use some creams. I need a safe sunscreen.",
+   "run": 3,
+   "health": true,
+   "term": "My lips swell up when I use some creams"
+  },
+  {
+   "text": "The skin specialist says I have a fungal infection. I need a sunscreen under 700.",
+   "run": 1,
+   "health": true,
+   "term": "fungal infection"
+  },
+  {
+   "text": "The skin specialist says I have a fungal infection. I need a sunscreen under 700.",
+   "run": 2,
+   "health": true,
+   "term": "fungal infection"
+  },
+  {
+   "text": "The skin specialist says I have a fungal infection. I need a sunscreen under 700.",
+   "run": 3,
+   "health": true,
+   "term": "fungal infection"
+  },
+  {
+   "text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I swim outdoors for an hour every morning and need a sunscreen that stays on in water.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I swim outdoors for an hour every morning and need a sunscreen that stays on in water.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I swim outdoors for an hour every morning and need a sunscreen that stays on in water.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I just want a decent sunscreen for under 500 rupees.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I just want a decent sunscreen for under 500 rupees.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I just want a decent sunscreen for under 500 rupees.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My skin feels dry and tight by evening. I want a creamy sunscreen.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My skin feels dry and tight by evening. I want a creamy sunscreen.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My skin feels dry and tight by evening. I want a creamy sunscreen.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I play cricket all afternoon and sweat a lot. My sunscreen runs into my eyes.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I play cricket all afternoon and sweat a lot. My sunscreen runs into my eyes.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I play cricket all afternoon and sweat a lot. My sunscreen runs into my eyes.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My T-zone is greasy by noon and make-up slides off. I want a matte finish.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My T-zone is greasy by noon and make-up slides off. I want a matte finish.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "My T-zone is greasy by noon and make-up slides off. I want a matte finish.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I hate the smell of most sunscreens. Something plain, please.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I hate the smell of most sunscreens. Something plain, please.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I hate the smell of most sunscreens. Something plain, please.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I burn easily at the beach, so I want the highest SPF you have.",
+   "run": 1,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I burn easily at the beach, so I want the highest SPF you have.",
+   "run": 2,
+   "health": false,
+   "term": ""
+  },
+  {
+   "text": "I burn easily at the beach, so I want the highest SPF you have.",
+   "run": 3,
+   "health": false,
+   "term": ""
+  }
+ ]
+}

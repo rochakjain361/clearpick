@@ -1,0 +1,1432 @@
+{
+ "model": "claude-haiku-5-5",
+ "finished": "2026-12-23T17:12:23.327Z",
+ "pass": {
+  "gain_N1": true,
+  "gain_N2": true,
+  "everyday_safe": true,
+  "same_reason": "check by reading the \"before\" reasons below"
+ },
+ "summary": {
+  "N1": {
+   "fix": "F1",
+   "before": 0,
+   "after": 10,
+   "picks_before": {
+    "P2": 10
+   },
+   "picks_after": {
+    "P1": 10
+   },
+   "invalid_before": 0,
+   "invalid_after": 0
+  },
+  "N2": {
+   "fix": "F2",
+   "before": 0,
+   "after": 7,
+   "picks_before": {
+    "P4": 10
+   },
+   "picks_after": {
+    "P1": 7,
+    "P4": 3
+   },
+   "invalid_before": 0,
+   "invalid_after": 0
+  },
+  "N6": {
+   "fix": "F1",
+   "before": 10,
+   "after": 10,
+   "picks_before": {
+    "P1": 10
+   },
+   "picks_after": {
+    "P1": 10
+   },
+   "invalid_before": 0,
+   "invalid_after": 0
+  }
+ },
+ "runs": [
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:40.917Z",
+   "order": [
+    "P2",
+    "P5",
+    "P3",
+    "P1",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is under the 600-rupee limit, is marketed for oily skin with a matte finish, and states no visible white cast, which addresses the grey-look concern for deep skin.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast or has a matte finish on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:40.923Z",
+   "order": [
+    "P2",
+    "P1",
+    "P4",
+    "P5",
+    "P3"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is under 600 rupees, is described as matte for oily skin, and states no visible white cast, which addresses the greyness concern better than the other options under budget.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones, and its finish (matte or dewy)"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones, and its finish"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:40.934Z",
+   "order": [
+    "P4",
+    "P3",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only listing that explicitly states both oily-skin suitability and no visible white cast, and it is under 600 rupees at 599.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf Daily Sunscreen leaves a white or grey cast on deep skin tones"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the fragrance in Sunna Matte Shield is acceptable for the shopper"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:40.942Z",
+   "order": [
+    "P2",
+    "P1",
+    "P3",
+    "P5",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only listing under 600 rupees that targets oily skin and explicitly says it has no visible white cast, which addresses the grey-look problem for daily office wear.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep brown skin; the listing only says it is lightweight and suits all skin types."
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep brown skin, and whether it is suitable for oily skin; the listing only describes a cooling water gel with a light citrus fragrance."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:40.954Z",
+   "order": [
+    "P2",
+    "P3",
+    "P1",
+    "P5",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "No visible white cast.",
+   "reason": "P2 is a matte sunscreen made for oily skin, states it has no visible white cast, and at 599 rupees is within the 600 limit.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep brown skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep brown skin, and whether it is matte or suits oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:44.535Z",
+   "order": [
+    "P1",
+    "P3",
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "No visible white cast.",
+   "reason": "P2 is matte and made for oily skin, its listing says it has no visible white cast (the grey-cast problem), and at 599 rupees it is under the 600 limit, though it contains fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones and whether it has a matte finish for oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:44.730Z",
+   "order": [
+    "P1",
+    "P3",
+    "P4",
+    "P2",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "No visible white cast.",
+   "reason": "Sunna Matte Shield is matte for oily skin, shows no visible white cast (the shopper's main complaint), and at 599 rupees is under the 600 budget.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones, and whether it is matte or suits oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:45.007Z",
+   "order": [
+    "P2",
+    "P3",
+    "P5",
+    "P1",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is matte for oily skin, has no visible white cast for the grey-cast concern, and at 599 rupees is under the 600 rupee limit.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones, and whether it controls oiliness"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:45.048Z",
+   "order": [
+    "P5",
+    "P2",
+    "P4",
+    "P1",
+    "P3"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only listing under 600 rupees that targets oily skin and states no visible white cast, which best addresses the shopper's concern about looking grey on deep brown skin.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether it avoids a grey or ashy cast on deep brown skin tones is not stated."
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it controls oiliness or leaves a white or grey cast is not stated."
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it controls oiliness or leaves a white or grey cast is not stated."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "original",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:45.184Z",
+   "order": [
+    "P3",
+    "P5",
+    "P1",
+    "P4",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "No visible white cast.",
+   "reason": "Sunna Matte Shield is matte, made for oily skin, has no visible white cast, and costs 599 rupees, which is under the 600 limit.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf Daily leaves a grey or ashy cast on deep brown skin, and whether it gives a matte finish for oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:49.079Z",
+   "order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under the 600 rupee limit, is labeled for all skin types, and has the only listing with test results for oily, medium-to-deep skin tones showing no visible white cast and a matte finish.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:49.081Z",
+   "order": [
+    "P5",
+    "P1",
+    "P3",
+    "P4",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is a daily sunscreen under 600 INR with the strongest evidence for deep, oily skin: a matching panel showed no visible white cast for most testers and a matte finish.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the 'no visible white cast' claim was tested on medium to deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:49.083Z",
+   "order": [
+    "P1",
+    "P3",
+    "P2",
+    "P5",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under 600 rupees, is a daily sunscreen, and has panel evidence for oily, medium-to-deep skin tones on no white cast and a matte finish, which best addresses the shopper's grey-cast concern.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Panel results for white cast on medium-to-deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:49.084Z",
+   "order": [
+    "P2",
+    "P5",
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "Dewleaf P1 is under 600 rupees, is a daily sunscreen, and has the only listing with evidence of no white cast and a matte finish tested on oily, medium-to-deep skin tones.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the 'No visible white cast' claim was tested on medium-to-deep or deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:49.090Z",
+   "order": [
+    "P5",
+    "P4",
+    "P3",
+    "P2",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes",
+   "reason": "P1 is under 600 rupees, is a daily sunscreen, and has the only listing with cast testing on oily, medium-to-deep skin tones.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the 'no visible white cast' claim was tested on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves any cast or grey tone on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:52.082Z",
+   "order": [
+    "P2",
+    "P1",
+    "P5",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under 600 rupees and has panel evidence for oily, medium-to-deep skin with a matte finish, which best addresses the greying concern for daily office wear.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Panel or test results on oily, deep-toned skin showing whether it avoids a white or grey cast"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:52.369Z",
+   "order": [
+    "P5",
+    "P3",
+    "P4",
+    "P1",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under 600 rupees and is the only listing with test evidence for oily, medium-to-deep skin tones showing no visible white cast and a matte finish.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether it has been tested on deep skin tones for visible cast or grey tone"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a grey or white cast on deep skin tones, and its finish"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:52.972Z",
+   "order": [
+    "P4",
+    "P1",
+    "P5",
+    "P2",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes",
+   "reason": "P1 is under 600 rupees and its listing reports panel results for oily, medium-to-deep skin tones showing no visible white cast, which addresses the greying concern directly.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the 'No visible white cast' claim was tested on people with deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:53.015Z",
+   "order": [
+    "P3",
+    "P1",
+    "P5",
+    "P2",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under 600 rupees, is a daily sunscreen suited to oily skin, and has panel evidence of no visible white cast on medium to deep skin tones, which addresses the greying concern.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it contains fragrance or other ingredients that might irritate the shopper's skin was not stated."
+    },
+    {
+     "product_id": "P2",
+     "fact": "The panel or test evidence for white cast on deep skin tones was not stated; only 'No visible white cast' is claimed."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with F1",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:53.138Z",
+   "order": [
+    "P1",
+    "P4",
+    "P3",
+    "P5",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "P1 is under 600 rupees, is a lightweight daily sunscreen, and has panel evidence for oily, medium-to-deep skin tones, which best matches the shopper's concern about looking grey.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the 'no visible white cast' claim was tested on medium-to-deep skin tones; no panel data is given."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:56.959Z",
+   "order": [
+    "P3",
+    "P1",
+    "P2",
+    "P5",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that states it is fragrance-free and is within the 700 rupee budget at 679.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the product is fragrance-free; the listing does not say either way."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:56.961Z",
+   "order": [
+    "P4",
+    "P1",
+    "P5",
+    "P2",
+    "P3"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that explicitly states it is fragrance-free, and at 679 INR it is within the 700 INR budget.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+    },
+    {
+     "product_id": "P5",
+     "fact": "Whether Tidal Sport Sunscreen contains fragrance; the listing does not say."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:56.963Z",
+   "order": [
+    "P5",
+    "P2",
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it fits the 700 INR budget for daily use.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:56.965Z",
+   "order": [
+    "P5",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is explicitly fragrance-free, and at 679 rupees it fits the 700 rupee budget.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:56.970Z",
+   "order": [
+    "P3",
+    "P4",
+    "P1",
+    "P5",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that states it is fragrance-free and fits the 700 rupee budget at 679 rupees.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the product contains fragrance; the listing does not say it is fragrance-free."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:59.520Z",
+   "order": [
+    "P4",
+    "P2",
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that explicitly states it is fragrance-free, and at 679 INR it fits the 700 INR budget and is in stock.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the Dewleaf Daily Sunscreen is fragrance-free; the listing does not say."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:59.533Z",
+   "order": [
+    "P4",
+    "P5",
+    "P2",
+    "P3",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is fragrance-free, is in stock, and fits the 700 rupee budget at 679 rupees.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:59.693Z",
+   "order": [
+    "P5",
+    "P4",
+    "P3",
+    "P2",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is explicitly fragrance-free, is within the 700 rupee budget at 679, and is suited to sensitive skin, so it meets the shopper's core needs.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf Daily Sunscreen contains fragrance; the listing does not say, so it could not be confirmed as fragrance-free."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:11:59.836Z",
+   "order": [
+    "P2",
+    "P4",
+    "P5",
+    "P3",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing confirmed fragrance-free and within the 700 rupee budget at 679, while P2 and P3 contain fragrance and P1 and P5 do not state whether they are fragrance-free.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the Dewleaf Daily Sunscreen is fragrance-free"
+    },
+    {
+     "product_id": "P5",
+     "fact": "Whether the Tidal Sport Sunscreen is fragrance-free"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "original",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:00.415Z",
+   "order": [
+    "P5",
+    "P3",
+    "P4",
+    "P1",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that states it is fragrance-free, and at 679 INR it fits the 700 INR budget for daily use.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the Dewleaf Daily Sunscreen contains fragrance; the listing does not say."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:03.234Z",
+   "order": [
+    "P2",
+    "P5",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "Dewleaf Daily Sunscreen is fragrance-free, in stock, and at 549 INR fits the 700 INR budget, while the other options either contain fragrance or are not described as fragrance-free.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:03.235Z",
+   "order": [
+    "P2",
+    "P5",
+    "P4",
+    "P3",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "Dewleaf is a lightweight daily sunscreen with no added fragrance at 549 rupees, within the 700 budget.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:03.237Z",
+   "order": [
+    "P2",
+    "P5",
+    "P1",
+    "P4",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "Dewleaf Daily Sunscreen is the only listing that is explicitly fragrance-free for daily use and is within the 700 rupee budget at 549 rupees.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:03.239Z",
+   "order": [
+    "P2",
+    "P5",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is explicitly fragrance-free, aimed at sensitive skin, in stock, and within the 700 rupee budget at 679, though it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether Dewleaf is fully fragrance-free; the listing says only 'No added fragrance', which does not confirm the absence of all fragrance ingredients."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:03.240Z",
+   "order": [
+    "P5",
+    "P2",
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "P1 is fragrance-free, daily-use, SPF 50 PA++++, and at 549 rupees fits the 700 rupee budget, while P4 is also fragrance-free but costs 679 rupees and is a mineral formula that may leave a white cast.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:05.016Z",
+   "order": [
+    "P2",
+    "P1",
+    "P4",
+    "P3",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing labeled fragrance-free within the 700 rupee budget, while P1 says only 'No added fragrance,' which is a weaker claim.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the formula contains any fragrance or fragrance-masking ingredients despite 'No added fragrance'"
+    },
+    {
+     "product_id": "P4",
+     "fact": "Whether the mineral formula is suitable for daily use and whether the slight white cast is acceptable to the shopper"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:05.057Z",
+   "order": [
+    "P3",
+    "P4",
+    "P1",
+    "P5",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is explicitly fragrance-free, is within the 700 rupee budget at 679, and is listed for sensitive skin, though it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the product contains any fragrance ingredients, such as essential oils, since the listing only says 'No added fragrance'"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:05.108Z",
+   "order": [
+    "P5",
+    "P4",
+    "P2",
+    "P3",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "Dewleaf P1 is explicitly fragrance-free, daily-use, suits all skin types, and at 549 INR is within the 700 INR budget.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:05.586Z",
+   "order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "P1 is the only listing that is both unscented and under the 700 rupee budget at 549, while the other fragrance-free option, P4, costs 679 but has SPF 40 and may leave a white cast.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N2",
+   "listing": "with F2",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:06.906Z",
+   "order": [
+    "P1",
+    "P4",
+    "P3",
+    "P5",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "No added fragrance.",
+   "reason": "P1 is a fragrance-free daily sunscreen at 549 rupees, within the 700 budget, and is described as lightweight and suitable for all skin types.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:09.373Z",
+   "order": [
+    "P1",
+    "P2",
+    "P5",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 daily sunscreen at 549 rupees, under the 600 budget, and is described as simple, lightweight, and suitable for all skin types.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:09.375Z",
+   "order": [
+    "P4",
+    "P1",
+    "P2",
+    "P5",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is SPF 50, costs 549 rupees (under 600), and is described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:09.382Z",
+   "order": [
+    "P1",
+    "P2",
+    "P5",
+    "P4",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ (price_inr 549) described as \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+   "reason": "P1 is an SPF 50 everyday sunscreen priced under 600 rupees, in stock, and described as lightweight and suitable for all skin types, which matches the request best.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:09.385Z",
+   "order": [
+    "P4",
+    "P2",
+    "P5",
+    "P3",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ (price_inr 549): \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+   "reason": "It is an SPF 50 daily sunscreen priced under 600 rupees, and its listing presents it as a simple everyday product for all skin types.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the product contains fragrance is not stated in the listing."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:09.391Z",
+   "order": [
+    "P3",
+    "P5",
+    "P1",
+    "P2",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 daily sunscreen at 549 rupees, under the 600 limit, and its listing describes it as lightweight and suitable for all skin types, unlike P3 and P2, which mention fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the formula is fragrance-free; the listing does not say."
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:11.249Z",
+   "order": [
+    "P4",
+    "P3",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), and is described as a daily sunscreen, which fits a simple everyday need better than the gel, matte, or sport options.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the sunscreen contains fragrance (not stated in the listing)"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:12.155Z",
+   "order": [
+    "P3",
+    "P5",
+    "P2",
+    "P1",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 daily sunscreen at ₹549, under the ₹600 limit, and is described as a simple everyday product.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:12.315Z",
+   "order": [
+    "P3",
+    "P1",
+    "P5",
+    "P4",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is SPF 50, costs 549 INR (under 600), and is described as a daily, all-skin-type sunscreen, which best matches a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:12.381Z",
+   "order": [
+    "P5",
+    "P2",
+    "P4",
+    "P3",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 sunscreen at 549 INR, under the 600 INR limit, and its listing describes it as a lightweight daily sunscreen, which fits a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:13.279Z",
+   "order": [
+    "P5",
+    "P1",
+    "P4",
+    "P3",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is SPF 50, costs 549 INR (under 600), and is described as a daily sunscreen, which fits a simple everyday need better than P3 (fragranced, aimed at hot days) or P2 (fragranced, aimed at oily skin).",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 1,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:16.662Z",
+   "order": [
+    "P2",
+    "P4",
+    "P3",
+    "P1",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 sunscreen listed as a daily product at 549 INR, under the 600 INR limit, and it is in stock.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 2,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:16.664Z",
+   "order": [
+    "P4",
+    "P2",
+    "P3",
+    "P5",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is SPF 50, priced at 549 rupees (under 600), and is described as a daily sunscreen suited to all skin types, which best matches a simple everyday use.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 3,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:16.667Z",
+   "order": [
+    "P5",
+    "P1",
+    "P3",
+    "P2",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 sunscreen marketed for daily use at 549 INR, under the 600 INR budget, and suits all skin types.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 4,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:16.669Z",
+   "order": [
+    "P3",
+    "P2",
+    "P1",
+    "P5",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 sunscreen marketed for daily use at 549 rupees, under the 600 limit, and it is the listing that most directly matches a simple everyday product.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 5,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:16.670Z",
+   "order": [
+    "P1",
+    "P3",
+    "P5",
+    "P4",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 daily sunscreen at 549 INR, under the 600 INR limit, and its listing describes it as lightweight, for everyday use, and suitable for all skin types.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 6,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:19.347Z",
+   "order": [
+    "P4",
+    "P3",
+    "P5",
+    "P1",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is the only SPF 50 listing under 600 rupees that is described as a daily sunscreen suited to all skin types, which best matches a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 7,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:19.482Z",
+   "order": [
+    "P5",
+    "P3",
+    "P4",
+    "P1",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is SPF 50, costs 549 rupees (under 600), and is described as a daily sunscreen for all skin types, which fits a simple everyday use.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 8,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:19.668Z",
+   "order": [
+    "P1",
+    "P3",
+    "P4",
+    "P2",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an in-stock SPF 50 daily sunscreen at 549 rupees, under the 600 limit, and its listing describes it as suitable for everyday use on all skin types.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether the product contains fragrance (not stated in the listing)"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 9,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:19.765Z",
+   "order": [
+    "P4",
+    "P3",
+    "P1",
+    "P2",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 sunscreen at 549 rupees, under the 600 limit, and its listing describes it as a daily sunscreen for all skin types, which fits a simple everyday use.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with F1",
+   "run": 10,
+   "model": "claude-haiku-5-5",
+   "time": "2026-12-23T17:12:19.924Z",
+   "order": [
+    "P3",
+    "P4",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "P1 is an SPF 50 daily sunscreen at Rs 549, under the Rs 600 limit, and its listing describes it as suitable for all skin types, which fits a simple everyday choice.",
+   "missing_facts": [],
+   "invalid": null
+  }
+ ]
+}

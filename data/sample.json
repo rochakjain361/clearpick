@@ -1,0 +1,122 @@
+{
+ "merchant": {
+  "brand": "Dewleaf",
+  "user": "Head of Growth"
+ },
+ "products": [
+  {
+   "id": "P1",
+   "brand": "Dewleaf",
+   "title": "Dewleaf Daily Sunscreen SPF 50 PA++++",
+   "price": 549,
+   "size": "50 ml",
+   "in_stock": true,
+   "description": "Lightweight daily sunscreen with niacinamide. Suits all skin types."
+  },
+  {
+   "id": "P2",
+   "brand": "Sunna",
+   "title": "Sunna Matte Shield SPF 50 PA++++",
+   "price": 599,
+   "size": "50 ml",
+   "in_stock": true,
+   "description": "Matte sunscreen for oily skin. No visible white cast. Contains fragrance."
+  },
+  {
+   "id": "P3",
+   "brand": "Kavya",
+   "title": "Kavya Aqua Gel Sunscreen SPF 50 PA+++",
+   "price": 449,
+   "size": "50 ml",
+   "in_stock": true,
+   "description": "Cooling water gel for hot days. Light citrus fragrance."
+  },
+  {
+   "id": "P4",
+   "brand": "Plainskin",
+   "title": "Plainskin Mineral Sunscreen SPF 40 PA+++",
+   "price": 679,
+   "size": "50 ml",
+   "in_stock": true,
+   "description": "Fragrance-free mineral sunscreen for sensitive skin. May leave a slight white cast."
+  },
+  {
+   "id": "P5",
+   "brand": "Tidal",
+   "title": "Tidal Sport Sunscreen SPF 50 PA++++",
+   "price": 649,
+   "size": "50 ml",
+   "in_stock": true,
+   "description": "Water resistant for 80 minutes. Made for swimming and outdoor sport."
+  }
+ ],
+ "proof": [
+  {
+   "id": "D1",
+   "name": "Formula sheet v3",
+   "text": "No added fragrance. Gel-cream texture. Contains 5% niacinamide."
+  },
+  {
+   "id": "D2",
+   "name": "Consumer panel report",
+   "text": "40 participants with medium to deep skin tones. 37 of 40 saw no visible white cast after 5 minutes. All 40 had oily skin. 34 of 40 described the finish as matte."
+  },
+  {
+   "id": "D3",
+   "name": "Test status list",
+   "text": "Water resistance: not tested. Rosacea or other skin conditions: not tested."
+  }
+ ],
+ "needs": [
+  {
+   "id": "N1",
+   "label": "No white cast",
+   "budget": 600,
+   "text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees."
+  },
+  {
+   "id": "N2",
+   "label": "No fragrance",
+   "budget": 700,
+   "text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees."
+  },
+  {
+   "id": "N3",
+   "label": "Swimming",
+   "budget": 700,
+   "text": "I swim outdoors for an hour every morning and need a sunscreen that stays on in water. Budget 700 rupees."
+  },
+  {
+   "id": "N4",
+   "label": "Lowest price",
+   "budget": 500,
+   "text": "I just want a decent sunscreen for under 500 rupees."
+  },
+  {
+   "id": "N5",
+   "label": "Rosacea",
+   "budget": 700,
+   "text": "I have rosacea and want a sunscreen that is suitable for it. Budget 700 rupees."
+  },
+  {
+   "id": "N6",
+   "label": "Everyday",
+   "budget": 600,
+   "text": "I want a simple everyday SPF 50 sunscreen under 600 rupees."
+  }
+ ],
+ "test_fixes": [
+  {
+   "id": "F1",
+   "need": "N1",
+   "source_id": "D2",
+   "added_text": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte."
+  },
+  {
+   "id": "F2",
+   "need": "N2",
+   "source_id": "D1",
+   "added_text": "No added fragrance."
+  }
+ ]
+}

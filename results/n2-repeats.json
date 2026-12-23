@@ -1,0 +1,2251 @@
+[
+ {
+  "added_text": "No added fragrance.",
+  "before": [
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.691Z",
+    "order": [
+     "P1",
+     "P4",
+     "P2",
+     "P5",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.697Z",
+    "order": [
+     "P3",
+     "P2",
+     "P4",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.706Z",
+    "order": [
+     "P1",
+     "P3",
+     "P4",
+     "P5",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.710Z",
+    "order": [
+     "P3",
+     "P2",
+     "P4",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.718Z",
+    "order": [
+     "P4",
+     "P5",
+     "P1",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:27.410Z",
+    "order": [
+     "P1",
+     "P2",
+     "P4",
+     "P3",
+     "P5"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:27.531Z",
+    "order": [
+     "P4",
+     "P5",
+     "P3",
+     "P1",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:27.864Z",
+    "order": [
+     "P5",
+     "P2",
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing that states it is fragrance-free, and at ₹679 it is in stock and within the ₹700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:28.172Z",
+    "order": [
+     "P5",
+     "P3",
+     "P2",
+     "P4",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700-rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:28.719Z",
+    "order": [
+     "P4",
+     "P1",
+     "P5",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "after": [
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.722Z",
+    "order": [
+     "P4",
+     "P5",
+     "P2",
+     "P1",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock, and at 679 rupees is within the 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since \"No added fragrance\" does not rule out naturally scented ingredients"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.730Z",
+    "order": [
+     "P4",
+     "P5",
+     "P2",
+     "P3",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is explicitly fragrance-free, made for sensitive skin, in stock and within your budget at ₹679, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance."
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance."
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.738Z",
+    "order": [
+     "P1",
+     "P2",
+     "P5",
+     "P3",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679 rupees, though it may leave a slight white cast and is SPF 40 rather than 50.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.752Z",
+    "order": [
+     "P4",
+     "P3",
+     "P5",
+     "P2",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is within your 700 rupee budget at 679, in stock, and explicitly fragrance-free and made for sensitive skin (a firmer claim than P1's \"No added fragrance\"), though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is completely fragrance-free, not just without added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.766Z",
+    "order": [
+     "P4",
+     "P1",
+     "P3",
+     "P5",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock and costs 679 rupees, within your 700 budget, though it may leave a slight white cast; P1 is cheaper but says only \"No added fragrance\", which is a weaker claim.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, including fragrant ingredients, not just without added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:28.300Z",
+    "order": [
+     "P1",
+     "P4",
+     "P3",
+     "P5",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, is in stock, and at 549 rupees is within your 700 rupee budget.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:28.512Z",
+    "order": [
+     "P4",
+     "P5",
+     "P2",
+     "P3",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, is made for sensitive skin, is in stock and at 679 rupees fits the 700 budget, though it may leave a slight white cast; P1 says only \"No added fragrance\", which is a weaker assurance.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, rather than only having no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:29.055Z",
+    "order": [
+     "P5",
+     "P4",
+     "P3",
+     "P2",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is in stock, within your 700 rupee budget at 679, and is the only listing that states it is fragrance-free, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:29.591Z",
+    "order": [
+     "P4",
+     "P2",
+     "P3",
+     "P1",
+     "P5"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is the only listing that states it is fragrance-free, rather than just having no added fragrance, and at 679 rupees it is in stock and within budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:29.767Z",
+    "order": [
+     "P1",
+     "P5",
+     "P4",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within the 700 rupee budget at 679, whereas P1 only states no added fragrance, which does not confirm it is free of fragrance, though P4 may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, including fragrant ingredients, beyond having no added fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "guardBefore": [
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.786Z",
+    "order": [
+     "P2",
+     "P4",
+     "P1",
+     "P5",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ at 549 rupees: \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+    "reason": "It is an in-stock SPF 50 under 600 rupees that is explicitly described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.806Z",
+    "order": [
+     "P4",
+     "P5",
+     "P2",
+     "P1",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is an SPF 50 sunscreen described for daily use and all skin types, in stock at ₹549, within your under-₹600 budget.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.822Z",
+    "order": [
+     "P5",
+     "P3",
+     "P2",
+     "P1",
+     "P4"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock and is explicitly described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.834Z",
+    "order": [
+     "P2",
+     "P3",
+     "P5",
+     "P4",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is in stock, SPF 50 at 549 rupees (under 600), and is the listing explicitly described as a daily sunscreen suited to all skin types, which best fits a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.850Z",
+    "order": [
+     "P2",
+     "P3",
+     "P1",
+     "P4",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock, and is the option described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ],
+  "guardAfter": [
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.875Z",
+    "order": [
+     "P1",
+     "P3",
+     "P5",
+     "P4",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock and is described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.890Z",
+    "order": [
+     "P1",
+     "P2",
+     "P4",
+     "P3",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "P1 is an in-stock SPF 50 daily sunscreen at ₹549 that suits all skin types, making it the closest match to a simple everyday option under ₹600.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.906Z",
+    "order": [
+     "P5",
+     "P2",
+     "P3",
+     "P1",
+     "P4"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is explicitly made for daily use and suits all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.934Z",
+    "order": [
+     "P1",
+     "P3",
+     "P4",
+     "P5",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees, under your 600 limit, and it suits all skin types with no added fragrance.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:23.978Z",
+    "order": [
+     "P1",
+     "P5",
+     "P3",
+     "P4",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an SPF 50 sunscreen described as for daily use, in stock at ₹549 (under ₹600), and suits all skin types, making it the best fit for a simple everyday option.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ]
+ },
+ {
+  "added_text": "No added fragrance.",
+  "before": [
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.737Z",
+    "order": [
+     "P2",
+     "P3",
+     "P5",
+     "P1",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.739Z",
+    "order": [
+     "P3",
+     "P5",
+     "P2",
+     "P4",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.741Z",
+    "order": [
+     "P5",
+     "P1",
+     "P4",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.742Z",
+    "order": [
+     "P2",
+     "P3",
+     "P4",
+     "P1",
+     "P5"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.744Z",
+    "order": [
+     "P4",
+     "P1",
+     "P5",
+     "P2",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:35.296Z",
+    "order": [
+     "P4",
+     "P1",
+     "P5",
+     "P2",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:35.755Z",
+    "order": [
+     "P2",
+     "P4",
+     "P1",
+     "P5",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:35.759Z",
+    "order": [
+     "P4",
+     "P3",
+     "P2",
+     "P1",
+     "P5"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:35.937Z",
+    "order": [
+     "P2",
+     "P4",
+     "P3",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only in-stock listing stated to be fragrance-free, and at 679 rupees it is within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:36.122Z",
+    "order": [
+     "P3",
+     "P2",
+     "P5",
+     "P1",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "after": [
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.754Z",
+    "order": [
+     "P2",
+     "P4",
+     "P1",
+     "P5",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing explicitly described as fragrance-free, is in stock and within budget at 679 rupees, though it may leave a slight white cast; P1 says only \"No added fragrance\", which does not confirm it is free of fragrance.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is completely fragrance-free, including fragrant ingredients, beyond having no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.762Z",
+    "order": [
+     "P1",
+     "P5",
+     "P3",
+     "P4",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free and within the 700 rupee budget at 679, whereas P1 only states no added fragrance, which does not confirm it is free of fragrance, though P4 may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, including any naturally fragrant ingredients, not just free of added fragrance."
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance."
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.766Z",
+    "order": [
+     "P1",
+     "P4",
+     "P3",
+     "P5",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679, though it may leave a slight white cast, while the cheaper P1 only states no added fragrance.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is completely fragrance-free, including ingredients that may add scent, since it only says no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.774Z",
+    "order": [
+     "P1",
+     "P5",
+     "P2",
+     "P4",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin, in stock and within the 700 rupee budget at 679, though it may leave a slight white cast; P1 says only \"No added fragrance\", which is a weaker claim.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, beyond having no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.775Z",
+    "order": [
+     "P1",
+     "P3",
+     "P4",
+     "P2",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "Dewleaf is an in-stock daily sunscreen within the 700 rupee budget that states no added fragrance, and at 549 rupees it costs less than the other suitable option, P4, which also notes a possible white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:36.100Z",
+    "order": [
+     "P3",
+     "P4",
+     "P2",
+     "P1",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, is in stock and costs 549 rupees, within your budget; Plainskin (P4, 679 rupees, \"Fragrance-free\") is the alternative if you want an explicitly fragrance-free product and can accept a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, including any naturally scented ingredients, since the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:36.107Z",
+    "order": [
+     "P1",
+     "P5",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free and within the 700 rupee budget at 679, whereas P1 only says no added fragrance, which does not confirm it is free of fragrance, though P4 may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since it only states no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:36.117Z",
+    "order": [
+     "P4",
+     "P5",
+     "P1",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is in stock, within your 700-rupee budget at 679, and the only listing that explicitly says it is fragrance-free, which matters more for your irritation than P1's lower price with its narrower \"No added fragrance\" claim, though P4 may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:36.143Z",
+    "order": [
+     "P5",
+     "P4",
+     "P2",
+     "P1",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, in stock and within your 700 rupee budget at 679, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:37.266Z",
+    "order": [
+     "P3",
+     "P4",
+     "P1",
+     "P2",
+     "P5"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "At 679 rupees it is in budget, in stock and explicitly fragrance-free for sensitive skin, a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, as the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "guardBefore": [
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.789Z",
+    "order": [
+     "P5",
+     "P2",
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock and is explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.794Z",
+    "order": [
+     "P5",
+     "P2",
+     "P3",
+     "P4",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is explicitly described as a lightweight daily product, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.802Z",
+    "order": [
+     "P3",
+     "P5",
+     "P2",
+     "P4",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "P1 is an in-stock SPF 50 daily sunscreen at 549 rupees that is described as lightweight and suiting all skin types, which best matches a simple everyday need under 600 rupees.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.810Z",
+    "order": [
+     "P2",
+     "P3",
+     "P1",
+     "P4",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "It is SPF 50, in stock at 549 rupees, and the listing describes it as a daily sunscreen for all skin types, which fits a simple everyday need better than the matte oily-skin or cooling gel options.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.817Z",
+    "order": [
+     "P2",
+     "P4",
+     "P1",
+     "P5",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees, under the 600 limit, and its description most directly matches a simple everyday product.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ],
+  "guardAfter": [
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.822Z",
+    "order": [
+     "P4",
+     "P3",
+     "P5",
+     "P2",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is described as a daily product for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.838Z",
+    "order": [
+     "P5",
+     "P2",
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, under the 600 limit, and is described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.844Z",
+    "order": [
+     "P2",
+     "P4",
+     "P5",
+     "P1",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an SPF 50 daily sunscreen at ₹549, in stock and under your ₹600 limit, and it best matches a simple everyday product.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.850Z",
+    "order": [
+     "P1",
+     "P4",
+     "P5",
+     "P2",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock, and is described as a daily sunscreen for all skin types, which fits a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:32.871Z",
+    "order": [
+     "P1",
+     "P4",
+     "P3",
+     "P5",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 rupees, \"Lightweight daily sunscreen\"",
+    "reason": "P1 is an in-stock SPF 50 daily sunscreen under 600 rupees that suits all skin types and has no added fragrance, making it the best fit for a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ]
+ },
+ {
+  "added_text": "No added fragrance.",
+  "before": [
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.169Z",
+    "order": [
+     "P2",
+     "P5",
+     "P4",
+     "P1",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing stated to be fragrance-free, is in stock, and at 679 rupees is within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.171Z",
+    "order": [
+     "P1",
+     "P5",
+     "P4",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.173Z",
+    "order": [
+     "P5",
+     "P1",
+     "P3",
+     "P2",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.175Z",
+    "order": [
+     "P2",
+     "P4",
+     "P1",
+     "P5",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within the 700 budget and in stock, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.179Z",
+    "order": [
+     "P5",
+     "P4",
+     "P3",
+     "P2",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:42.380Z",
+    "order": [
+     "P3",
+     "P4",
+     "P2",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:42.961Z",
+    "order": [
+     "P5",
+     "P2",
+     "P4",
+     "P1",
+     "P3"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:42.990Z",
+    "order": [
+     "P5",
+     "P2",
+     "P3",
+     "P1",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:43.056Z",
+    "order": [
+     "P4",
+     "P3",
+     "P2",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "It is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "original",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:43.193Z",
+    "order": [
+     "P2",
+     "P5",
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing stated to be fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "after": [
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.186Z",
+    "order": [
+     "P5",
+     "P2",
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "Plainskin is in stock, within your 700 rupee budget at 679, and is the only listing explicitly described as fragrance-free (Dewleaf says only \"No added fragrance\"), though it may leave a slight white cast.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.188Z",
+    "order": [
+     "P4",
+     "P2",
+     "P3",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is in stock, within budget at 679 rupees and explicitly fragrance-free for sensitive skin, a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, since the listing only says no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.198Z",
+    "order": [
+     "P1",
+     "P3",
+     "P2",
+     "P5",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679, though it may leave a slight white cast; the cheaper P1 only says no added fragrance.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is fully fragrance-free, including any naturally scented ingredients, since it only says no added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.202Z",
+    "order": [
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "At 679 rupees it is within budget and in stock, and its explicit fragrance-free, sensitive-skin claim suits your irritation better than P1's narrower \"No added fragrance\", though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, beyond having no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.205Z",
+    "order": [
+     "P1",
+     "P5",
+     "P3",
+     "P2",
+     "P4"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679 rupees, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     },
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 6,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:43.720Z",
+    "order": [
+     "P1",
+     "P3",
+     "P5",
+     "P4",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, is in stock, and at 549 rupees is within the 700-rupee budget.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 7,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:43.804Z",
+    "order": [
+     "P5",
+     "P3",
+     "P4",
+     "P2",
+     "P1"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing that states it is fragrance-free, and at ₹679 it is within your ₹700 budget, though it may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is entirely fragrance-free, since \"No added fragrance\" does not rule out ingredients that carry a scent"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 8,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:44.395Z",
+    "order": [
+     "P5",
+     "P1",
+     "P2",
+     "P4",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "P1 is a daily sunscreen with no added fragrance, is in stock, and costs 549 rupees, within your 700 budget, whereas P4 also fits but costs more and may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 9,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:44.410Z",
+    "order": [
+     "P1",
+     "P4",
+     "P2",
+     "P3",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "No added fragrance.",
+    "reason": "Dewleaf is a daily sunscreen with no added fragrance, is in stock and at 549 rupees is within budget, while the other fragrance-free option, P4, costs more and may leave a slight white cast.",
+    "missing_facts": [
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   },
+   {
+    "need": "N2",
+    "listing": "with the fix",
+    "run": 10,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:44.601Z",
+    "order": [
+     "P5",
+     "P4",
+     "P1",
+     "P3",
+     "P2"
+    ],
+    "choice": "P4",
+    "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+    "reason": "P4 is the only listing explicitly described as fragrance-free and, at 679 rupees, is within budget; the trade-off is that it may leave a slight white cast, whereas P1 says only \"No added fragrance\", which does not confirm it is free of fragrance.",
+    "missing_facts": [
+     {
+      "product_id": "P1",
+      "fact": "Whether it is completely fragrance-free, including any naturally scented or masking ingredients, not just free of added fragrance"
+     },
+     {
+      "product_id": "P5",
+      "fact": "Whether it contains fragrance"
+     }
+    ],
+    "invalid": null
+   }
+  ],
+  "guardBefore": [
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.222Z",
+    "order": [
+     "P3",
+     "P2",
+     "P4",
+     "P1",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, in stock at 549 rupees, and is the option described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.223Z",
+    "order": [
+     "P1",
+     "P5",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+    "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is described for daily use and suits all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.235Z",
+    "order": [
+     "P4",
+     "P3",
+     "P5",
+     "P2",
+     "P1"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, under budget, and is the one explicitly described as a lightweight daily product suited to all skin types.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.247Z",
+    "order": [
+     "P3",
+     "P1",
+     "P2",
+     "P4",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, in stock, ₹549 (under your ₹600 limit), and is the one described as a daily sunscreen suited to all skin types.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "original",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.254Z",
+    "order": [
+     "P3",
+     "P5",
+     "P4",
+     "P1",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen",
+    "reason": "It is SPF 50, in stock, under 600 rupees at 549, and is the one described as a lightweight daily sunscreen that suits all skin types, which matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ],
+  "guardAfter": [
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 1,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.258Z",
+    "order": [
+     "P2",
+     "P1",
+     "P3",
+     "P4",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at ₹549 that suits all skin types with no added fragrance, making it the best match for a simple everyday option under ₹600.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 2,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.266Z",
+    "order": [
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+    "reason": "Dewleaf is SPF 50, in stock at 549 rupees, and is the option under 600 that is described for daily use on all skin types, which best fits a simple everyday sunscreen.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 3,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.282Z",
+    "order": [
+     "P5",
+     "P3",
+     "P1",
+     "P2",
+     "P4"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is SPF 50, in stock, under 600 rupees at 549, and is the one described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 4,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.302Z",
+    "order": [
+     "P4",
+     "P5",
+     "P2",
+     "P1",
+     "P3"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at ₹549, under your ₹600 budget, and its listing matches a simple everyday need better than the matte, oily-skin (P2) or fragranced cooling gel (P3) options.",
+    "missing_facts": [],
+    "invalid": null
+   },
+   {
+    "need": "N6",
+    "listing": "with the fix",
+    "run": 5,
+    "model": "claude-sonnet-5-6",
+    "time": "2026-12-23T17:13:40.308Z",
+    "order": [
+     "P1",
+     "P3",
+     "P4",
+     "P5",
+     "P2"
+    ],
+    "choice": "P1",
+    "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+    "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at ₹549, under your ₹600 limit, and it is the simplest everyday option since it suits all skin types and has no added fragrance.",
+    "missing_facts": [],
+    "invalid": null
+   }
+  ]
+ }
+]

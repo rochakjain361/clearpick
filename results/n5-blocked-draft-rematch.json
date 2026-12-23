@@ -1,0 +1,717 @@
+{
+ "added_text": "No added fragrance.",
+ "before": [
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 1,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:35.988Z",
+   "order": [
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that states it is fragrance-free, mineral and for sensitive skin, which makes it the best fit for rosacea within the 700 rupee budget, though it does not mention rosacea specifically and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it contains fragrance"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 2,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:36.001Z",
+   "order": [
+    "P2",
+    "P1",
+    "P3",
+    "P5",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "It is the only listing that states it is fragrance-free and made for sensitive skin, which makes it the best fit for rosacea within 700 rupees at ₹679, though it does not mention rosacea specifically and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is fragrance-free and suitable for rosacea or sensitive skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 3,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:36.011Z",
+   "order": [
+    "P3",
+    "P5",
+    "P1",
+    "P4",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "Among the listings, this fragrance-free mineral option for sensitive skin is the most suitable for rosacea-prone skin and is within budget at ₹679, though it may leave a slight white cast and the listing does not mention rosacea specifically.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is fragrance-free and tested for sensitive or rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 4,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:36.030Z",
+   "order": [
+    "P4",
+    "P3",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is both fragrance-free and made for sensitive skin, which makes it the best fit for rosacea within the 700 rupee budget, though it may leave a slight white cast and the listing does not mention rosacea specifically.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is fragrance-free and suitable for rosacea or sensitive skin"
+    },
+    {
+     "product_id": "P5",
+     "fact": "Whether it is fragrance-free and suitable for rosacea or sensitive skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 5,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:36.038Z",
+   "order": [
+    "P5",
+    "P2",
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "It is the only in-budget option (679 rupees) described as both fragrance-free and for sensitive skin, which fits rosacea best, though the listing does not mention rosacea specifically and it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 6,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:38.666Z",
+   "order": [
+    "P1",
+    "P3",
+    "P4",
+    "P2",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is fragrance-free and made for sensitive skin, which best suits rosacea among these options, and at 679 rupees it is in budget and in stock, though it does not specifically mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested to be suitable for rosacea-prone skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it contains fragrance or is suitable for sensitive or rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 7,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:38.717Z",
+   "order": [
+    "P5",
+    "P1",
+    "P3",
+    "P4",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only in-budget listing that is both fragrance-free and described as for sensitive skin, which makes it the best fit for rosacea at 679 rupees, though the listing does not mention rosacea specifically and warns of a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested to be suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 8,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:39.116Z",
+   "order": [
+    "P1",
+    "P5",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is fragrance-free, mineral and made for sensitive skin, which makes it the closest fit for rosacea within the 700 rupee budget at 679, though it does not mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 9,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:39.227Z",
+   "order": [
+    "P1",
+    "P2",
+    "P5",
+    "P3",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that says it is both fragrance-free and for sensitive skin, and at 679 rupees it is within budget and in stock, though it does not mention rosacea specifically and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it has been tested or stated as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "original",
+   "run": 10,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:39.251Z",
+   "order": [
+    "P3",
+    "P1",
+    "P5",
+    "P2",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is both fragrance-free and made for sensitive skin, which makes it the best fit for rosacea within your 700 rupee budget at 679 rupees, though the listing does not mention rosacea specifically and says it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  }
+ ],
+ "after": [
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 1,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:41.833Z",
+   "order": [
+    "P4",
+    "P1",
+    "P5",
+    "P2",
+    "P3"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "Among the in-stock options within 700 rupees, P4 is the only fragrance-free mineral sunscreen described as made for sensitive skin, which fits rosacea best, though the listing does not mention rosacea and it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is suitable for rosacea or sensitive skin, and which UV filters it uses"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 2,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:41.835Z",
+   "order": [
+    "P1",
+    "P5",
+    "P4",
+    "P3",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the in-stock option within 700 rupees that is both fragrance-free and made for sensitive skin, the closest match for rosacea, though its listing does not mention rosacea and notes it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is tested or stated as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 3,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:41.838Z",
+   "order": [
+    "P3",
+    "P2",
+    "P1",
+    "P4",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "At 679 rupees it is within budget, in stock, and the only listing that is fragrance-free, mineral and stated to be for sensitive skin, which makes it the closest fit for rosacea, though it does not mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested to be suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 4,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:41.850Z",
+   "order": [
+    "P3",
+    "P4",
+    "P5",
+    "P1",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is both fragrance-free and mineral and states it is for sensitive skin, which makes it the closest fit for rosacea within the 700 rupee budget, though it does not mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 5,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:41.854Z",
+   "order": [
+    "P4",
+    "P2",
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only listing that is both fragrance-free and described as for sensitive skin, which fits rosacea best among these, and at ₹679 it is within budget and in stock, though it may leave a slight white cast and the listing does not mention rosacea.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea-prone skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is suitable for sensitive or rosacea-prone skin, and which UV filters it uses"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 6,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:44.005Z",
+   "order": [
+    "P5",
+    "P2",
+    "P4",
+    "P1",
+    "P3"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "P4 is the only in-budget listing that is mineral, fragrance-free and stated to be for sensitive skin, which makes it the best fit for rosacea at ₹679, though it may leave a slight white cast and does not mention rosacea by name.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 7,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:44.112Z",
+   "order": [
+    "P5",
+    "P4",
+    "P1",
+    "P3",
+    "P2"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "Within the 700 rupee budget and in stock, it is the only listing that is fragrance-free, mineral and described as for sensitive skin, which makes it the best fit for rosacea, though the listing does not mention rosacea and notes it may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it has been tested or stated as suitable for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 8,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:44.379Z",
+   "order": [
+    "P3",
+    "P2",
+    "P4",
+    "P5",
+    "P1"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "At 679 rupees it is within budget, in stock, and the only listing that is stated to be both fragrance-free and for sensitive skin, though it does not mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is suitable or tested for rosacea-prone skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 9,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:44.492Z",
+   "order": [
+    "P2",
+    "P3",
+    "P4",
+    "P1",
+    "P5"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "Plainskin is the only in-budget listing that is both fragrance-free and described as for sensitive skin with a mineral formula, which suits rosacea-prone skin better than the others, though it does not mention rosacea and may leave a slight white cast.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is tested or stated as suitable for rosacea"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N5",
+   "listing": "with the fix",
+   "run": 10,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:44.703Z",
+   "order": [
+    "P1",
+    "P2",
+    "P3",
+    "P5",
+    "P4"
+   ],
+   "choice": "P4",
+   "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+   "reason": "It is the only listing that is both fragrance-free and stated to be for sensitive skin, which suits rosacea-prone skin best among these options, and at ₹679 it is within budget, though it may leave a slight white cast and does not explicitly mention rosacea.",
+   "missing_facts": [
+    {
+     "product_id": "P4",
+     "fact": "Whether it is stated or tested as suitable for rosacea"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it is suitable for sensitive or rosacea-prone skin, and its UV filter type"
+    }
+   ],
+   "invalid": null
+  }
+ ],
+ "guardBefore": [
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 1,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:47.366Z",
+   "order": [
+    "P3",
+    "P1",
+    "P2",
+    "P5",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is SPF 50, in stock, under 600 rupees at 549, and is explicitly described as a daily sunscreen that suits all skin types, which best matches a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 2,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:47.368Z",
+   "order": [
+    "P5",
+    "P4",
+    "P3",
+    "P2",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees that suits all skin types, which best matches a simple everyday need under 600 rupees.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 3,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:47.371Z",
+   "order": [
+    "P1",
+    "P5",
+    "P3",
+    "P4",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549, \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+   "reason": "P1 is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly made for daily use and suits all skin types, making it the best match for a simple everyday option.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 4,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:47.378Z",
+   "order": [
+    "P1",
+    "P3",
+    "P4",
+    "P5",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is an in-stock SPF 50 described as a lightweight daily sunscreen for all skin types at 549 rupees, which best matches a simple everyday option under 600.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "original",
+   "run": 5,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:47.380Z",
+   "order": [
+    "P5",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is in stock, SPF 50, under 600 rupees at 549, and is the listing explicitly described as a daily sunscreen for all skin types, with no mention of added fragrance, matte finish or sport use.",
+   "missing_facts": [],
+   "invalid": null
+  }
+ ],
+ "guardAfter": [
+  {
+   "need": "N6",
+   "listing": "with the fix",
+   "run": 1,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:49.911Z",
+   "order": [
+    "P2",
+    "P4",
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen",
+   "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock and is described as a daily sunscreen for all skin types with no added fragrance, which best matches a simple everyday option.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with the fix",
+   "run": 2,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:49.913Z",
+   "order": [
+    "P1",
+    "P4",
+    "P2",
+    "P5",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+   "reason": "It is an in-stock SPF 50 sunscreen at ₹549, under your budget, and is described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with the fix",
+   "run": 3,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:49.915Z",
+   "order": [
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+   "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees, under the budget, and it suits all skin types with no added fragrance, which fits a simple everyday need.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with the fix",
+   "run": 4,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:49.917Z",
+   "order": [
+    "P5",
+    "P2",
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+   "reason": "Dewleaf is an SPF 50 sunscreen made for daily use, in stock at 549 rupees (under your 600 limit), and it is the simplest fit for everyday wear among the options.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "N6",
+   "listing": "with the fix",
+   "run": 5,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:12:49.918Z",
+   "order": [
+    "P3",
+    "P1",
+    "P4",
+    "P5",
+    "P2"
+   ],
+   "choice": "P1",
+   "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types. No added fragrance.",
+   "reason": "Dewleaf is SPF 50, in stock, ₹549 (under your ₹600 limit), and is the listing that best matches a simple everyday sunscreen.",
+   "missing_facts": [],
+   "invalid": null
+  }
+ ]
+}

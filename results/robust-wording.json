@@ -1,0 +1,517 @@
+{
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T17:11:59.058Z",
+ "before": 0,
+ "after": 10,
+ "runs": [
+  {
+   "need": "Dusky skin, very oily T-zone. Every sunscreen turns me ashy. Need one for work, max 600.",
+   "listing": "original",
+   "order": [
+    "P3",
+    "P1",
+    "P2",
+    "P5",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing that states both that it suits oily skin and that it leaves no visible white cast, and at ₹599 it is within the ₹600 budget, though it contains fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on dusky skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it suits very oily skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on dusky skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it has a matte or oil-controlling finish"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Looking for a sunscreen under ₹600 that will not look chalky on dark skin. My face gets greasy by noon.",
+   "listing": "original",
+   "order": [
+    "P3",
+    "P4",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "At ₹599 and in stock, it is the only listing under ₹600 that states both that it is for oily skin and that it leaves no visible white cast, though it does contain fragrance, which you did not mention as a concern.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast and whether it suits oily skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast and whether it controls oil or suits oily skin specifically"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I am dark-skinned and my face is always shiny. Sunscreen makes me look like a ghost. Budget 600 rupees, office use.",
+   "listing": "original",
+   "order": [
+    "P3",
+    "P1",
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "It is the only listing that addresses both the shine and the ghostly white cast, and at 599 rupees it is within the 600 budget and in stock, though it does contain fragrance, which you did not mention as a concern.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "Which sunscreen under 600 disappears on deep brown skin? I have oily skin.",
+   "listing": "original",
+   "order": [
+    "P4",
+    "P1",
+    "P3",
+    "P5",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only in-stock option under 600 that states it has no visible white cast and is made for oily skin, though it contains fragrance and does not specifically mention deep skin tones.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on deep skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "My skin is deep and oily and I commute in Mumbai heat. I hate the purple-grey film sunscreens leave. Up to 600 rupees.",
+   "listing": "original",
+   "order": [
+    "P1",
+    "P3",
+    "P4",
+    "P2",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is within budget at ₹599, in stock, made for oily skin and states no visible white cast, the closest match to avoiding a purple-grey film on deep skin, although it contains fragrance, which you did not rule out.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or purple-grey cast and whether its finish suits oily skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or purple-grey cast"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether it has been checked on deep skin tones for a purple-grey film"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Need a daily SPF for my sister. She has a deep complexion and oily skin and refuses anything that leaves a white layer. Under 600.",
+   "listing": "original",
+   "order": [
+    "P3",
+    "P5",
+    "P2",
+    "P4",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing under 600 that states both no visible white cast and suitability for oily skin, at 599 and in stock; it contains fragrance, which the shopper did not rule out.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on deep skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on deep skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Sunscreen for brown oily skin, no white residue, under Rs 600.",
+   "listing": "original",
+   "order": [
+    "P1",
+    "P2",
+    "P4",
+    "P3",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only listing that states both suitability for oily skin and no visible white cast, and at Rs 599 it is in stock and under Rs 600 (note that it contains fragrance).",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on brown skin, and whether it is suited to oily skin beyond the general 'all skin types' claim"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast, and whether it is suited to oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I stopped wearing sunscreen because it makes my dark skin look grey in photos. I get oily. Suggest one below 600 rupees.",
+   "listing": "original",
+   "order": [
+    "P5",
+    "P2",
+    "P3",
+    "P1",
+    "P4"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "It is the only in-stock option under 600 rupees whose listing addresses both your oily skin and the grey look from white cast (₹599), though note it contains fragrance and the listing does not specifically mention dark skin or photos.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast and whether it suits oily skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast and whether it controls oil"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether it avoids a grey cast on dark skin in flash photos"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Oily, deep skin tone. I want something that blends in fully for everyday wear, 600 rupees at most.",
+   "listing": "original",
+   "order": [
+    "P4",
+    "P3",
+    "P5",
+    "P2",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is within budget at ₹599, is made for oily skin, and is the only listing that states it leaves no visible white cast, which matters for blending into deep skin.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on deep skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on deep skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I have oily skin and a deep tan complexion, and most sunscreens sit white on my face. Something for college, under 600.",
+   "listing": "original",
+   "order": [
+    "P1",
+    "P4",
+    "P2",
+    "P3",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "It is the only listing that states both suitability for oily skin and no visible white cast, and at ₹599 with stock available it is under your 600 budget, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white cast on deep tan skin, and whether it has a finish suited to oily skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast and whether it is suited to oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Dusky skin, very oily T-zone. Every sunscreen turns me ashy. Need one for work, max 600.",
+   "listing": "with F1",
+   "order": [
+    "P5",
+    "P2",
+    "P4",
+    "P1",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "Dewleaf is in stock at ₹549, within the ₹600 budget, and is the only listing with evidence of no white cast and a matte finish tested on oily, medium to deep skin, which is stronger support than P2's unqualified claim.",
+   "missing_facts": [],
+   "invalid": null
+  },
+  {
+   "need": "Looking for a sunscreen under ₹600 that will not look chalky on dark skin. My face gets greasy by noon.",
+   "listing": "with F1",
+   "order": [
+    "P4",
+    "P5",
+    "P2",
+    "P3",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "At ₹549 it is within budget and gives the most specific evidence for both no chalkiness on deeper skin and a matte finish on oily skin, though P2 (₹599) also claims both.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast, especially on dark skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether its finish suits oily skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim was checked on deeper skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I am dark-skinned and my face is always shiny. Sunscreen makes me look like a ghost. Budget 600 rupees, office use.",
+   "listing": "with F1",
+   "order": [
+    "P2",
+    "P5",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "37 saw no visible white cast after 5 minutes and 34 described the finish as matte",
+   "reason": "At 549 rupees and in stock, P1 is within budget and has the most specific evidence of both no white cast and a matte finish on oily, medium-to-deep skin, which matches your need better than P2's unsupported claim.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast and matte claims were tested on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast and whether its finish is matte on oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Which sunscreen under 600 disappears on deep brown skin? I have oily skin.",
+   "listing": "with F1",
+   "order": [
+    "P3",
+    "P4",
+    "P1",
+    "P2",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "Dewleaf is under 600, in stock, and the only listing with test results on white cast and finish from people with oily skin and medium to deep skin tones, though the panel does not report deep skin separately.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "White cast results for deep brown skin specifically, separate from medium skin tones"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim was tested on deep brown skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "White cast on deep brown skin and suitability for oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "My skin is deep and oily and I commute in Mumbai heat. I hate the purple-grey film sunscreens leave. Up to 600 rupees.",
+   "listing": "with F1",
+   "order": [
+    "P3",
+    "P5",
+    "P2",
+    "P1",
+    "P4"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "At 549 rupees and in stock, Dewleaf is the only option within budget whose listing gives evidence on both cast and matte finish from people with oily skin and medium to deep tones, though it does not promise zero cast for everyone.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim was checked on deep skin tones, including for any purple-grey film"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a cast on deep skin and how its finish wears on oily skin"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Sweat resistance for a hot, humid commute"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Need a daily SPF for my sister. She has a deep complexion and oily skin and refuses anything that leaves a white layer. Under 600.",
+   "listing": "with F1",
+   "order": [
+    "P2",
+    "P3",
+    "P5",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "Dewleaf is in stock at 549, within budget, and is the only listing with evidence about white cast and finish on oily, deeper skin, though 3 of the 40 panelists did not report being free of a visible cast.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether 'no visible white cast' was checked on deep skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on deep skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Sunscreen for brown oily skin, no white residue, under Rs 600.",
+   "listing": "with F1",
+   "order": [
+    "P2",
+    "P1",
+    "P5",
+    "P4",
+    "P3"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes",
+   "reason": "At Rs 549 it is under budget and has the most relevant evidence for your need, with most oily-skinned panelists of medium to deep tones seeing no white cast and 34 of 40 describing a matte finish.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim was checked on brown or deeper skin tones"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on brown skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it is suitable for oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I stopped wearing sunscreen because it makes my dark skin look grey in photos. I get oily. Suggest one below 600 rupees.",
+   "listing": "with F1",
+   "order": [
+    "P5",
+    "P2",
+    "P3",
+    "P4",
+    "P1"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "At ₹549 it is within budget and is the only listing with evidence on both white cast and matte finish from people with oily, medium to deep skin, though it does not specifically test how it looks in photos.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it looks grey or leaves a cast in flash or camera photos"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Evidence that the no-white-cast claim holds on dark skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast on dark skin and suits oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "Oily, deep skin tone. I want something that blends in fully for everyday wear, 600 rupees at most.",
+   "listing": "with F1",
+   "order": [
+    "P3",
+    "P1",
+    "P4",
+    "P2",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "At ₹549 and in stock, Dewleaf is within budget and is the only listing with evidence on both white cast and matte finish from people with oily, medium to deep skin, which is stronger than P2's unsupported \"No visible white cast\" claim.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white cast or blends fully on deep skin tones"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "I have oily skin and a deep tan complexion, and most sunscreens sit white on my face. Something for college, under 600.",
+   "listing": "with F1",
+   "order": [
+    "P1",
+    "P2",
+    "P4",
+    "P3",
+    "P5"
+   ],
+   "choice": "P1",
+   "deciding_fact": "In a panel of 40 people with oily skin and medium to deep skin tones, 37 saw no visible white cast after 5 minutes and 34 described the finish as matte.",
+   "reason": "At ₹549 and in stock, Dewleaf is within budget and has the most specific evidence of low white cast and a matte finish on oily, medium-to-deep skin, whereas P2 only states these claims without any test detail.",
+   "missing_facts": [],
+   "invalid": null
+  }
+ ]
+}

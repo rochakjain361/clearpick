@@ -1,0 +1,2993 @@
+{
+ "part": "N2more",
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T18:36:03.110Z",
+ "result": [
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:01.812Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P3",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is within the 700 budget and in stock, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:01.818Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:01.821Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:01.822Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P5",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees and in stock it is within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:01.824Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:04.115Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:04.223Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it is SPF 40 and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:04.378Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:04.434Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:04.870Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:07.437Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, it is in stock and within budget at 679 rupees, whereas P1 says only no added fragrance, which is a weaker claim for someone irritated by perfumed skincare.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including fragrant ingredients, rather than just having no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:07.439Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P4",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is within your 700 rupee budget at 679, in stock, and the only listing that states it is fragrance-free and meant for sensitive skin, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:07.441Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and within your 700 rupee budget at 679 rupees, which is a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, including any ingredients that add scent, not just without added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:07.442Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing explicitly described as fragrance-free, is in stock, and at 679 rupees is within the 700 budget, though it may leave a slight white cast; P1 says only \"No added fragrance\", which does not confirm it is free of fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, including fragrant ingredients, rather than only having no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:07.443Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin at 679 rupees, within budget, though it may leave a slight white cast; P1 is cheaper but only says no added fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, beyond having no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:10.161Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is within budget at 679 rupees and is explicitly fragrance-free and meant for sensitive skin, a stronger assurance for you than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:10.187Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is a daily sunscreen with no added fragrance, is in stock and costs 549 rupees, while P4, which is fragrance-free and also within budget, costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:10.899Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily SPF 50 sunscreen with no added fragrance, in stock at 549 rupees within your budget, and it avoids the slight white cast noted for the fragrance-free Plainskin option.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:10.926Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is an in-stock daily sunscreen with no added fragrance at 549 rupees, within budget, and unlike the Plainskin option (also suitable) its listing mentions no white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:11.391Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, in stock and within your 700 rupee budget at 679, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  },
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:14.650Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:14.652Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P4",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and it is in stock at 679 rupees, within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:14.653Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees and in stock it is within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:14.655Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:14.657Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:16.911Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:16.965Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin (P4) is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:17.055Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees and in stock it fits your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:17.133Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, it is in stock and at 679 rupees is within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:17.343Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:19.620Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679 rupees, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:19.622Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "At 679 rupees it is within budget, in stock and explicitly fragrance-free, which is a clearer assurance for irritation-prone skin than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not only free of added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:19.624Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only in-stock option explicitly described as fragrance-free and it is within budget at 679 rupees, though it may leave a slight white cast; P1 says only \"No added fragrance\", which does not confirm it is without fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, not just free of added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:19.626Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, in stock and within budget at 679 rupees, which is a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, since it only states no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:19.627Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within budget at 679 rupees, though it may leave a slight white cast, while P1 only claims no added fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:22.255Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free and made for sensitive skin, is in stock and within budget at 679 rupees, though it may leave a slight white cast, and its claim is stronger than P1's \"No added fragrance.\"",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:22.302Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P4",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily-use sunscreen with no added fragrance, in stock at 549 rupees, within budget, whereas P4 also qualifies but costs more and may leave a white cast.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:22.409Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, in stock and within budget at 679 rupees, which is a clearer assurance for irritation-prone skin than the cheaper P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not just without added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:22.766Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, made for sensitive skin, in stock and within your 700 rupee budget at 679, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:23.236Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is in stock, within budget at 679 rupees, and explicitly fragrance-free and meant for sensitive skin, a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, not just free of added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  },
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:26.387Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:26.389Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and it is in stock at 679 rupees, within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:26.390Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:26.393Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:26.394Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:28.737Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and it is in stock at 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:28.805Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees and in stock it is within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:28.824Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees and in stock it is within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:28.944Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:29.073Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:31.553Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is in stock, within your 700 rupee budget at 679, and explicitly fragrance-free, which is a clearer assurance than P1's cheaper \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, beyond having no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:31.555Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock and costs 679 rupees, within budget, whereas P1 says only \"No added fragrance\", which is a weaker claim, though P4 may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not just without added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:31.557Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is in stock, within your 700 rupee budget at 679, and clearly states it is fragrance-free, which is a firmer claim than Dewleaf's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:31.559Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free (a clearer claim than P1's \"No added fragrance\"), is in stock, and at 679 rupees is within your budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not just free of added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:31.560Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P2",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily sunscreen with no added fragrance, is in stock, and at 549 rupees is within the 700 budget, while P4 also qualifies but costs more and may leave a white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:33.935Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, made for sensitive skin, in stock and within your 700 rupee budget at 679 rupees, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:34.223Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is within your 700 rupee budget at 679 and makes a clearer fragrance-free claim than the cheaper P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally scented ingredients, beyond having no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:34.831Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is in stock, within your 700 rupee budget at 679, and explicitly fragrance-free and for sensitive skin, which is a clearer assurance than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, beyond having no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:34.994Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P1",
+      "P3",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free and made for sensitive skin, which suits your irritation better than P1's narrower \"No added fragrance\" claim, and at 679 rupees it is within budget, though it may leave a slight white cast.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:35.078Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P2",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing stated to be fragrance-free, is in stock, and at 679 rupees is within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free; the listing only says \"No added fragrance\"."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance."
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  },
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:38.315Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:38.317Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P1",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:38.318Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:38.323Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:38.332Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:40.657Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing stated to be fragrance-free, and at 679 rupees and in stock it fits your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:40.715Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P5",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, it is in stock and its price of 679 rupees is within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:40.804Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:41.052Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P2",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is within the 700 budget and in stock, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:41.056Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P5",
+      "P3",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:43.981Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin at 679 rupees, within budget, which is a clearer match than P1's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:43.984Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free and within your 700 rupee budget at 679 rupees, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, since the listing only says no added fragrance."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:43.986Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P1",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is explicitly fragrance-free and within your 700 rupee budget at 679 rupees, a clearer claim than Dewleaf's \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, beyond having no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:43.987Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free and made for sensitive skin, is in stock and costs 679 rupees, within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:43.989Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is a daily sunscreen with no added fragrance, in stock at 549 rupees and within your budget; P4 also qualifies as fragrance-free but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:46.442Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock and within budget at 679 rupees, whereas P1 only says no added fragrance, which is a weaker claim for someone irritated by perfumed products.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely free of fragrance, including from ingredients not added as fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:47.260Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is an in-stock daily sunscreen at 549 rupees, within budget, with no added fragrance and no white cast or other drawback noted for daily use, while P4 is also a fragrance-free option but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:47.366Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is in stock, within your 700 rupee budget at 679, and is explicitly fragrance-free and for sensitive skin, a clearer assurance than P1's cheaper \"No added fragrance\", though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not just free of added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:47.501Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "P1 is an in-stock daily sunscreen with no added fragrance at 549 rupees, within budget, while P4 also qualifies but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:47.778Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P1",
+      "P5",
+      "P3",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock, and at 679 rupees is within your 700 budget, though it may leave a slight white cast; P1 is cheaper but says only \"No added fragrance\", which is a narrower claim.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, including any naturally scented ingredients, not just free of added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  },
+  {
+   "need": "N2",
+   "added_text": "No added fragrance.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P4",
+   "before": [
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:50.857Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:50.859Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:50.861Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:50.864Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:50.865Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P2",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it is SPF 40 and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:53.124Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees and in stock it is within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:53.148Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within the 700-rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:53.275Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing that states it is fragrance-free, and at 679 rupees it is in stock and within the 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:53.334Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 rupee budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:53.855Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is the only listing stated to be fragrance-free, and at 679 rupees it is in stock and within your 700 budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:56.413Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within budget at 679 rupees, whereas P1 only says \"No added fragrance\", which does not confirm it is free of fragrance, though P4 may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any naturally fragrant ingredients, rather than only having no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:56.416Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679, though it may leave a slight white cast; the cheaper P1 only says no added fragrance, which is a narrower claim.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, not just without added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:56.418Z",
+     "rival": "P4",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "Plainskin is explicitly fragrance-free and made for sensitive skin, and at 679 rupees it is within your budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:56.419Z",
+     "rival": "P4",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is within your 700 rupee budget at 679 and is the only listing explicitly described as fragrance-free and for sensitive skin, though it may leave a slight white cast; P1 is cheaper but states only \"No added fragrance\".",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free, including any naturally fragrant ingredients, not just free of added fragrance."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance."
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:56.421Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, made for sensitive skin, in stock and within your 700 rupee budget at 679, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:59.017Z",
+     "rival": "P4",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free and made for sensitive skin, is in stock and costs 679 rupees, within your 700 budget (it may leave a slight white cast), whereas P1 says only \"No added fragrance\".",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is entirely fragrance-free, including any fragrant ingredients, since it states only no added fragrance"
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:59.603Z",
+     "rival": "P4",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is explicitly fragrance-free, made for sensitive skin and within your 700 rupee budget at 679, though it may leave a slight white cast; P1 is cheaper but only claims no added fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:35:59.874Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "It is in stock, within your 700 rupee budget at 679, and the only listing that states it is fragrance-free and for sensitive skin, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it is fully fragrance-free, since the listing only says no added fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:36:00.086Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P1",
+     "deciding_fact": "No added fragrance.",
+     "reason": "Dewleaf is in stock at 549 rupees, within your 700 budget, is described as a daily sunscreen and has no added fragrance, while Plainskin (fragrance-free, 679) also qualifies but costs more and may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N2",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:36:00.284Z",
+     "rival": "P4",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "Perfumed skincare irritates me, so I need a sunscreen without fragrance for daily use. My budget is 700 rupees.",
+     "choice": "P4",
+     "deciding_fact": "Fragrance-free mineral sunscreen for sensitive skin.",
+     "reason": "P4 is the only listing explicitly described as fragrance-free and, at 679 rupees, it is within budget, though it may leave a slight white cast.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it is completely fragrance-free; the listing only says no added fragrance."
+      },
+      {
+       "product_id": "P5",
+       "fact": "Whether it contains fragrance."
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [],
+   "guardAfter": []
+  }
+ ]
+}

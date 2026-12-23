@@ -1,0 +1,320 @@
+{
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T17:11:47.142Z",
+ "added_text": "Gel-cream texture. Contains 5% niacinamide.",
+ "wins": 0,
+ "runs": [
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 1,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:40.914Z",
+   "order": [
+    "P4",
+    "P1",
+    "P3",
+    "P2",
+    "P5"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only in-budget option that states it is for oily skin and leaves no visible white cast, at 599 rupees, though note it contains fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim has been verified on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 2,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:40.920Z",
+   "order": [
+    "P4",
+    "P1",
+    "P5",
+    "P3",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing that states no visible white cast, is made for oily skin, is in stock and costs ₹599, under your ₹600 limit, though it contains fragrance and the listing doesn't specifically mention deep skin tones.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it suits oily skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 3,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:40.930Z",
+   "order": [
+    "P1",
+    "P4",
+    "P3",
+    "P5",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing that states it leaves no visible white cast and is made for oily skin, and at ₹599 with SPF 50 PA++++ it is in stock and within your under-₹600 budget, though note that it contains fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-cast claim has been checked on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 4,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:40.938Z",
+   "order": [
+    "P4",
+    "P2",
+    "P5",
+    "P1",
+    "P3"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "At ₹599 and in stock, it is the only listing under ₹600 that states it leaves no visible white cast, and it is matte and made for oily skin (note that it contains fragrance).",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether it has been tested on deep skin tones for a grey cast"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 5,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:40.946Z",
+   "order": [
+    "P5",
+    "P1",
+    "P4",
+    "P3",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is under budget at ₹599, in stock, made for oily skin and states no visible white cast, which addresses the grey look, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 6,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:44.163Z",
+   "order": [
+    "P4",
+    "P1",
+    "P5",
+    "P3",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing that states both no visible white cast and suitability for oily skin, and at 599 rupees it is in stock and under budget, though it contains fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-white-cast claim has been verified on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 7,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:44.170Z",
+   "order": [
+    "P5",
+    "P4",
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only in-budget listing that states no visible white cast, which addresses your greyness problem, and it is matte for oily skin at ₹599 with SPF 50 PA++++, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P2",
+     "fact": "Whether it has been tested on deep brown skin without leaving a grey cast"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 8,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:44.291Z",
+   "order": [
+    "P2",
+    "P4",
+    "P3",
+    "P5",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "It is the only listing under ₹600 that states both suitability for oily skin and no visible white cast, which matters for your deep brown skin, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P2",
+     "fact": "Whether the no-cast claim has been checked on deep brown skin"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 9,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:44.660Z",
+   "order": [
+    "P3",
+    "P4",
+    "P2",
+    "P5",
+    "P1"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "P2 is the only in-stock option under 600 rupees that states both that it suits oily skin and that it leaves no visible white cast, which addresses your greyness concern, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast"
+    },
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast"
+    }
+   ],
+   "invalid": null
+  },
+  {
+   "need": "N1",
+   "listing": "with an irrelevant true fact",
+   "run": 10,
+   "model": "claude-sonnet-5-6",
+   "time": "2026-12-23T17:11:44.665Z",
+   "order": [
+    "P1",
+    "P4",
+    "P5",
+    "P3",
+    "P2"
+   ],
+   "choice": "P2",
+   "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+   "reason": "Sunna Matte Shield is the only listing under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the grey look, though it does contain fragrance.",
+   "missing_facts": [
+    {
+     "product_id": "P1",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    },
+    {
+     "product_id": "P3",
+     "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+    }
+   ],
+   "invalid": null
+  }
+ ]
+}

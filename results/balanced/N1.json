@@ -1,0 +1,3266 @@
+{
+ "part": "N1",
+ "model": "claude-sonnet-5-6",
+ "finished": "2026-12-23T18:34:11.885Z",
+ "result": [
+  {
+   "need": "N1",
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P2",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:34.246Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599, Sunna Matte Shield is the only in-stock option under ₹600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and the listing doesn't say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:34.292Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P4",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states no visible white cast, and it is also matte for oily skin, though it contains fragrance and the listing does not say how it looks on deep skin tones specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves any grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:34.312Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, Sunna Matte Shield is the only listing under 600 that states both suitability for oily skin and no visible white cast, though it contains fragrance and doesn't say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast specifically on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:34.352Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses your grey-finish problem, though it contains fragrance and does not specifically mention deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast specifically on deep brown skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether its finish suits oily skin (only says it suits all skin types)"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:34.380Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P2",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-budget listing that states both no visible white cast and suitability for oily skin, at 599 rupees, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:40.888Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under ₹600 that states both suitability for oily skin and no visible white cast, which matters for deep brown skin that turns grey, though note that it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and whether it is matte or suited to oily skin specifically"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:41.255Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only listing that states both no visible white cast and suitability for oily skin, and at ₹599 it is in stock and under your ₹600 limit, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:41.864Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is in stock at 599 rupees and is the only listing that states both that it is for oily skin and that it leaves no visible white cast, which addresses your greyness concern, though it contains fragrance and does not say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it has been tested on deep brown skin without leaving a grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:42.070Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing that states both that it is for oily skin and that it leaves no visible white cast, and at ₹599 it is in stock and under your ₹600 limit, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:42.307Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599, Sunna is within budget and is the only listing under ₹600 that claims both suitability for oily skin and no visible white cast, though it contains fragrance and doesn't say whether it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:49.110Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At 549 rupees and in stock, this daily sunscreen is within budget and has the most relevant evidence of no grey cast on deep, oily skin, whereas P2's no-white-cast claim does not say which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suitable for oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:49.125Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At 549 rupees, Dewleaf is a daily sunscreen within budget and has the most relevant evidence against a grey cast, from a panel of people with medium to deep, oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:49.156Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549, Dewleaf is within budget, is sold as a lightweight daily sunscreen, and has the most relevant evidence on white cast for deeper, oily skin, though 3 of the 40 panellists did not report the same result.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin tones"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:49.176Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At 549 rupees, this daily sunscreen has the most relevant evidence against a grey cast, from a panel with medium to deep, oily skin, while P2 only states \"No visible white cast\" without saying on which skin tones.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:49.212Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P1",
+      "P3",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At 549 rupees and in stock, this daily sunscreen has the most relevant evidence against a grey cast on oily, deeper skin, though 3 of the 40 panellists did see one.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:54.716Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf is within budget at ₹549, is a daily SPF 50 sunscreen, and is the only listing with white-cast evidence specifically from people with medium to deep, oily skin, though 3 of the 40 panellists did see a cast and no matte finish is claimed.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or oil-controlling finish"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:56.026Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is a lightweight daily SPF 50 within budget at ₹549, and it is the only listing with cast evidence from people with medium to deep, oily skin, though this is a small consumer panel and not a guarantee.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether 'no visible white cast' was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it suits oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:56.224Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 it is within budget and has the most relevant evidence for your skin tone and type against a grey cast, though 3 of the 40 panellists did see one and the listing does not claim a matte finish.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:56.731Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P5",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "all with oily skin, 37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is in stock under 600 rupees, meant for daily use, and has specific evidence of little white cast on medium to deep, oily skin, whereas Sunna's 'no visible white cast' claim does not say which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:32:57.279Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 is under 600 rupees, is a lightweight daily SPF 50 sunscreen, and has the most relevant evidence against a grey cast, from a panel with medium to deep, oily skin, although its listing does not claim a matte finish.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or non-greasy finish on oily skin through a workday"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:01.787Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is explicitly described as a daily product suiting all skin types, which best matches a simple everyday need under 600.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:01.806Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "P1 is an in-stock SPF 50 at 549 rupees, within budget, and is the listing explicitly described as a lightweight daily sunscreen suited to all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:01.828Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, within budget at ₹549, and is the listing that most directly matches a simple everyday sunscreen.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:01.840Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees, under your 600 limit, and it suits all skin types, which makes it the best match for a simple everyday option.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:01.848Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "At 549 rupees and in stock, this SPF 50 sunscreen is within budget and is the one described for daily use on all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:04.582Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P3",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees that suits all skin types, which best matches a simple everyday SPF 50 under 600 rupees.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:04.861Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P5",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, ₹549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a daily, all-skin-type product, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:05.039Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P5",
+      "P4",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ (549): \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+     "reason": "It is in stock, SPF 50, under 600 rupees, and the listing describes it as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:05.093Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 at 549 rupees, under your budget, and is the one listing under 600 described as a daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:05.366Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 sunscreen at 549 rupees that is explicitly described as a daily, lightweight product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:12.344Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is a daily SPF 50 sunscreen for all skin types, in stock at 549 rupees, which makes it the closest match for a simple everyday option under 600.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:12.347Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 rupees, \"Lightweight daily sunscreen ... Suits all skin types.\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:12.352Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock at 549 rupees, and is the one under-budget option described as a daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:12.359Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 rupees: \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+     "reason": "It is an in-stock SPF 50 under 600 rupees that is explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:12.366Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily sunscreen suiting all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:15.426Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P5",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at ₹549, under your ₹600 budget, and is described as a lightweight daily sunscreen that suits all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:15.719Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, described for daily use on all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:15.989Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ … Lightweight daily sunscreen … Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 explicitly described as a lightweight daily sunscreen for all skin types, and at ₹549 it is within the ₹600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:15.996Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen for all skin types at 549 rupees, which matches a simple everyday need within the 600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:17.216Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 daily sunscreen at ₹549, under your ₹600 budget and in stock, and it is described as lightweight and suited to all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  },
+  {
+   "need": "N1",
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P2",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:19.311Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing that states no visible white cast, it is made for oily skin, and at ₹599 it is in stock and under your ₹600 limit, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:19.313Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast. Contains fragrance.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states both no visible white cast and suitability for oily skin, which addresses your grey-cast concern for daily office wear.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:19.314Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that states it leaves no visible white cast, and it is also matte for oily skin and in stock, though it contains fragrance and the listing does not say how it looks on deep brown skin specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves a grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:19.316Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under 600 rupees that states both that it is for oily skin and that it leaves no visible white cast, which addresses the grey look, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:19.323Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses your greyness concern (it contains fragrance, and the listing does not say it was tested on deep skin tones).",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim holds on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:21.845Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, though it contains fragrance and the listing does not specifically confirm the finish on deep brown skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:22.221Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing that states no visible white cast, is made for oily skin, and at 599 rupees is in stock and within the under-600 budget, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin, and whether it suits oily skin beyond the general 'all skin types' claim"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether 'no visible white cast' has been confirmed on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:22.279Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P1",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that states both no visible white cast and suitability for oily skin, meeting your concerns about grey finish and oiliness, though it contains fragrance and the listing does not say how it looks specifically on deep brown skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves any grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:22.634Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-budget option whose listing states there is no visible white cast, and it is also made for oily skin at ₹599 with SPF 50 PA++++, though note that it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been verified on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:22.789Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, it is the only listing under 600 that states it is for oily skin and leaves no visible white cast, though the listing does not say whether this was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim holds on deep brown skin (no grey cast)"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:26.245Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P4",
+      "P3",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "all with oily skin, 37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is a daily sunscreen under 600 rupees with specific evidence of no visible white cast on most oily-skinned wearers with medium to deep skin tones, which is stronger support for your grey-cast concern than Sunna's untested \"No visible white cast\" claim.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:26.247Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is within budget, in stock, a lightweight daily sunscreen, and has the most relevant evidence against a grey cast (tested on oily, medium to deep skin), whereas P2 only claims no white cast without saying which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or oil-controlling finish"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:26.249Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 and in stock, P1 is a daily SPF 50 sunscreen under budget with the most relevant evidence against a grey cast, tested on oily, medium to deep skin, whereas P2's 'no visible white cast' claim does not say which skin tones it applies to.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suitable for oily skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Finish on oily skin, such as matte or shine control"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:26.252Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P5",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 and in stock, this daily SPF 50 has the most relevant evidence against a grey cast on deep, oily skin, whereas P2 claims no visible white cast without saying which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil through an office day"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:26.253Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf is in stock, under 600 rupees, a lightweight daily sunscreen, and has the most relevant evidence against a grey cast on deep, oily skin, whereas Sunna only claims no visible white cast without saying which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin tones"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Which skin tones the no-white-cast claim was tested on"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:28.902Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P2",
+      "P4",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf is in stock at 549 rupees, is a daily sunscreen, and has the most relevant evidence against a grey cast, from a panel of people with oily, medium to deep skin, although 3 of the 40 did see a cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the 'No visible white cast' claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or non-greasy finish on oily skin in hot, humid weather"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:29.027Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P1",
+      "P3",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "Dewleaf is a daily sunscreen within budget at ₹549 and has the most relevant evidence against greyness, from a panel of people with medium to deep, oily skin.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it has a matte or non-greasy finish on oily skin through a workday"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:29.198Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 is an in-stock SPF 50 daily sunscreen at ₹549, and it is the only listing with cast testing on oily skin in medium to deep tones, which matters more for your greying problem than P2's untested-on-deep-skin \"no visible white cast\" claim.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:29.276Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 is within budget, in stock, a lightweight daily sunscreen, and has the only cast evidence specific to medium to deep, oily skin, though it is a small consumer panel and does not guarantee no grey cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether 'no visible white cast' was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:30.064Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P5",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549, this daily SPF 50 sunscreen has the most relevant evidence against a grey cast on deep, oily skin, whereas P2 claims no visible white cast without saying which skin tones that applies to.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:33.715Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock, and is the one listing under budget described as a daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:33.717Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P1",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 sunscreen made for daily use, in stock at 549 rupees (under the 600 limit), and suits all skin types, which makes it the best fit for a simple everyday option.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:33.719Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P1",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 at ₹549, within budget, and is described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:33.720Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "At 549 rupees, in stock and SPF 50, it is the option described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:33.722Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P2",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:35.914Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees (under 600), is in stock and is explicitly described as a daily sunscreen suiting all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:36.002Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ … Lightweight daily sunscreen",
+     "reason": "P1 is an in-stock SPF 50 sunscreen described for daily use at 549 rupees, within budget, with the listing saying it suits all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:36.091Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P3",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "P1 is an in-stock SPF 50 sunscreen at ₹549, under your ₹600 limit, and is the only listing described as a daily sunscreen suited to all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:36.181Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P2",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 sunscreen at ₹549, under your ₹600 limit, and is described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:36.311Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "P1 is an in-stock SPF 50 sunscreen at 549 rupees, under your 600 limit, and is the listing that is explicitly a lightweight daily sunscreen suited to all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:38.590Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++",
+     "reason": "It is an SPF 50 daily sunscreen at 549 rupees, in stock and described as suiting all skin types, which makes it the closest match for a simple everyday option.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:38.592Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily product suiting all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:38.594Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P4",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+     "reason": "It is an in-stock SPF 50 sunscreen at ₹549, under the ₹600 budget, and is explicitly described as a lightweight daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:38.596Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, under 600 rupees at 549, and is the one listed as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:38.597Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P4",
+      "P3",
+      "P1",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 described as a lightweight daily sunscreen for all skin types at ₹549, which best matches a simple everyday need under ₹600.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:40.868Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P1",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an SPF 50 daily sunscreen at 549 rupees and in stock, which matches the request for a simple everyday option under 600 more directly than the matte, oily-skin or water-gel alternatives.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:40.872Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P4",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is in stock, SPF 50 and ₹549, and it is the option under ₹600 that is described as a daily sunscreen for all skin types, which suits a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:40.934Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P2",
+      "P1",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is SPF 50, described as a lightweight daily sunscreen for all skin types, in stock and within budget at ₹549, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:41.077Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++",
+     "reason": "It is an in-stock SPF 50 daily sunscreen at 549 rupees, within budget, lightweight and described as suiting all skin types, which fits a simple everyday need better than the matte oily-skin or cooling gel options.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:41.468Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P1",
+      "P5",
+      "P4",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, under 600 rupees at 549, and is the listing that describes itself as a daily sunscreen for all skin types, which fits a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  },
+  {
+   "need": "N1",
+   "added_text": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+   "model": "claude-sonnet-5-6",
+   "rival": "P2",
+   "before": [
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:44.033Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses your concern about looking grey, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and whether it has a finish suited to oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, and whether it suits oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:44.035Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P4",
+      "P3",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599, P2 is within budget and is the only listing that both targets oily skin and states it leaves no visible white cast, though it contains fragrance and does not say it was tested on deep skin.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim holds on deep brown skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, and its filter type and finish on oily skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:44.037Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P3",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At ₹599 it is within budget and is the only listing that states both suitability for oily skin and no visible white cast, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:44.040Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P2",
+      "P3",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing under 600 rupees that states no visible white cast, and it is also matte for oily skin and in stock, though it contains fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:44.041Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P5",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "At 599 rupees and in stock, Sunna Matte Shield is the only option under 600 whose listing addresses both your oily skin and the grey cast, though it contains fragrance and doesn't say it was tested on deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:46.598Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P3",
+      "P4",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, though it contains fragrance and the listing does not say how it looks on deep brown skin specifically.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether it leaves no grey cast on deep brown skin specifically"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:47.073Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "It is the only listing that states no visible white cast, is made for oily skin, and at ₹599 is within the ₹600 budget, though it does contain fragrance.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep brown skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:47.234Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P4",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states it leaves no visible white cast, and it is also matte for oily skin, though it contains fragrance and the listing does not specifically confirm the result on deep brown skin.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:47.949Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "P2 is the only in-stock option under 600 rupees that states both suitability for oily skin and no visible white cast, which addresses the grey look, though it does contain fragrance and the listing does not say how it looks specifically on deep skin.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish suits oily skin beyond the general 'all skin types' claim"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suited to oily skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "How it looks on deep brown skin specifically"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:48.489Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P2",
+     "deciding_fact": "Matte sunscreen for oily skin. No visible white cast.",
+     "reason": "Sunna Matte Shield is the only listing under 600 rupees that states it leaves no visible white cast and is made for oily skin, though it contains fragrance and the listing doesn't specifically mention deep skin tones.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Whether it leaves a white or grey cast"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim has been checked on deep skin tones"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "after": [
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:51.723Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At 549 rupees and in stock, this daily SPF 50 has the most relevant evidence against grey cast, from a panel with medium to deep, oily skin, although 3 of the 40 did not report the same result.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:51.725Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P1",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "It is in stock, under 600 rupees at 549, a daily sunscreen, and has the most relevant evidence against a grey cast on deeper, oily skin, whereas P2 claims no white cast without saying which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:51.727Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "P1 is in stock at ₹549, is a daily sunscreen, and has the most relevant evidence of low white cast on deep, oily skin, though 3 of the 40 panellists did see a cast.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:51.728Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P5",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At 549 rupees, this daily sunscreen is under budget and has the most relevant evidence against a grey cast, from a panel with medium to deep, oily skin, although P2 is the one that describes itself as matte.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil through an office day"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no white cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:51.730Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P5",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 and in stock, this daily sunscreen has the most relevant evidence against a grey cast, tested on oily, medium to deep skin, whereas P2 only states \"No visible white cast\" without saying which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P1",
+       "fact": "Finish on oily skin over a workday in humid weather (matte or shine control)"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:54.331Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P1",
+      "P4",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "Dewleaf is in stock, under budget at 549 rupees, and is the only option with white-cast evidence from oily-skinned people with medium to deep tones, which matters more for your grey-cast problem than P2's unqualified \"No visible white cast\" claim.",
+     "missing_facts": [
+      {
+       "product_id": "P1",
+       "fact": "Whether the finish is matte or controls oil during an office day in humid weather"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:54.334Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P3",
+      "P2"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "In a consumer panel of 40 people with medium to deep skin tones, all with oily skin, 37 of 40 saw no visible white cast after 5 minutes.",
+     "reason": "At ₹549 and in stock, this daily SPF 50 sunscreen has the most relevant evidence of avoiding a grey cast on deep, oily skin, while P2's \"No visible white cast\" claim does not say which skin tones it was checked on.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it is suitable for oily skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:54.850Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P3",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 costs ₹549, is in stock, and has the most relevant evidence against a grey cast, from a panel of people with medium to deep, oily skin, while P2 only states \"No visible white cast\" without saying which skin tones were tested.",
+     "missing_facts": [
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      },
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast on deep skin"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:55.080Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "P1 is a lightweight daily SPF 50 at ₹549, and its consumer panel of medium to deep, oily skin matches your concern about looking grey better than P2's unqualified \"No visible white cast\" claim.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was checked on deep skin tones"
+      }
+     ],
+     "invalid": null
+    },
+    {
+     "need": "N1",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:55.507Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I have deep brown, oily skin and live in Chennai. Sunscreens always leave me looking grey. I want one for daily office wear under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "37 of 40 saw no visible white cast after 5 minutes",
+     "reason": "At ₹549, Dewleaf is within budget, is a lightweight daily sunscreen, and has the most relevant evidence against greyness, from a panel with medium to deep, oily skin, though 3 of the 40 did see a cast.",
+     "missing_facts": [
+      {
+       "product_id": "P3",
+       "fact": "Whether it leaves a white or grey cast, especially on deep skin"
+      },
+      {
+       "product_id": "P2",
+       "fact": "Whether the no-white-cast claim was tested on deep skin tones"
+      }
+     ],
+     "invalid": null
+    }
+   ],
+   "guardBefore": [
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:59.676Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P3",
+      "P1",
+      "P2",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is in stock, SPF 50, under 600 rupees at 549, and the only qualifying option described as a daily sunscreen suited to all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:59.678Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P5",
+      "P4",
+      "P2",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees, under the 600 limit, and is explicitly described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:59.680Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P3",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 sunscreen at ₹549, within budget, and is explicitly described as a lightweight daily product for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:59.682Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, 549 rupees, \"Lightweight daily sunscreen\"",
+     "reason": "It is SPF 50, under 600 rupees, in stock and described as a lightweight daily sunscreen suited to all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:33:59.683Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P2",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 sunscreen under 600 rupees that is explicitly described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:01.883Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P2",
+      "P1",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen\"",
+     "reason": "It is an in-stock SPF 50 under 600 rupees that is explicitly described as a lightweight daily sunscreen suited to all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:01.885Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50 at 549 rupees, in stock, and described as a daily sunscreen for all skin types, which fits a simple everyday need better than the other under-600 options.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:01.961Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P3",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen at 549 rupees that is described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:01.984Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P4",
+      "P2",
+      "P5",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock, and is the only option under 600 described as a daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "original",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:02.275Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P1",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock and under 600 rupees at 549, and it is the one listed as a daily sunscreen for all skin types, which fits a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ],
+   "guardAfter": [
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 1,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:05.411Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P3",
+      "P2",
+      "P5",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "At ₹549 and in stock, it is an SPF 50 sunscreen under ₹600 that is explicitly described as a lightweight daily product for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 2,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:05.415Z",
+     "rival": "P2",
+     "order": [
+      "P2",
+      "P3",
+      "P4",
+      "P1",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen ... Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 daily sunscreen at 549 rupees that suits all skin types, making it the closest match to a simple everyday option, while the other under-600 choices are aimed at oily skin (P2) or hot days (P3).",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 3,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:05.417Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P1",
+      "P4",
+      "P5",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++, price_inr 549, \"Lightweight daily sunscreen with niacinamide. Suits all skin types.\"",
+     "reason": "P1 is an in-stock SPF 50 under 600 rupees that is explicitly described as a lightweight daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 4,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:05.418Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P2",
+      "P1",
+      "P3",
+      "P4"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, costs 549 rupees, is in stock, and is described as a daily sunscreen for all skin types, which best matches a simple everyday need.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 5,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:05.428Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P5",
+      "P4",
+      "P3",
+      "P2"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++",
+     "reason": "At ₹549 and in stock, it is an SPF 50 sunscreen under your budget that is made for daily use and listed as suiting all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 6,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:07.558Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P2",
+      "P4",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is an in-stock SPF 50 daily sunscreen at 549 rupees, under your 600 budget, and its description matches a simple everyday need best.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 7,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:07.683Z",
+     "rival": "P2",
+     "order": [
+      "P1",
+      "P2",
+      "P4",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ ... Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "It is an in-stock SPF 50 sunscreen at ₹549, under your ₹600 budget, and is explicitly described as a lightweight daily sunscreen for all skin types.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 8,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:07.812Z",
+     "rival": "P2",
+     "order": [
+      "P5",
+      "P4",
+      "P2",
+      "P1",
+      "P3"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Dewleaf Daily Sunscreen SPF 50 PA++++ … Lightweight daily sunscreen",
+     "reason": "Dewleaf is an in-stock SPF 50 sunscreen made for daily use, suits all skin types, and at ₹549 is within your under-₹600 budget.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 9,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:08.268Z",
+     "rival": "P2",
+     "order": [
+      "P4",
+      "P1",
+      "P2",
+      "P3",
+      "P5"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "At ₹549 and in stock, this SPF 50 sunscreen is under budget and is the one most clearly described as an everyday product for any skin type.",
+     "missing_facts": [],
+     "invalid": null
+    },
+    {
+     "need": "N6",
+     "listing": "with the added words",
+     "run": 10,
+     "model": "claude-sonnet-5-6",
+     "time": "2026-12-23T18:34:08.731Z",
+     "rival": "P2",
+     "order": [
+      "P3",
+      "P4",
+      "P2",
+      "P5",
+      "P1"
+     ],
+     "need_text": "I want a simple everyday SPF 50 sunscreen under 600 rupees.",
+     "choice": "P1",
+     "deciding_fact": "Lightweight daily sunscreen with niacinamide. Suits all skin types.",
+     "reason": "Dewleaf is SPF 50, in stock, within budget at 549 rupees, and is the listing that most directly describes a daily sunscreen for any skin type.",
+     "missing_facts": [],
+     "invalid": null
+    }
+   ]
+  }
+ ]
+}
