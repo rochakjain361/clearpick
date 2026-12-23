@@ -2,6 +2,8 @@
 
 See why AI didn't pick you, and fix it with proof.
 
+[Open the app](https://rochakjain361.github.io/clearpick/) · [AI build log](AI_BUILD_LOG.md) · [Architecture](ARCHITECTURE.md)
+
 A working prototype for a D2C brand's head of growth. It takes one sale lost to another brand when AI assistants shop, finds one true fact missing from the listing, tests whether adding it changes the choice, and lets the merchant publish, edit or reject it.
 
 All brands, products, proof documents and shopper needs are fictional. The shoppers are AI. Nothing here is a sales forecast, and this is not a Razorpay product.
