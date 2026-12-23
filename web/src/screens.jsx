@@ -2,36 +2,45 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Alert, Button, Badge, TextArea, TextInput, Spinner } from '@razorpay/blade/components';
 import { learn, trackRecord, REASONS, OUTCOMES, wins, verdict, countBatch, total, PASS, TESTABLE, VERDICTS, healthTerm, pool, xray } from '../../shared/engine.js';
-import { sample, run, evals, P1, product, doc, needs, mask, namedGap, topChoice, checkClaim, draftFix, savedRematch, liveShopper } from './data.js';
+import { SEARCHES, sample, run, evals, P1, product, doc, needs, mask, namedGap, topChoice, checkClaim, draftFix, savedRematch, liveShopper } from './data.js';
 import { Shelf, Opening } from './Shelf.jsx';
 import { ShopperPanel } from './ShopperPanel.jsx';
-import { StatusBadge, Pips, Mark, Listing, Actions, Back, Why, Check } from './ui.jsx';
+import { StatusBadge, Pips, Mark, Listing, Actions, Back, Why, Check, Did } from './ui.jsx';
 
 /** The list reacts to what the merchant already decided: live fixes are being measured, rejected ones drop down. */
 export function rank(entries) {
   const memory = learn(entries), place = n => n.past?.place ?? (n.status === 'fix' ? 0 : TESTABLE.includes(n.status) ? 2 : 3);
   return needs.map(n => ({ ...n, past: memory[n.label] })).sort((a, b) => place(a) - place(b));
 }
+/** What ACE can see, step by step. The counts are this prototype's own AI shoppers, not store traffic. */
+const visits = needs.reduce((t, n) => ({ of: t.of + n.before.length, won: t.won + n.won }), { of: 0, won: 0 });
+const Journey = () => (<section className="journey"><h2>Where Asha loses the sale</h2>
+  <ol><li><b>Found</b><span>An AI searches ACE and Dewleaf is in the results</span></li>
+    <li><b>Opened</b><span>The AI opens Dewleaf’s details</span><strong>{visits.of} of {visits.of}</strong></li>
+    <li className="lost"><b>Picked</b><span>Dewleaf goes into the cart</span><strong>{visits.won} of {visits.of}</strong><em>ClearPick works here</em></li>
+    <li><b>Paid</b><span>The shopper pays by UPI</span></li></ol>
+  <p>{visits.of} sample visits by AI shoppers in this prototype, not real store traffic. If a product is never found, that is a different problem. Razorpay’s Cart Recovery agent helps once a cart exists; ClearPick would start one step earlier.</p></section>);
 export function MissedNeeds({ open, entries, startOver }) {
   const list = rank(entries), top = list.find(n => n.status === 'fix' && (!n.past || n.past.state === 'words')) || list[0], changed = list.some(n => n.past), lessons = list.filter(n => n.past?.lesson);
   return (<>
     <div className="stage hero"><Opening key={top.id} runs={top.before} /><div className="wrap">
       <div className="say">
-        <h1>Sales Dewleaf could win</h1>
-        <p className="intro">Asha runs growth at Dewleaf, a skincare brand selling through Razorpay ACE. When an AI assistant picks another brand, she never finds out why.</p>
+        <h1>AI looked at Dewleaf, then bought another brand</h1>
+        <p className="intro">Asha’s skincare brand just joined Razorpay ACE, so AI assistants can sell it. Some open her product but pick a rival. Nobody tells her why.</p>
         <blockquote>“{top.text}”</blockquote>
         <p>Ten AI shoppers with this need read all five listings. <b>{top.won === 0 ? 'None' : top.won} of them chose Dewleaf.</b></p>
         <Button size="large" onClick={() => open(top.id)}>See why we lost</Button>
       </div>
     </div></div>
     <div className="wrap page">
+      <Journey />
       <dl className="basics">
-        <div><dt>Today</dt><dd>Asha has to guess: cut the price, buy more ads or rewrite the listing. She can’t tell what worked. This is our assumption, still to check with merchants.</dd></div>
-        <div><dt>The signal</dt><dd>Needs that AI assistants matched to another brand. These five are samples. In a real version, they come from ACE searches.</dd></div>
-        <div><dt>Why AI</dt><dd>A fixed rule can spot an empty field. It can’t tell you which one lost the sale.</dd></div>
+        <div><dt>The signal</dt><dd>An AI opened Dewleaf’s details, but another brand went into the cart. ACE has a separate step for each. Joining them up would need Razorpay.</dd></div>
+        <div><dt>Why AI</dt><dd>ACE sees short search words, not the chat. So AI shoppers with likely needs replay the choice to find which one was lost.</dd></div>
+        <div><dt>Today</dt><dd>Asha has to guess: cut the price, buy more ads or rewrite the listing. This is our assumption, still to check with merchants.</dd></div>
         <div><dt>What it’s worth</dt><dd>Each extra order is worth <b>₹{P1.price}</b>. ClearPick doesn’t guess how many you’ll win.</dd></div>
       </dl>
-      <div className="listhead"><h2>Five shopper needs, most fixable first</h2>{changed && <p>Reordered using your decisions.</p>}{entries.length > 0 && <Button size="small" variant="tertiary" onClick={startOver}>Start over</Button>}</div>
+      <div className="listhead"><h2>Five likely needs we tested, most fixable first</h2>{changed && <p>Reordered using your decisions.</p>}{entries.length > 0 && <Button size="small" variant="tertiary" onClick={startOver}>Start over</Button>}</div>
       {lessons.length > 0 && <section className="learned" aria-live="polite"><h3>What ClearPick learned from you</h3><ul>{lessons.map(n => <li key={n.id}><b>{n.label}</b>{n.past.lesson}</li>)}</ul></section>}
       <ul className="needs">{list.map(n => <li key={n.id}><button type="button" onClick={() => open(n.id)}>
         <strong>{n.label}</strong><span className="quote">{n.text}</span>
@@ -62,7 +71,8 @@ export function LossReplay({ n, next, back }) {
     <h1>Why the shopper chose another brand</h1>
     <Why>{n.id === 'N1' ? 'Dewleaf had the right product. Its listing left out one fact.' : 'You can’t fix a loss you can’t see. This shows the one fact the listing left out.'}</Why>
     <Shopper n={n} />
-    <section className="picks"><h2>How the AI picks</h2><ol><li><b>Reads</b>what the shopper asked for</li><li><b>Drops</b>anything over budget or out of stock</li><li><b>Compares</b>what each listing says about every ask</li><li><b>Picks</b>the listing that answers best</li></ol></section>
+    <Did ai="played ten shoppers, compared the listings and explained the loss" code="checked budget, stock and every quote, and counted the choices" />
+    <section className="sees"><div><h2>What ACE sees</h2><p>Search: “{SEARCHES[n.id]}”, up to ₹{n.budget}</p><p>Dewleaf: details opened, not picked</p></div><div><h2>What ClearPick adds</h2><p>The full need above, played by AI shoppers who compare all five listings and say why they chose.</p></div><small>The search is a sample. ACE’s public docs say an AI sends product words, not the shopper’s sentence.</small></section>
     <div className="versus">
       <Listing p={winner} name="Another brand" tag={`Chosen ${n.before.filter(r => r.choice === winner.id).length} of 10 times`} tone="won"
         footer={<p className="note good">This line seemed to decide it.</p>}><Mark text={winner.description} part={fact} className="key" /></Listing>
@@ -109,6 +119,7 @@ export function OneFactFix({ n, live, past, fix, setFix, next, reject, back }) {
     <h1>One true fact to add</h1>
     <Why>We don’t write better marketing. We add one fact the brand can prove.</Why>
     <p className="lede">{n.fix.explanation}</p>
+    <Did ai="found the proof, wrote the sentence and checked the claim" code="matched the quote word for word and blocks claims the proof doesn’t support" you="edit, test or reject" />
     {past?.words === fix.added_text && ['words', 'proof', 'flat', 'returns'].includes(past.state) && <Alert isFullWidth isDismissible={false} color="notice" title="ClearPick remembers these words" description={`${past.outcome ? 'Example outcome' : 'You rejected them'}: ${past.reason}. Change the words, or go on if you’ve changed your mind.`} />}
     <div className="fixgrid">
       <Listing p={P1} name="Original listing" tone="plain">{P1.description}</Listing>
@@ -202,6 +213,7 @@ export function Rematch({ n, live, fix, result, setResult, next, back }) {
   return (<div className="wrap page rematch">
     <h1>{result ? 'Did the fact change the choice?' : 'New shoppers are choosing'}</h1>
     <Why>Same need, same products, one change. So if the choice moves, we know what moved it.</Why>
+    <Did ai="plays 40 new shoppers, each in a fresh chat" code="balances the list order, checks budgets and counts" />
     <p className="lede">Dewleaf is listed above its main rival for half the shoppers and below it for the other half. Everything else is shuffled.</p>
     <div className="stage two"><Shelf title="Before" runs={r.before} count={c('before')} onPick={i => setPick({ k: 'before', i })} /><Shelf title="With the fix" runs={r.after} count={c('after')} onPick={i => setPick({ k: 'after', i })} /></div>
     <p className="hint">Click any shopper to see their decision.</p>
@@ -242,6 +254,7 @@ export function Decide({ n, fix, result, entries, memory, act, state, setState, 
   return (<div className="wrap page">
     <h1>{outcome ? (up ? 'Example: orders say keep it' : outcome.state === 'returns' ? 'Example: returns say take it down' : 'Example: orders say take it down') : state === 'published' ? 'Live in the sample store' : state === 'rejected' ? 'Fix rejected. Nothing changed.' : state === 'why' ? 'Why are you rejecting it?' : 'Your decision'}</h1>
     <Why>The merchant decides. In a real pilot, paid orders decide what stays.</Why>
+    <Did ai="nothing. It can’t publish" code="keeps the record and applies what was learned" you="publish, edit, reject or undo" />
     <div className="decide">
       <section className={`store${up ? ' live' : ''}`}>
         <div className="bar"><i /><i /><i /><span>Dewleaf sample store</span></div>

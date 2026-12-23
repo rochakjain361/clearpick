@@ -105,7 +105,9 @@ The server builds every prompt itself and refuses to test words that have not pa
 - Publishing one fix does not change the saved starting listing used for the next need.
 - How merchants handle lost AI sales today (guessing with price, ads or rewrites) is our assumption. No merchant has been interviewed.
 - Passing turned-down words to the AI writer is unit tested, but has not been run with a model.
-- Real signals (searches, unmatched filters, orders) would need Razorpay's permission.
+- The real signal (details opened, another brand in the cart) and paid orders would need Razorpay. The app's ACE search words are samples.
+- Tools such as Ecentic already compare listings with AI shoppers. ClearPick's difference is proof from the brand's documents, controlled tests and a link to paid ACE orders, which is proposed and not built.
+- Only Claude models were tested. ACE is also live on ChatGPT and Grok.
 
 ## Checks and scripts
 

@@ -50,7 +50,7 @@ One engine is shared by the test scripts, the server and the screens, so the dem
 ```mermaid
 flowchart LR
   subgraph Razorpay
-    K[ACE searches and unmatched filters] --> P[Need finder<br/>groups real queries]
+    K[ACE: details opened,<br/>another brand in the cart] --> P[Need finder<br/>likely needs from search words]
     P --> CP[ClearPick loop above]
     CP --> AP[Merchant approval]
     AP --> CAT[Catalogue update on one product]
@@ -59,7 +59,11 @@ flowchart LR
   end
 ```
 
-This needs Razorpay's permission for query data, and a merchant's permission for its documents. Both are assumptions. Merchants would see grouped needs, never one shopper's words, and never a rival's private data.
+**The signal is "opened, not picked".** ACE's public docs show separate steps for reading a product's details and adding to a cart. They also say an AI should send short product words, not the shopper's whole sentence, and that the AI platform holds the conversation. So Razorpay would not see the full need. That is why ClearPick replays the choice with AI shoppers: to find out which likely need was lost.
+
+**What it can't fix.** The documented search results list title, price and stock, not the description. A better description only helps once an AI opens the product's details. Never being found is a different problem.
+
+Linking those steps into one lost sale needs Razorpay, and the documents need the merchant's permission. Both are assumptions. Merchants would see grouped needs, never one shopper's words, and never a rival's private data.
 
 ## Proving it with real orders
 

@@ -10,6 +10,9 @@ export const product = id => sample.products.find(p => p.id === id);
 export const need = id => sample.needs.find(n => n.id === id);
 export const doc = id => sample.proof.find(d => d.id === id);
 
+/** Sample only: the short product words an AI would send ACE for each need. ACE's docs say to pass these, not the shopper's sentence. */
+export const SEARCHES = { N1: 'sunscreen oily skin', N2: 'sunscreen fragrance free', N3: 'water resistant sunscreen', N4: 'sunscreen', N5: 'sunscreen' };
+
 const order = { fix: 0, position: 1, unclear: 1, hurts: 1, nofix: 2, winning: 3 };
 export const needs = sample.needs.filter(n => run.needs[n.id]).map(n => {
   const r = run.needs[n.id];

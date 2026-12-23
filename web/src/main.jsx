@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BladeProvider, Badge, Switch } from '@razorpay/blade/components';
 import { bladeTheme } from '@razorpay/blade/tokens';
@@ -10,25 +10,42 @@ import { HowWeKnow } from './HowWeKnow.jsx';
 import { MissedNeeds, LossReplay, NoFix, OneFactFix, Rematch, Decide } from './screens.jsx';
 
 const STEPS = ['Missed needs', 'Why we lost', 'One-fact fix', 'Test again', 'Decide'];
+const PATHS = ['', 'why', 'fix', 'test', 'decide'];
 const fresh = n => ({ ...n.fix, checkedText: n.fix.added_text, check: run.checks.find(c => c.added_text === n.fix.added_text && c.source_id === n.fix.source_id) });
 
 function App() {
   const [step, setStep] = useState(0), [reached, setReached] = useState(0), [id, setId] = useState(null), [fix, setFixRaw] = useState(null), [result, setResult] = useState(null);
-  const [state, setState] = useState(null), [entries, setEntries] = useState([]), [server, setServer] = useState(null), [saved, setSaved] = useState(true), [how, setHow] = useState(location.hash.startsWith('#how-we-know'));
+  const [state, setState] = useState(null), [entries, setEntries] = useState([]), [server, setServer] = useState(null), [saved, setSaved] = useState(true), [how, setHow] = useState(false), idRef = useRef(null);
   const n = needs.find(x => x.id === id), live = !saved && server?.model, memory = learn(entries);
   useEffect(() => { health().then(async h => { setServer(h); setEntries(await log.read(Boolean(h))); }); }, []);
-  useEffect(() => { const f = () => { setHow(location.hash.startsWith('#how-we-know')); window.scrollTo(0, 0); }; window.addEventListener('hashchange', f); return () => window.removeEventListener('hashchange', f); }, []);
-  const leave = () => { if (location.hash) history.pushState(null, '', location.pathname); setHow(false); };
-  const go = s => { leave(); setStep(s); setReached(r => Math.max(r, s)); window.scrollTo(0, 0); };
-  const open = x => { const m = needs.find(y => y.id === x); setId(x); setFixRaw(TESTABLE.includes(m.status) ? fresh(m) : null); setResult(null); setState(null); setReached(1); setStep(1); window.scrollTo(0, 0); };
+  // Each step has its own address, like #test-N1. Refresh and the browser's Back button read it.
+  const visit = (s, x) => { const to = s && x ? `#${PATHS[s]}-${x}` : location.pathname + location.search; if (location.hash !== (s && x ? to : '')) history.pushState(null, '', to); setHow(false); };
+  const load = x => { const m = needs.find(y => y.id === x); idRef.current = x; setId(x); setFixRaw(TESTABLE.includes(m.status) ? fresh(m) : null); setResult(null); setState(null); };
+  useEffect(() => {
+    const read = () => {
+      const h = location.hash.slice(1), [path, x] = h.split('-'), m = needs.find(y => y.id === x), s = PATHS.indexOf(path);
+      window.scrollTo(0, 0);
+      if (h === 'how-we-know') { setHow(true); return; }
+      setHow(false);
+      if (!m || s < 1) { setStep(0); return; }
+      let to = TESTABLE.includes(m.status) ? s : 1;
+      if (idRef.current !== x) { load(x); to = Math.min(to, 3); setReached(to); } // a refreshed decision needs its test again
+      if (to !== s) history.replaceState(null, '', `#${PATHS[to]}-${x}`);
+      setStep(to);
+    };
+    read(); window.addEventListener('popstate', read); return () => window.removeEventListener('popstate', read);
+  }, []);
+  const leave = () => visit(step, id);
+  const go = s => { visit(s, id); setStep(s); setReached(r => Math.max(r, s)); window.scrollTo(0, 0); };
+  const open = x => { load(x); visit(1, x); setReached(1); setStep(1); window.scrollTo(0, 0); };
   const setFix = f => { if (f.added_text !== fix.added_text) { setResult(null); setReached(2); setState(null); } setFixRaw(f); };
   const act = async (decision, reason) => {
     setState({ Published: 'published', Rejected: 'rejected', Undone: null, Outcome: 'outcome' }[decision]);
     const entry = { decision, reason, need: n.label, words: fix.added_text, source: doc(fix.source_id).name, test: result ? `${result.all ? `${total(result.all.counts.before).won} → ${total(result.all.counts.after).won} of ${total(result.all.counts.after).of}` : `${result.count.before} → ${result.count.after} of 10`}, ${VERDICTS[result.verdict].toLowerCase()} (${result.live ? 'live run' : 'recorded run'})` : 'not tested' };
     try { setEntries(await log.add(Boolean(server), entry)); } catch { setEntries(e => [...e, { ...entry, time: new Date().toISOString() }]); }
   };
-  const startOver = async () => { try { await log.clear(Boolean(server)); } catch { /* the screen still resets */ } setEntries([]); setId(null); setFixRaw(null); setResult(null); setState(null); setReached(0); home(); };
-  const home = () => { leave(); setStep(0); window.scrollTo(0, 0); };
+  const startOver = async () => { try { await log.clear(Boolean(server)); } catch { /* the screen still resets */ } setEntries([]); idRef.current = null; setId(null); setFixRaw(null); setResult(null); setState(null); setReached(0); home(); };
+  const home = () => { visit(0); setStep(0); window.scrollTo(0, 0); };
   const nofix = n && !TESTABLE.includes(n.status);
   return (<>
     <header className="top"><div className="wrap">
